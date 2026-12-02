@@ -1,0 +1,448 @@
+/*
+ * Палітра (як на слайдах «Lie to Me»):
+ *   --primary   #1F63D6  — яскраво-синій: заголовки, активні вкладки, кнопки
+ *   --venice    #8FBDF5  — світло-синій: рамки, фокус, декор
+ *   --shine     #FFCC1A  — жовтий: номери завдань, плашки, маркер
+ *   --linen-*   #FDF4C9  — кремовий: підказки, підсумок («Your task»)
+ *   --accent-soft #EAF2FF — блакитні чипи («Face toolbox»)
+ */
+:root {
+  --shine: #ffcc1a;
+  --shine-soft: #ffe98f;
+  --shine-dark: #f2ba00;
+  --venice: #8fbdf5;
+  --primary: #1f63d6;
+  --primary-dark: #174fb0;
+  --linen: #f7e39a;
+  --linen-soft: #fdf4c9;
+
+  --bg: #f8faff;
+  --surface: #ffffff;
+  --surface-2: #eaf2ff;
+  --border: #e3e8f2;
+  --text: #1a1f36;
+  --muted: #5b6480;
+  --accent: var(--primary);
+  --accent-soft: #eaf2ff;
+  --accent-soft-2: #d5e5ff;
+  --ok: #1e8e57;
+  --ok-soft: #e4f5ec;
+  --bad: #d64545;
+  --bad-soft: #fde8e8;
+
+  --radius: 20px;
+  --radius-sm: 12px;
+  --shadow: 0 6px 24px rgba(27, 36, 64, 0.07);
+  --font: 'Montserrat', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+body {
+  background:
+    radial-gradient(circle at calc(100% + 40px) -40px, var(--accent-soft) 0 260px, transparent 261px),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 36px 16px 72px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+h1 {
+  font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+  margin: 0 0 20px;
+}
+h2 {
+  font-size: 1.45rem;
+}
+
+img {
+  max-width: 100%;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* ---------- eyebrow + pills (як у «PART 2 · THE FACE SCIENTIST») ---------- */
+.eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  background: var(--shine);
+  color: var(--text);
+}
+.pill--venice {
+  background: var(--accent-soft);
+  color: var(--primary);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 9px;
+  background: var(--shine);
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.message {
+  padding: 18px 22px;
+  border-radius: var(--radius);
+  background: var(--linen-soft);
+  border: 2px solid var(--linen);
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.message--error {
+  background: var(--bad-soft);
+  border-color: #f6c4c4;
+  color: var(--bad);
+}
+
+/* ---------- підвкладки граматики ----------
+ * Усі теми лежать в одній клітинці grid одна на одній: висота блоку = найвища тема,
+ * тож при перемиканні сторінка не коротшає і екран не «стрибає» вгору.
+ */
+.topic-panels {
+  display: grid;
+}
+.topic-panel {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+/* схована тема лишається в DOM (відповіді зберігаються), але не займає місця — інакше під коротшою темою була б порожнеча */
+.topic-panel--hidden {
+  visibility: hidden;
+  height: 0;
+  overflow: hidden;
+}
+
+/* ---------- cards & exercises ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow);
+}
+
+/* жовті номерні бейджі для завдань */
+.block-list {
+  counter-reset: task;
+}
+.exercise {
+  position: relative;
+  padding-left: 72px;
+}
+.exercise::before {
+  counter-increment: task;
+  content: counter(task);
+  position: absolute;
+  left: 22px;
+  top: 20px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--shine);
+  color: var(--text);
+  font-weight: 800;
+}
+.listening .exercise {
+  box-shadow: none;
+  background: var(--bg);
+}
+@media (max-width: 520px) {
+  .card {
+    padding: 18px;
+  }
+  .exercise {
+    padding-left: 18px;
+    padding-top: 64px;
+  }
+  .exercise::before {
+    left: 18px;
+    top: 18px;
+  }
+}
+
+.question {
+  margin: 4px 0 14px;
+  font-size: 1.12rem;
+  font-weight: 600;
+}
+
+.feedback {
+  margin: 12px 0 0;
+  font-weight: 500;
+}
+.feedback--ok {
+  color: var(--ok);
+  font-weight: 700;
+}
+.feedback--bad {
+  color: var(--bad);
+}
+
+/* ---------- buttons & inputs ---------- */
+button {
+  font: inherit;
+}
+
+.btn,
+.option {
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+}
+.btn:hover:not(:disabled),
+.option:hover:not(:disabled) {
+  border-color: var(--venice);
+  background: var(--accent-soft);
+}
+.btn:active:not(:disabled),
+.option:active:not(:disabled) {
+  transform: translateY(1px);
+}
+.btn:disabled,
+.option:disabled {
+  cursor: default;
+}
+.btn--primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+.btn--primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+.btn--primary:disabled {
+  opacity: 0.45;
+}
+.btn--shine {
+  background: var(--shine);
+  border-color: var(--shine);
+  color: var(--text);
+}
+.btn--shine:hover:not(:disabled) {
+  background: var(--shine-dark);
+  border-color: var(--shine-dark);
+}
+
+.text-input {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border);
+  font: inherit;
+  font-weight: 500;
+  background: var(--surface);
+  color: var(--text);
+  min-width: 0;
+}
+.text-input:focus {
+  outline: none;
+  border-color: var(--venice);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.is-correct,
+.is-correct:disabled {
+  background: var(--ok-soft);
+  border-color: var(--ok);
+  color: var(--ok);
+}
+.is-wrong,
+.is-wrong:disabled {
+  background: var(--bad-soft);
+  border-color: var(--bad);
+  color: var(--bad);
+}
+
+:focus-visible {
+  outline: 3px solid var(--venice);
+  outline-offset: 2px;
+}
+
+/* ---------- markdown (theory) ---------- */
+.markdown > :first-child {
+  margin-top: 0;
+}
+.markdown > :last-child {
+  margin-bottom: 0;
+}
+.markdown h2,
+.markdown h3 {
+  color: var(--text);
+}
+/* нумеровані підзаголовки («1. Звички…») — просто жирні, без маркера */
+.markdown h4 {
+  margin: 18px 0 4px;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.markdown h4 + p {
+  margin-top: 0;
+}
+/* жирне — як виділення маркером */
+.markdown strong {
+  font-weight: 800;
+  background: linear-gradient(transparent 58%, var(--shine-soft) 58%);
+  padding: 0 2px;
+}
+.markdown a {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--shine);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+.markdown a:hover {
+  color: var(--primary-dark);
+}
+.markdown ul {
+  padding-left: 0;
+  list-style: none;
+}
+.markdown li {
+  position: relative;
+  padding-left: 24px;
+  margin: 6px 0;
+}
+.markdown li::before {
+  content: '';
+  position: absolute;
+  left: 4px;
+  top: 0.6em;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--shine);
+}
+.markdown table {
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 14px 0;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+/* на вузькому екрані таблиця прокручується вбік, а не ламає сторінку */
+@media (max-width: 700px) {
+  .markdown table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+.markdown th,
+.markdown td {
+  padding: 10px 16px;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--border);
+}
+.markdown td + td,
+.markdown th + th {
+  border-left: 1px solid var(--border);
+}
+.markdown tr:last-child td {
+  border-bottom: none;
+}
+.markdown th {
+  background: var(--accent-soft);
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 1.25rem;
+  text-align: center;
+}
+/* Таблиця з порожньою лівою верхньою клітинкою: перший стовпець — підписи рядків (I / You / We / They …) */
+.markdown table:has(thead th:first-child:empty) tbody td:first-child {
+  font-weight: 800;
+  color: var(--primary);
+  background: var(--surface-2);
+  white-space: nowrap;
+}
+.markdown table:has(thead th:first-child:empty) tbody td:first-child strong {
+  background: none;
+  padding: 0;
+}
+.markdown code {
+  font-family: var(--font-mono);
+  background: var(--accent-soft);
+  color: var(--primary);
+  padding: 1px 6px;
+  border-radius: 6px;
+}
+.markdown blockquote {
+  margin: 14px 0;
+  padding: 14px 20px;
+  background: var(--linen-soft);
+  border: 2px solid var(--linen);
+  border-radius: var(--radius-sm);
+}
+.markdown blockquote p {
+  margin: 0;
+}
+.markdown img {
+  border-radius: var(--radius-sm);
+}

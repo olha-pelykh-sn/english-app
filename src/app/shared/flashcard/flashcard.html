@@ -1,0 +1,45 @@
+<div class="flashcard">
+  <button
+    type="button"
+    class="flashcard-inner"
+    [class.flipped]="flipped()"
+    [attr.aria-label]="flipped() ? 'Показати лицьову сторону' : 'Перевернути картку'"
+    (click)="flip()"
+  >
+    <span class="face face--front">
+      @if (front() === 'en') {
+        <ng-container [ngTemplateOutlet]="en" />
+      } @else {
+        <ng-container [ngTemplateOutlet]="uk" />
+      }
+    </span>
+    <span class="face face--back">
+      @if (front() === 'en') {
+        <ng-container [ngTemplateOutlet]="uk" />
+      } @else {
+        <ng-container [ngTemplateOutlet]="en" />
+      }
+    </span>
+  </button>
+
+  <span class="speak">
+    <app-speak-button [text]="word().en" />
+  </span>
+</div>
+
+<ng-template #en>
+  @if (word().image; as image) {
+    <img class="face-image" [src]="image" alt="" />
+  }
+  <span class="face-word">{{ word().en }}</span>
+  @if (word().transcription; as t) {
+    <span class="face-sub">{{ t }}</span>
+  }
+</ng-template>
+
+<ng-template #uk>
+  <span class="face-word">{{ word().uk }}</span>
+  @if (word().example; as example) {
+    <span class="face-sub face-example">«{{ example }}»</span>
+  }
+</ng-template>

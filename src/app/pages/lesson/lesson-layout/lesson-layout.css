@@ -1,0 +1,47 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+}
+.back-link:hover {
+  color: var(--primary);
+}
+
+.lesson-title {
+  margin: 0 0 22px;
+}
+.lesson-num {
+  color: var(--primary);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+  padding-bottom: 22px;
+  border-bottom: 4px solid transparent;
+  border-image: linear-gradient(90deg, var(--primary) 0 70%, var(--shine) 70% 100%) 1;
+}
+
+.tab {
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+.tab:hover {
+  background: var(--accent-soft-2);
+}
+.tab--active,
+.tab--active:hover {
+  background: var(--primary);
+  color: #fff;
+}

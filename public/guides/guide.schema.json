@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "guide.schema.json",
+  "title": "Довідник",
+  "description": "Формат файлу довідника (public/guides/<id>.json): окрема сторінка /guide/<id> з теорією і тестами. Блоки — ті самі, що в уроках.",
+  "type": "object",
+  "required": ["id", "title", "theory", "practice"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Збігається з назвою файлу без .json і з id у guides/index.json."
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": "string" },
+    "theory": { "$ref": "../lessons/lesson.schema.json#/definitions/blocks" },
+    "practice": { "$ref": "../lessons/lesson.schema.json#/definitions/blocks" }
+  }
+}

@@ -1,0 +1,24 @@
+@if (current(); as word) {
+  <div class="toolbar">
+    <div class="segmented" role="group" aria-label="Лицьова сторона">
+      <button type="button" [class.active]="front() === 'en'" (click)="setFront('en')">
+        Спочатку EN
+      </button>
+      <button type="button" [class.active]="front() === 'uk'" (click)="setFront('uk')">
+        Спочатку UA
+      </button>
+    </div>
+    <button type="button" class="btn btn--shine" (click)="shuffle()">🔀 Перемішати</button>
+  </div>
+
+  <app-flashcard [word]="word" [front]="front()" />
+  <p class="hint muted">Натисни на картку, щоб перевернути</p>
+
+  <div class="nav">
+    <button type="button" class="btn" aria-label="Попередня картка" (click)="prev()">←</button>
+    <span class="counter">{{ index() + 1 }} / {{ deck().length }}</span>
+    <button type="button" class="btn" aria-label="Наступна картка" (click)="next()">→</button>
+  </div>
+} @else {
+  <p class="muted">У цьому уроці немає слів для флешкарток.</p>
+}

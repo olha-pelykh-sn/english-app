@@ -1,0 +1,32 @@
+<a routerLink="/" class="back-link">← Усі уроки</a>
+
+@if (store.loading()) {
+  <p class="muted">Завантаження…</p>
+} @else if (store.error(); as error) {
+  <p class="message message--error">{{ error }}</p>
+} @else if (store.lesson(); as lesson) {
+  <p class="eyebrow">
+    Lesson {{ lesson.number }}
+    <span class="pill">{{ lesson.vocabulary.words.length }} слів</span>
+    <span class="pill pill--venice">{{ taskCount() }} завдань</span>
+  </p>
+  <h1 class="lesson-title"><span class="lesson-num">Урок {{ lesson.number }}:</span> {{ lesson.title }}</h1>
+
+  <nav class="tabs" aria-label="Розділи уроку">
+    @for (tab of tabs; track tab.path) {
+      <a
+        class="tab"
+        [routerLink]="tab.path"
+        [queryParamsHandling]="tab.keepTopic ? 'preserve' : ''"
+        routerLinkActive="tab--active"
+        ariaCurrentWhenActive="page"
+      >
+        {{ tab.label }}
+      </a>
+    }
+  </nav>
+
+  <section class="tab-content">
+    <router-outlet />
+  </section>
+}

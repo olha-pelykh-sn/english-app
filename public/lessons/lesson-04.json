@@ -1,0 +1,572 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "lesson-04",
+  "number": 4,
+  "title": "Present Perfect vs Present Perfect Continuous",
+  "previousLessonId": "lesson-03",
+  "grammar": {
+    "topics": [
+      {
+        "id": "present-perfect-simple",
+        "title": "Present Perfect Simple",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Present Perfect Simple — результат\nPresent Perfect Simple вживаємо, коли **результат** дії важливіший, ніж сама дія чи її тривалість.\n\nHe **has painted** the fence. *(паркан пофарбований — є результат)*<br>We **have planned** our holiday. *(план готовий)*\n\n### How many? / How much?\nPresent Perfect Simple відповідає за **кількість**:<br>How many messages **have** you **sent** today?<br>How many cups of tea **has** Granny **drunk**?\n\n### Факт дії, що впливає на теперішнє\nНаслідки дії видно і в Present Perfect Simple, але акцент — на **результаті**. Особливо коли дія взагалі не може тривати довго:\n> **I've lost** my phone — I can't call you.\n> The printer **has broken** — we can't print the tickets.\n\nSimple — результат → *What have you done?*\n\n> ❗ Зі **stative verbs** (know, love, want, have у значенні «мати»…) вживаємо **тільки Simple**: **We've known** each other since school. *(детальніше — у вкладці Present Perfect Continuous)*"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\n|  | + | − | ? |\n|---|---|---|---|\n| **Формула** | S + have/has + V3 | S + have/has + not + V3 | Have/Has + S + V3? |\n| **Приклад** | The boys **have washed** the dishes. | I **haven't packed** my bag yet. | **Has** the film **started**? |\n\n- **he / she / it** → **has**; **I / you / we / they** → **have**.\n- V3 — третя форма дієслова (Past Participle) або дієслово із закінченням **-ed**.\n- У запереченні часто скорочують: **haven't / hasn't**.\n- ❗ З маркером **never** частку **not** не ставимо — вийде подвійне заперечення, а це помилка:<br>We **have never seen** snow. *(не ~~haven't never~~)*\n- **Заперечне питання**: Haven't / Hasn't + S + V3?<br>**Hasn't** the parcel **arrived** yet? / **Haven't** you **heard** the news?"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n**just, already, yet, ever, never, so far, up to now, how many, how much, always, often, rarely, occasionally**\n\n> **I've just sent** you the link.\n> My brother **has never ridden** a horse.\n> **Have** you **ever seen** the northern lights?\n\n### Де стоїть маркер\n**just, already, ever, never** — завжди **перед смисловим дієсловом**:\n> **We've already booked** the tickets.\n> Ann **has never tried** surfing.\n> **Have** you **ever been** to Rome?\n\n**recently** — гнучкіший. На **початку** речення він завжди **виділяється комою**:\n> **Recently,** I have read a lot of comics.\n> **I've recently joined** a chess club.\n> **We've visited** Grandma **recently**."
+          },
+          {
+            "type": "theory",
+            "markdown": "### Універсальні маркери: for, since, lately, recently\nВони підходять **обом** часам. Обирайте за тим, на чому акцент — **результат** (Simple) чи **тривалість** (Continuous):\n> **I've worked** at this shop since 2018. *(акцент на результаті)*\n> **I've been working** at this shop since 2018. *(акцент на тривалості)*\n\n### For чи since?\n| for | since |\n|---|---|\n| **тривалість** — відповідає на питання *How long?* | **конкретний момент**, коли дія почалася — питання *Since when?* |\n| **for** + період: година, день, тиждень, місяць, рік… | **since** + момент: дата, день тижня, рік, точний час |\n| We've had our cat **for** six years. | We've had our cat **since** 2019. |\n| He's been reading **for** forty minutes. | He's been reading **since** 7 p.m. |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Типові помилки\n#### 1. Past Simple замість Present Perfect\nДія сталася нещодавно, і ми констатуємо результат — потрібен Present Perfect.<br>❌ I forgot my umbrella again!<br>✅ I **have forgotten** my umbrella again!\n\n#### 2. Друга форма замість третьої\nУ Present Perfect неправильне дієслово стоїть у **третій** формі (V3), а не в другій.<br>❌ I have drank three glasses of water today.<br>✅ I **have drunk** three glasses of water today."
+          }
+        ],
+        "practice": [
+          {
+            "type": "choice",
+            "question": "Oh no! Somebody ___ my sandwich.",
+            "options": [
+              "has eaten",
+              "has been eating"
+            ],
+            "answer": 0,
+            "explanation": "Важливий **результат** — бутерброда вже немає → Present Perfect Simple: **has eaten**."
+          },
+          {
+            "type": "choice",
+            "question": "How many photos ___ today?",
+            "options": [
+              "have you taken",
+              "have you been taking"
+            ],
+            "answer": 0,
+            "explanation": "**How many** питає про кількість, тобто результат → Simple: **have you taken**."
+          },
+          {
+            "type": "choice",
+            "question": "Max and I ___ each other since primary school.",
+            "options": [
+              "have known",
+              "have been knowing"
+            ],
+            "answer": 0,
+            "explanation": "**know** — дієслово стану, у Continuous не вживається → **have known**."
+          },
+          {
+            "type": "choice",
+            "question": "That laptop looks ancient! How long ___ it?",
+            "options": [
+              "have you had",
+              "have you been having"
+            ],
+            "answer": 0,
+            "explanation": "**have** у значенні «мати, володіти» — дієслово стану → **have you had**, навіть із *How long*."
+          },
+          {
+            "type": "choice",
+            "question": "We ___ married since 2018.",
+            "options": [
+              "are",
+              "have been"
+            ],
+            "answer": 1,
+            "explanation": "Стан триває з минулого до тепер і є маркер **since** → Present Perfect: **have been** married."
+          },
+          {
+            "type": "choice",
+            "question": "I ___ this song since I first heard it.",
+            "options": [
+              "'ve loved",
+              "'ve been loving",
+              "обидва варіанти правильні"
+            ],
+            "answer": 0,
+            "explanation": "**love** — дієслово стану, тож тільки Simple: **'ve loved**."
+          },
+          {
+            "type": "choice",
+            "question": "I ___ with my coach four times this month.",
+            "options": [
+              "'ve met",
+              "'ve been meeting",
+              "обидва варіанти правильні"
+            ],
+            "answer": 0,
+            "explanation": "**four times** — кількість разів, результат → Simple: **'ve met**."
+          },
+          {
+            "type": "input",
+            "question": "Mia knows about 500 Japanese words now. → She ___ (learn) about 500 words so far.",
+            "answers": [
+              "has learnt",
+              "has learned",
+              "'s learnt",
+              "'s learned",
+              "She has learnt",
+              "She has learned",
+              "She's learnt",
+              "She's learned"
+            ],
+            "explanation": "Кількість (**500 words**) і маркер **so far** → результат, Simple: **has learnt / has learned**."
+          },
+          {
+            "type": "input",
+            "question": "This season Oscar won a medal three times. → He ___ (win) three medals this season.",
+            "answers": [
+              "has won",
+              "'s won",
+              "He has won",
+              "He's won"
+            ],
+            "explanation": "**three medals** — кількість, результат → Simple. *win* — неправильне дієслово: win – won – **won**."
+          },
+          {
+            "type": "choice",
+            "question": "We ___ been to Japan.",
+            "options": [
+              "haven't never",
+              "have never"
+            ],
+            "answer": 1,
+            "explanation": "З **never** частку *not* не ставимо — вийде подвійне заперечення: We **have never** been to Japan."
+          },
+          {
+            "type": "choice",
+            "question": "___ the guests arrived yet?",
+            "options": [
+              "Hasn't",
+              "Haven't"
+            ],
+            "answer": 1,
+            "explanation": "**the guests** = they → **have**; заперечне питання: **Haven't** the guests arrived yet?"
+          },
+          {
+            "type": "choice",
+            "question": "My sister ___ her driving test!",
+            "options": [
+              "has passed",
+              "have passed"
+            ],
+            "answer": 0,
+            "explanation": "**My sister** = she → **has** + V3: **has passed**."
+          },
+          {
+            "type": "input",
+            "question": "Зроби заперечення: Ira has finished her project. → Ira ___ her project.",
+            "answers": [
+              "hasn't finished",
+              "has not finished",
+              "Ira hasn't finished",
+              "Ira has not finished"
+            ],
+            "explanation": "Заперечення: **has** + **not** + V3 → **hasn't finished**."
+          },
+          {
+            "type": "input",
+            "question": "Зроби питання: Your brother has fixed the bike. → ___ the bike?",
+            "answers": [
+              "has your brother fixed",
+              "Has your brother fixed the bike?"
+            ],
+            "explanation": "У питанні **has** стоїть перед підметом: **Has your brother fixed** the bike?"
+          },
+          {
+            "type": "choice",
+            "question": "Обери правильне речення:",
+            "options": [
+              "I've finished already my essay.",
+              "I've already finished my essay."
+            ],
+            "answer": 1,
+            "explanation": "**already** стоїть **перед смисловим дієсловом**: I've **already finished**."
+          },
+          {
+            "type": "choice",
+            "question": "Обери правильне речення:",
+            "options": [
+              "Has ever she been to London?",
+              "Has she ever been to London?"
+            ],
+            "answer": 1,
+            "explanation": "**ever** стоїть перед смисловим дієсловом, тобто після підмета: Has she **ever been**…?"
+          },
+          {
+            "type": "input",
+            "question": "Встав маркер (just / yet): I've ___ finished my homework, so now I can go out.",
+            "answers": [
+              "just"
+            ],
+            "explanation": "**just** — щойно, і стоїть перед дієсловом. *yet* — у кінці речення й лише в запереченнях і питаннях."
+          },
+          {
+            "type": "input",
+            "question": "Встав маркер (yet / already): Have you finished that book ___?",
+            "answers": [
+              "yet"
+            ],
+            "explanation": "У питаннях у кінці речення вживаємо **yet** — «вже?». *already* стоїть перед дієсловом."
+          },
+          {
+            "type": "choice",
+            "question": "I've had this bike ___ 2021.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 1,
+            "explanation": "**2021** — конкретний момент, коли все почалося → **since**."
+          },
+          {
+            "type": "choice",
+            "question": "They've lived in Lviv ___ three years.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 0,
+            "explanation": "**three years** — період, тривалість → **for**."
+          },
+          {
+            "type": "choice",
+            "question": "She's played tennis ___ she was a little girl.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 1,
+            "explanation": "*she was a little girl* — момент у минулому, з якого все почалося → **since**."
+          },
+          {
+            "type": "choice",
+            "question": "We haven't seen Oleh ___ ages!",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 0,
+            "explanation": "**ages** — період («цілу вічність») → **for**."
+          },
+          {
+            "type": "input",
+            "question": "Виправ помилку: I have been knowing Sam for ages. → I ___ Sam for ages.",
+            "answers": [
+              "have known",
+              "'ve known",
+              "I have known",
+              "I've known"
+            ],
+            "explanation": "**know** — дієслово стану, у Continuous не буває → **have known**."
+          },
+          {
+            "type": "input",
+            "question": "Виправ помилку: I have took three tests this week. → I ___ three tests this week.",
+            "answers": [
+              "have taken",
+              "'ve taken",
+              "I have taken",
+              "I've taken"
+            ],
+            "explanation": "Після have потрібна **третя** форма: take – took – **taken**."
+          },
+          {
+            "type": "input",
+            "question": "Знайомий — фотограф. Запитай його (how many / weddings / you / photograph?):",
+            "answers": [
+              "How many weddings have you photographed?"
+            ],
+            "explanation": "**How many** — кількість, результат → Simple: How many weddings **have you photographed**?"
+          },
+          {
+            "type": "input",
+            "question": "Друг збирає гроші на велосипед. Запитай його (how much money / you / save?):",
+            "answers": [
+              "How much money have you saved?"
+            ],
+            "explanation": "**How much** — кількість → Simple: How much money **have you saved**?"
+          }
+        ]
+      },
+      {
+        "id": "present-perfect-continuous",
+        "title": "Present Perfect Continuous",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Present Perfect Continuous — тривалість\nСама назва (*continuous*) підказує: дія **триває** деякий час. Present Perfect Continuous вживаємо, коли треба зробити **акцент на тривалості**.\n\nHe **has been painting** the fence since lunch. *(наголос на тому, як довго це триває)*<br>We **have been planning** our holiday for weeks. *(наголос на процесі)*\n\n> Хочемо показати не результат, а тривалість — додаємо Continuous-частину (**been** + V-ing) і маркер часу.\n\n### How long?\nТривалість легко впізнати за питаннями **How long…?**:<br>How long **have** you **been studying** English?<br>How long **has** it **been snowing**?\n\n### Видно наслідки дії\nPresent Perfect Continuous — коли ми **бачимо наслідки** дії, яка тривала деякий час і щойно закінчилась:\n> — Your hands are all blue! — **I've been painting** the walls.\n> — Why is Kate out of breath? — **She's been running**.\n\nContinuous — процес + наслідки → *What have you been doing?*\n\n🔁 Ще — коли дія **триває останнім часом** (recently, lately, over the last few days…)."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n- **for** + період часу — акцент на тривалості: *for an hour, for ages, for three weeks, for years*<br>She **has been learning** the guitar **for** two years.\n- **since** + конкретний момент — коли дія почалася: *since Friday, since 2019, since lunch, since we moved here*<br>The boys **have been playing** outside **since** ten o'clock.\n- **all** + період — дія тривала безперервно: *all morning, all evening, all weekend, all night*<br>The baby **has been crying** **all** night.\n- **lately / recently** — повторювана або нещодавня дія, наслідки якої є зараз:<br>My dad **has been working** from home **lately**.<br>I **haven't been eating** much **recently**.\n- **over the last / over the past** + період — дія тривала протягом періоду аж до тепер: *over the last month, over the past few years*<br>Prices **have been going** up **over the last** few months.\n- **how long…?**<br>How long **have** you **been playing** chess?\n\n**recently** на початку речення виділяється комою:\n> **Recently,** Olga has been cycling to work.\n> He has **recently** been feeling much better.\n> The twins have been arguing a lot **recently**.\n\n*for, since, lately, recently* — універсальні, підходять і Simple (детальніше — у вкладці Present Perfect Simple)."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\n|  | + | − | ? |\n|---|---|---|---|\n| **Формула** | S + have/has + been + V-ing | S + haven't/hasn't + been + V-ing | Have/Has + S + been + V-ing? |\n| **Приклад** | They **have been arguing** all evening. | Tom **hasn't been sleeping** well. | **Have** you **been crying**? |\n\n- **Заперечне питання**: Haven't / Hasn't + S + been + V-ing?<br>**Hasn't** she **been training** for the race? / **Haven't** we **been driving** for too long?\n\n### Як додати -ing\nЗазвичай просто **+ing**: read → reading, go → going, jump → jumping\n- дієслово закінчується на **-e** → **e** прибираємо: smile → smiling, ride → riding, bake → baking\n- ❗ але це не стосується **-ee, -ie, -oe**: agree → agreeing\n- **один склад**, в кінці **одна приголосна після голосної**, наголос на останньому складі → приголосна **подвоюється**: swim → swimming, get → getting, plan → planning\n- закінчується на **-ie** → **ie** стає **y**: tie → tying\n- закінчується на **-c** → додаємо **k**: mimic → mimicking, panic → panicking"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Коли Continuous не можна: stative verbs\nStative verbs описують **стан**, а не дію:\n- 🧠 думки: know, believe, understand, think *(у значенні «мати думку»)*, remember, agree\n- ❤️ емоції: love, like, hate, want, need, prefer\n- 👀 відчуття та сприйняття: see, hear, smell, taste, feel\n- 🔑 власність: have, own, possess, belong\n- 📌 інше: be, seem, appear, consist, contain, weigh, cost\n\n> ❗ Stative verbs **не ставимо в Continuous** у жодному часі — і в Present Perfect Continuous теж.\n\n❌ We've been knowing each other since school.<br>✅ **We've known** each other since school.\n\n❌ He has been wanting a puppy for years.<br>✅ He **has wanted** a puppy for years.\n\n**Виняток — have:**\n- **have** = володіти, мати → stative: They **have had** this flat since 2015.\n- **have** = певна активність → можна Continuous: **I've been having** a lot of tests at school lately.\n\n👉 Повний список і пояснення — у довіднику [Stative Verbs](/guide/stative-verbs)."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Simple чи Continuous? Підсумок\n| Present Perfect Simple | Present Perfect Continuous |\n|---|---|\n| результат важливіший за саму дію | акцент на тривалості дії |\n| відповідає на **How many?** (кількість) | відповідає на **How long?** (тривалість) |\n| факт дії в минулому, що впливає на теперішнє | дія щойно закінчилась, і наслідки видно зараз |\n| вживається зі stative verbs | не вживається зі stative verbs |\n| | 🔁 дія триває останнім часом (recently, lately, over the last few days…) |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Типові помилки\n#### 1. Stative verb у Continuous\n❌ Sofia has been believing in ghosts since childhood.<br>✅ Sofia **has believed** in ghosts since childhood.\n\n#### 2. Маркер тривалості, а час — Simple\n**all morning / all day / all evening** показують тривалість, тож логічніший Continuous.<br>❌ They have played video games all evening.<br>✅ They **have been playing** video games all evening.\n\n#### 3. Помилка в написанні -ing\n❌ Ben has been writeing his essay since lunch.<br>✅ Ben has been **writing** his essay since lunch. *(-e перед -ing відпадає)*\n\n#### 4. Не на своєму місці recently\n❌ We recently have been feeling very tired.<br>✅ **Recently,** we have been feeling very tired.<br>✅ We have been feeling very tired **recently**.\n\n> 😉 Перевір себе жартом:\n> — I've been shouting at the football match for two hours.\n> — No wonder you've lost your voice!\n>\n> Зрозуміло, чому в першому реченні Continuous, а в другому Simple? Тоді ти вже розбираєшся в цих часах!"
+          }
+        ],
+        "practice": [
+          {
+            "type": "choice",
+            "question": "Lena ___ the piano for an hour — her fingers hurt.",
+            "options": [
+              "has played",
+              "has been playing"
+            ],
+            "answer": 1,
+            "explanation": "Акцент на **тривалості** (*for an hour*) і видно наслідки — болять пальці → **has been playing**."
+          },
+          {
+            "type": "choice",
+            "question": "How long ___ for the bus?",
+            "options": [
+              "have you waited",
+              "have you been waiting"
+            ],
+            "answer": 1,
+            "explanation": "**How long** питає про тривалість → Continuous: **have you been waiting**."
+          },
+          {
+            "type": "choice",
+            "question": "Why are your jeans so dirty? — I ___ in the garden.",
+            "options": [
+              "have worked",
+              "have been working"
+            ],
+            "answer": 1,
+            "explanation": "Брудні джинси — **видимий наслідок** дії, що тривала → **have been working**."
+          },
+          {
+            "type": "choice",
+            "question": "The streets are wet. It ___.",
+            "options": [
+              "has rained",
+              "has been raining"
+            ],
+            "answer": 1,
+            "explanation": "Мокрі вулиці — наслідок дощу, який тривав і щойно закінчився → **has been raining**."
+          },
+          {
+            "type": "choice",
+            "question": "How long ___ at this school?",
+            "options": [
+              "have you studied",
+              "have you been studying",
+              "обидва варіанти правильні"
+            ],
+            "answer": 2,
+            "explanation": "**study** — не дієслово стану, а *How long* підходить обом часам. Різниця лише в акценті — тому правильні **обидва варіанти**."
+          },
+          {
+            "type": "choice",
+            "question": "They ___ in this town for long.",
+            "options": [
+              "haven't lived",
+              "haven't been living",
+              "обидва варіанти правильні"
+            ],
+            "answer": 2,
+            "explanation": "**live** з **for** вживають і в Simple, і в Continuous — **обидва варіанти** правильні."
+          },
+          {
+            "type": "input",
+            "question": "Mia started learning Japanese a year ago and she still learns it. → She ___ (learn) Japanese for a year.",
+            "answers": [
+              "has been learning",
+              "'s been learning",
+              "She has been learning",
+              "She's been learning"
+            ],
+            "explanation": "Дія почалася рік тому й триває досі, акцент на тривалості (**for a year**) → **has been learning**."
+          },
+          {
+            "type": "input",
+            "question": "Oscar began swimming when he was six. → He ___ (swim) since he was six.",
+            "answers": [
+              "has been swimming",
+              "'s been swimming",
+              "He has been swimming",
+              "He's been swimming"
+            ],
+            "explanation": "Тривалість від моменту в минулому (**since**) → **has been swimming**. *swim* → подвоюємо m."
+          },
+          {
+            "type": "input",
+            "question": "I gave up sweets three months ago. → I ___ (not / eat) any sweets for three months.",
+            "answers": [
+              "haven't eaten",
+              "have not eaten",
+              "haven't been eating",
+              "have not been eating",
+              "I haven't eaten",
+              "I have not eaten",
+              "I haven't been eating",
+              "I have not been eating"
+            ],
+            "explanation": "Підходять обидва часи: **haven't eaten** (факт) або **haven't been eating** (акцент на тривалості)."
+          },
+          {
+            "type": "choice",
+            "question": "I've been waiting ___ ten o'clock.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 1,
+            "explanation": "**ten o'clock** — конкретний момент початку → **since**."
+          },
+          {
+            "type": "choice",
+            "question": "The kids have been drawing ___ half an hour.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 0,
+            "explanation": "**half an hour** — тривалість → **for**."
+          },
+          {
+            "type": "choice",
+            "question": "It's been snowing ___ the lesson began.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 1,
+            "explanation": "*the lesson began* — момент, з якого почався сніг → **since**."
+          },
+          {
+            "type": "choice",
+            "question": "He's been coughing ___ a couple of days.",
+            "options": [
+              "for",
+              "since"
+            ],
+            "answer": 0,
+            "explanation": "**a couple of days** — період → **for**."
+          },
+          {
+            "type": "choice",
+            "question": "Обери правильне речення:",
+            "options": [
+              "Recently, we have been training a lot.",
+              "Recently we have been training a lot."
+            ],
+            "answer": 0,
+            "explanation": "**Recently** на початку речення завжди відділяємо **комою**."
+          },
+          {
+            "type": "choice",
+            "question": "Grandpa ___ been feeling well lately.",
+            "options": [
+              "hasn't",
+              "haven't"
+            ],
+            "answer": 0,
+            "explanation": "**Grandpa** = he → **hasn't**."
+          },
+          {
+            "type": "input",
+            "question": "Зроби питання: They have been waiting long. → ___ waiting long?",
+            "answers": [
+              "have they been",
+              "Have they been waiting long?"
+            ],
+            "explanation": "У питанні **have** виходить на перше місце: **Have they been** waiting long?"
+          },
+          {
+            "type": "input",
+            "question": "-ing: hope →",
+            "answers": [
+              "hoping"
+            ],
+            "explanation": "Німе **-e** в кінці прибираємо: **hoping**."
+          },
+          {
+            "type": "input",
+            "question": "-ing: shop →",
+            "answers": [
+              "shopping"
+            ],
+            "explanation": "Один склад, голосна + приголосна → подвоюємо **p**: **shopping**."
+          },
+          {
+            "type": "input",
+            "question": "-ing: tie →",
+            "answers": [
+              "tying"
+            ],
+            "explanation": "**-ie** → **y** + -ing: **tying**."
+          },
+          {
+            "type": "input",
+            "question": "-ing: mimic →",
+            "answers": [
+              "mimicking"
+            ],
+            "explanation": "Закінчується на **-c** → додаємо **k**: **mimicking**."
+          },
+          {
+            "type": "input",
+            "question": "-ing: agree →",
+            "answers": [
+              "agreeing"
+            ],
+            "explanation": "Після **-ee** літера **e** лишається: **agreeing**."
+          },
+          {
+            "type": "input",
+            "question": "Виправ помилку: He has cooked all afternoon. → He ___ all afternoon.",
+            "answers": [
+              "has been cooking",
+              "'s been cooking",
+              "He has been cooking",
+              "He's been cooking"
+            ],
+            "explanation": "**all afternoon** — маркер тривалості, тож логічніший Continuous: **has been cooking**."
+          },
+          {
+            "type": "input",
+            "question": "Виправ помилку: They have been rideing their bikes since morning. → They have been ___ their bikes since morning.",
+            "answers": [
+              "riding"
+            ],
+            "explanation": "**ride** закінчується на німе **-e** → **e** відпадає: **riding**."
+          },
+          {
+            "type": "input",
+            "question": "Подруга вчить корейську. Запитай її (how long / you / learn / Korean?):",
+            "answers": [
+              "How long have you been learning Korean?"
+            ],
+            "explanation": "**How long** + дія, що триває → Continuous: How long **have you been learning** Korean?"
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "words": [],
+    "practice": []
+  }
+}

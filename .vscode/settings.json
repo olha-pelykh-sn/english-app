@@ -1,0 +1,18 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "/public/lessons/lesson-*.json"
+      ],
+      "url": "./public/lessons/lesson.schema.json"
+    },
+    {
+      "fileMatch": [
+        "/public/guides/*.json",
+        "!/public/guides/index.json",
+        "!/public/guides/guide.schema.json"
+      ],
+      "url": "./public/guides/guide.schema.json"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+.block-list {
+  display: grid;
+  gap: 16px;
+}

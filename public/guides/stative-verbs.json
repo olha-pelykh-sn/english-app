@@ -1,0 +1,211 @@
+{
+  "$schema": "./guide.schema.json",
+  "id": "stative-verbs",
+  "title": "Stative Verbs",
+  "subtitle": "Дієслова стану: що це і чому вони не дружать з Continuous",
+  "theory": [
+    {
+      "type": "theory",
+      "markdown": "## Що таке stative verbs\n**Stative verbs** (дієслова стану) описують не дію, а **стан**: що ми думаємо, відчуваємо, сприймаємо або чим володіємо.\n\nЇх протилежність — **dynamic verbs** (дієслова дії): *run, cook, write, build*. Дія має початок і кінець, її можна «бачити в процесі».\n\n> 🏃 Dynamic: Tom **is running** to the bus stop. *(процес, відбувається просто зараз)*\n> 🧠 Stative: Tom **knows** the bus timetable. *(стан — «знання» не відбувається як процес)*\n\n### Головне правило\nStative verbs **не вживаються в Continuous-часах** — ні в Present Continuous, ні в Past Continuous, ні в Present Perfect Continuous. Навіть якщо говоримо про «зараз», беремо **Simple**:\n\n❌ I am needing your help right now.<br>✅ I **need** your help right now.\n\n❌ She has been owning this car since 2020.<br>✅ She **has owned** this car since 2020."
+    },
+    {
+      "type": "theory",
+      "markdown": "## Групи дієслів стану\n| 🧠 Thoughts — думки | ❤️ Emotions — емоції | 👀 Senses — відчуття | 🏠 Possession — власність |\n|---|---|---|---|\n| know | love | see | have |\n| believe | like | hear | own |\n| understand | dislike | smell | possess |\n| realise | hate | taste | belong |\n| remember | prefer | feel | include |\n| forget | want | notice | lack |\n| think | need | observe | involve |\n| suppose | desire | perceive | require |\n| mean | fear |  | consist of |\n| recognise | envy |  |  |\n| doubt | care |  |  |\n| consider | adore |  |  |\n| guess | detest |  |  |\n| expect | respect |  |  |\n|  | appreciate |  |  |\n\n**Also:** *be, seem, appear, cost, fit, matter, weigh, depend (on), suit, differ*\n\n> 💡 Як перевірити: спитай себе — **чи можна це «робити» як процес**, що почався й скоро закінчиться? *Cook* — так, *know* — ні. Якщо ні — це stative verb."
+    },
+    {
+      "type": "theory",
+      "markdown": "## Приклади з кожної групи\n**🧠 Думки**\n> I **don't understand** this joke.\n> Do you **remember** her phone number?\n\n**❤️ Емоції**\n> My little brother **hates** broccoli.\n> We **prefer** tea to coffee.\n\n**👀 Відчуття**\n> I **hear** music from the flat upstairs.\n> This soup **smells** amazing!\n\n**🏠 Власність**\n> This bike **belongs** to my sister.\n> The price **includes** breakfast.\n\n**📌 Also**\n> The tickets **cost** 20 euros.\n> These jeans **don't fit** me any more."
+    },
+    {
+      "type": "theory",
+      "markdown": "## Дієслова з двома значеннями\nДеякі дієслова бувають і **stative**, і **dynamic** — залежно від значення. У значенні дії вони можуть стояти в Continuous:\n\n| Дієслово | Stative — стан (Simple) | Dynamic — дія (можна Continuous) |\n|---|---|---|\n| **think** | мати думку<br>I **think** this film is boring. | обмірковувати<br>**I'm thinking** about my holiday. |\n| **have** | мати, володіти<br>She **has** two cats. | дія: їсти, брати душ, проводити час<br>**She's having** breakfast. |\n| **see** | бачити<br>I **see** a rainbow! | зустрічатися<br>**I'm seeing** my friends tonight. |\n| **taste** | мати смак<br>This cake **tastes** sweet. | куштувати<br>Mum **is tasting** the soup. |\n| **smell** | мати запах<br>The roses **smell** lovely. | нюхати<br>The dog **is smelling** my bag. |\n| **feel** | мати думку<br>I **feel** you're right. | почуватися (фізично)<br>**I'm feeling** tired today. |\n| **weigh** | мати вагу<br>The suitcase **weighs** 20 kilos. | зважувати<br>The shop assistant **is weighing** the apples. |\n| **be** | постійна риса<br>Max **is** polite. | поводитися так зараз<br>Max **is being** rude today. |\n\n> 😉 *I'm lovin' it* — рекламне гасло, яке навмисно порушує правило, щоб звучати емоційно. У звичайному мовленні кажемо **I love it**."
+    },
+    {
+      "type": "theory",
+      "markdown": "## Типові помилки\n#### 1. Continuous замість Simple\n❌ I am believing you.<br>✅ I **believe** you.\n\n#### 2. Маркер «зараз» збиває з пантелику\n*now, at the moment* підштовхують до Continuous, але stative verb лишається в Simple.<br>❌ We are wanting to go home now.<br>✅ We **want** to go home now.\n\n#### 3. Present Perfect Continuous зі stative verb\n❌ They have been knowing each other for ten years.<br>✅ They **have known** each other for ten years.\n\n#### 4. Плутанина з двозначними дієсловами\n❌ I'm thinking that he is right. *(це думка, а не процес)*<br>✅ I **think** that he is right.<br>✅ **I'm thinking** about what to cook. *(обмірковую — процес)*"
+    }
+  ],
+  "practice": [
+    {
+      "type": "choice",
+      "question": "Що з цього stative verb?",
+      "options": [
+        "run",
+        "believe",
+        "cook"
+      ],
+      "answer": 1,
+      "explanation": "**believe** описує думку, стан — це stative verb. *run* і *cook* — дії."
+    },
+    {
+      "type": "choice",
+      "question": "Що з цього stative verb?",
+      "options": [
+        "belong",
+        "write",
+        "build"
+      ],
+      "answer": 0,
+      "explanation": "**belong** — «належати», це власність, тобто стан. *write* і *build* — дії."
+    },
+    {
+      "type": "choice",
+      "question": "Що з цього dynamic verb?",
+      "options": [
+        "prefer",
+        "own",
+        "swim"
+      ],
+      "answer": 2,
+      "explanation": "**swim** — дія, яку можна робити в процесі. *prefer* і *own* — дієслова стану."
+    },
+    {
+      "type": "choice",
+      "question": "I ___ what you mean.",
+      "options": [
+        "understand",
+        "am understanding"
+      ],
+      "answer": 0,
+      "explanation": "**understand** — думка, stative verb → тільки Simple: **understand**."
+    },
+    {
+      "type": "choice",
+      "question": "Look! The kids ___ a snowman.",
+      "options": [
+        "build",
+        "are building"
+      ],
+      "answer": 1,
+      "explanation": "**build** — дія, і *Look!* показує процес просто зараз → **are building**."
+    },
+    {
+      "type": "choice",
+      "question": "This coat ___ to my grandpa.",
+      "options": [
+        "belongs",
+        "is belonging"
+      ],
+      "answer": 0,
+      "explanation": "**belong** — власність, stative verb → **belongs**, без Continuous."
+    },
+    {
+      "type": "choice",
+      "question": "Shh! I ___ about the answer.",
+      "options": [
+        "think",
+        "am thinking"
+      ],
+      "answer": 1,
+      "explanation": "**think about** = обмірковувати — це процес, тож Continuous можна: **am thinking**."
+    },
+    {
+      "type": "choice",
+      "question": "I ___ this plan is a bad idea.",
+      "options": [
+        "think",
+        "am thinking"
+      ],
+      "answer": 0,
+      "explanation": "**think** = мати думку — стан → Simple: **think**."
+    },
+    {
+      "type": "choice",
+      "question": "We ___ lunch in the garden at the moment.",
+      "options": [
+        "have",
+        "are having"
+      ],
+      "answer": 1,
+      "explanation": "**have lunch** = обідати — це дія, а не володіння → **are having**."
+    },
+    {
+      "type": "choice",
+      "question": "My uncle ___ a small boat.",
+      "options": [
+        "has",
+        "is having"
+      ],
+      "answer": 0,
+      "explanation": "**have** = мати, володіти — стан → Simple: **has**."
+    },
+    {
+      "type": "choice",
+      "question": "Mmm, this pie ___ delicious!",
+      "options": [
+        "tastes",
+        "is tasting"
+      ],
+      "answer": 0,
+      "explanation": "**taste** = мати смак — стан → Simple: **tastes**."
+    },
+    {
+      "type": "choice",
+      "question": "Why ___ so silly today? It's not like you.",
+      "options": [
+        "are you",
+        "are you being"
+      ],
+      "answer": 1,
+      "explanation": "**be** + *today* = поводитися так зараз, а не постійна риса → **are you being**."
+    },
+    {
+      "type": "input",
+      "question": "Виправ помилку: I am knowing the way. → I ___ the way.",
+      "answers": [
+        "know",
+        "I know"
+      ],
+      "explanation": "**know** — stative verb, у Continuous не буває → **know**."
+    },
+    {
+      "type": "input",
+      "question": "Виправ помилку: She is wanting a new phone. → She ___ a new phone.",
+      "answers": [
+        "wants",
+        "She wants"
+      ],
+      "explanation": "**want** — бажання, stative verb → Simple: **wants**."
+    },
+    {
+      "type": "input",
+      "question": "Виправ помилку: This book is costing 15 dollars. → This book ___ 15 dollars.",
+      "answers": [
+        "costs",
+        "This book costs"
+      ],
+      "explanation": "**cost** — зі списку Also, стан → **costs**."
+    },
+    {
+      "type": "input",
+      "question": "Виправ помилку: We have been owning this house for years. → We ___ this house for years.",
+      "answers": [
+        "have owned",
+        "'ve owned",
+        "We have owned",
+        "We've owned"
+      ],
+      "explanation": "**own** — власність, тож навіть із *for years* тільки Simple: **have owned**."
+    },
+    {
+      "type": "input",
+      "question": "Постав у правильну форму: Right now I ___ (need) a cup of coffee.",
+      "answers": [
+        "need",
+        "I need"
+      ],
+      "explanation": "**need** — stative verb. Навіть із *right now* лишаємо Simple: **need**."
+    },
+    {
+      "type": "input",
+      "question": "Постав у правильну форму: At the moment Ann ___ (not / remember) his name.",
+      "answers": [
+        "doesn't remember",
+        "does not remember",
+        "Ann doesn't remember",
+        "Ann does not remember"
+      ],
+      "explanation": "**remember** — думка, stative verb → Simple: **doesn't remember**, попри *at the moment*."
+    }
+  ]
+}

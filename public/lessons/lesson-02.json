@@ -1,0 +1,188 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "lesson-02",
+  "number": 2,
+  "title": "Present Simple: negatives",
+  "previousLessonId": "lesson-01",
+  "grammar": {
+    "theory": [
+      {
+        "type": "theory",
+        "markdown": "## Negatives\nI **don't** like... / She **doesn't** like...\n\n- I / you / we / they + **don't** (do not) + дієслово\n- he / she / it + **doesn't** (does not) + дієслово\n\n> ⚠️ Після **doesn't** дієслово **без -s**: She doesn't ~~likes~~ **like** milk.",
+        "image": "images/l2-grammar.svg"
+      }
+    ],
+    "practice": [
+      {
+        "type": "choice",
+        "question": "She ___ like milk.",
+        "options": [
+          "don't",
+          "doesn't"
+        ],
+        "answer": 1,
+        "explanation": "**She** — he/she/it, тож у запереченні **doesn't**. *don't* — для I/you/we/they."
+      },
+      {
+        "type": "choice",
+        "question": "We ___ go to school on Sunday.",
+        "options": [
+          "don't",
+          "doesn't"
+        ],
+        "answer": 0,
+        "explanation": "**We** → заперечення з **don't**. *doesn't* — тільки для he/she/it."
+      },
+      {
+        "type": "choice",
+        "question": "He doesn't ___ tea.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking"
+        ],
+        "answer": 1,
+        "explanation": "Після **doesn't** дієслово стоїть у початковій формі, без -s: **drink**. Закінчення вже «забрав» does."
+      },
+      {
+        "type": "input",
+        "question": "They ___ (not/play) tennis.",
+        "answers": [
+          "don't play",
+          "do not play"
+        ],
+        "explanation": "**They** → **don't** + дієслово без змін: **don't play**."
+      },
+      {
+        "type": "input",
+        "question": "My brother ___ (not/watch) cartoons.",
+        "answers": [
+          "doesn't watch",
+          "does not watch"
+        ],
+        "explanation": "**My brother** = he → **doesn't** + дієслово без -es: **doesn't watch**."
+      },
+      {
+        "type": "input",
+        "question": "I ___ (not/like) homework.",
+        "answers": [
+          "don't like",
+          "do not like"
+        ],
+        "explanation": "З **I** заперечення будуємо через **don't**: **don't like**."
+      },
+      {
+        "type": "listening",
+        "audio": "audio/l2-listening.wav",
+        "questions": [
+          {
+            "type": "choice",
+            "question": "What does Anna drink in the morning?",
+            "options": [
+              "milk",
+              "juice",
+              "tea"
+            ],
+            "answer": 1,
+            "explanation": "У записі Anna зранку п'є сік — **juice**."
+          },
+          {
+            "type": "input",
+            "question": "Anna has lunch at home with her ___.",
+            "answers": [
+              "grandma",
+              "grandmother",
+              "granny"
+            ],
+            "explanation": "У записі Anna обідає вдома з бабусею — **grandma**."
+          }
+        ]
+      }
+    ]
+  },
+  "vocabulary": {
+    "words": [
+      {
+        "en": "breakfast",
+        "uk": "сніданок",
+        "transcription": "/ˈbrekfəst/",
+        "image": "images/breakfast.svg",
+        "example": "I have breakfast at 8."
+      },
+      {
+        "en": "lunch",
+        "uk": "обід",
+        "transcription": "/lʌntʃ/",
+        "image": "images/lunch.svg",
+        "example": "We have lunch at school."
+      },
+      {
+        "en": "milk",
+        "uk": "молоко",
+        "transcription": "/mɪlk/",
+        "image": "images/milk.svg",
+        "example": "She doesn't like milk."
+      },
+      {
+        "en": "juice",
+        "uk": "сік",
+        "transcription": "/dʒuːs/",
+        "image": "images/juice.svg",
+        "example": "I drink orange juice."
+      },
+      {
+        "en": "tea",
+        "uk": "чай",
+        "transcription": "/tiː/",
+        "image": "images/tea.svg",
+        "example": "My mum drinks tea with lemon."
+      }
+    ],
+    "notes": [
+      {
+        "type": "theory",
+        "markdown": "### Лічильні чи ні?\n**milk, juice, tea** — незлічувані: кажемо *some milk*, а не ~~a milk~~.\n\nАле: **a cup of tea**, **a glass of milk**."
+      }
+    ],
+    "practice": [
+      {
+        "type": "input",
+        "question": "сніданок → ?",
+        "answers": [
+          "breakfast"
+        ],
+        "explanation": "**breakfast** — сніданок: *have breakfast* — снідати."
+      },
+      {
+        "type": "input",
+        "question": "сік → ?",
+        "answers": [
+          "juice"
+        ],
+        "explanation": "**juice** — сік: *a glass of orange juice*."
+      },
+      {
+        "type": "choice",
+        "question": "lunch — це…",
+        "options": [
+          "сніданок",
+          "обід",
+          "вечеря"
+        ],
+        "answer": 1,
+        "explanation": "**lunch** — обід. *breakfast* — сніданок, *dinner* — вечеря."
+      },
+      {
+        "type": "choice",
+        "question": "a cup of ___",
+        "options": [
+          "tea",
+          "breakfast",
+          "lunch"
+        ],
+        "answer": 0,
+        "explanation": "**a cup of tea** — чашка чаю. *breakfast* і *lunch* — це прийоми їжі, а не напої."
+      }
+    ]
+  }
+}

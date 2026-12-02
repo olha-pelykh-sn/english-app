@@ -1,0 +1,47 @@
+<p class="eyebrow">English lessons <span class="pill">Обери урок</span></p>
+<h1>Уроки англійської</h1>
+
+@let s = state();
+@if (s.status === 'loading') {
+  <p class="muted">Завантаження…</p>
+} @else if (s.status === 'error') {
+  <p class="message message--error">Не вдалося завантажити список уроків.</p>
+} @else {
+  <ul class="lesson-list">
+    @for (lesson of s.lessons; track lesson.id) {
+      <li>
+        <a class="lesson-link" [routerLink]="['/lesson', lesson.id]">
+          <span class="badge">{{ lesson.number }}</span>
+          <span class="lesson-text">
+            <span class="lesson-num">Урок {{ lesson.number }}.</span>
+            <span class="lesson-title">{{ lesson.title }}</span>
+          </span>
+          <span class="lesson-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    } @empty {
+      <li class="muted">Уроків поки немає.</li>
+    }
+  </ul>
+}
+
+@if (guides().length) {
+  <h2 class="section-title">Довідники</h2>
+  <ul class="lesson-list">
+    @for (guide of guides(); track guide.id) {
+      <li>
+        <a class="lesson-link lesson-link--guide" [routerLink]="['/guide', guide.id]">
+          <span class="badge" aria-hidden="true">📘</span>
+          <span class="lesson-text">
+            <span class="lesson-num">Grammar guide</span>
+            <span class="lesson-title">{{ guide.title }}</span>
+            @if (guide.subtitle) {
+              <span class="guide-subtitle">{{ guide.subtitle }}</span>
+            }
+          </span>
+          <span class="lesson-arrow" aria-hidden="true">→</span>
+        </a>
+      </li>
+    }
+  </ul>
+}

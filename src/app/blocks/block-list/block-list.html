@@ -1,0 +1,30 @@
+<div class="block-list">
+  @for (item of items(); track item) {
+    @let b = item.block;
+    @switch (b.type) {
+      @case ('theory') {
+        <app-theory-block [block]="b" />
+      }
+      @case ('choice') {
+        <app-choice-block [block]="b" (answered)="onAnswered($event)" />
+      }
+      @case ('input') {
+        <app-input-block [block]="b" (answered)="onAnswered($event)" />
+      }
+      @case ('listening') {
+        <app-listening-block [block]="b">
+          <app-block-list [blocks]="b.questions" [showScore]="false" (answered)="onAnswered($event)" />
+        </app-listening-block>
+      }
+    }
+  }
+</div>
+
+@if (showScore() && total() > 0) {
+  <app-score-summary
+    [correct]="correct()"
+    [answered]="answeredCount()"
+    [total]="total()"
+    (retry)="retry()"
+  />
+}

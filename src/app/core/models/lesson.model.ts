@@ -1,0 +1,127 @@
+export interface Word {
+  en: string;
+  uk: string;
+  image?: string; // шлях відносно public/, напр. "images/breakfast.png"
+  example?: string;
+  transcription?: string;
+}
+
+export type Block =
+  | { type: 'theory'; markdown: string; image?: string }
+  | { type: 'choice'; question: string; options: string[]; answer: number; explanation?: string } // answer = індекс
+  | { type: 'input'; question: string; answers: string[]; explanation?: string } // усі прийнятні варіанти
+  // explanation — показується після відповіді (і правильної, і ні)
+  | { type: 'listening'; audio: string; questions: Block[] };
+
+export type BlockType = Block['type'];
+export type BlockOf<T extends BlockType> = Extract<Block, { type: T }>;
+export type TheoryBlock = BlockOf<'theory'>;
+export type ChoiceBlock = BlockOf<'choice'>;
+export type InputBlock = BlockOf<'input'>;
+export type ListeningBlock = BlockOf<'listening'>;
+
+export interface Lesson {
+  $schema?: string;
+  id: string;
+  number: number;
+  title: string;
+  previousLessonId?: string;
+  review?: Block[]; // якщо немає — повторення генерується автоматично
+  grammar: Grammar;
+  vocabulary: { words: Word[]; notes?: Block[]; practice: Block[] };
+}
+
+/** Підсекція граматики, напр. «Present Simple» і «Present Continuous» в одному уроці. */
+export interface GrammarTopic {
+  id: string; // для URL: ?topic=<id>
+  title: string;
+  theory: Block[];
+  practice: Block[];
+}
+
+/**
+ * Або одна тема (theory + practice), або кілька підсекцій (topics).
+ * Якщо задано topics, theory / practice можна не писати.
+ */
+export interface Grammar {
+  theory?: Block[];
+  practice?: Block[];
+  topics?: GrammarTopic[];
+  /** Спільне для всіх тем (напр. порівняння часів і типові помилки). */
+  shared?: SharedGrammar;
+}
+
+/**
+ * theory — на вкладці «Граматика» під обраною темою, хоч яку обрано;
+ * practice — на вкладці «Граматика: тести» окремою підвкладкою з назвою title.
+ */
+export interface SharedGrammar {
+  title?: string;
+  theory?: Block[];
+  practice?: Block[];
+}
+
+/** id підвкладки зі спільними тестами (?topic=shared) — не використовуйте його для власних тем. */
+export const SHARED_TOPIC_ID = 'shared';
+
+
+/** Усі теми граматики уроку. Урок без topics → одна тема без назви. */
+export function grammarTopics(grammar: Grammar): GrammarTopic[] {
+  if (grammar.topics?.length) return grammar.topics;
+  return [{ id: 'main', title: '', theory: grammar.theory ?? [], practice: grammar.practice ?? [] }];
+}
+
+/** Усі граматичні вправи уроку з усіх тем (для автоповторення й лічильника завдань). */
+export function allGrammarPractice(grammar: Grammar): Block[] {
+  return [...grammarTopics(grammar).flatMap((t) => t.practice), ...(grammar.shared?.practice ?? [])];
+}
+
+/** Теми для вкладки «Граматика: тести»: теми уроку + підвкладка зі спільними тестами, якщо вони є. */
+export function grammarPracticeTopics(grammar: Grammar): GrammarTopic[] {
+  const topics = grammarTopics(grammar);
+  const practice = grammar.shared?.practice ?? [];
+  if (!practice.length) return topics;
+  const title = grammar.shared?.title || 'Усі теми разом';
+  return [...topics, { id: SHARED_TOPIC_ID, title, theory: [], practice }];
+}
+
+/** Довідник — окрема сторінка з теорією і тестами, не прив'язана до уроку (напр. stative verbs). */
+export interface Guide {
+  $schema?: string;
+  id: string;
+  title: string;
+  subtitle?: string;
+  theory: Block[];
+  practice: Block[];
+}
+
+export interface GuideMeta {
+  id: string;
+  title: string;
+  subtitle?: string;
+}
+
+export interface LessonMeta {
+  id: string;
+  number: number;
+  title: string;
+}
+
+/** Кількість блоків, які перевіряються (choice / input), включно з вкладеними в listening. */
+export function countGradable(blocks: readonly Block[]): number {
+  let total = 0;
+  for (const b of blocks) {
+    switch (b.type) {
+      case 'choice':
+      case 'input':
+        total++;
+        break;
+      case 'listening':
+        total += countGradable(b.questions);
+        break;
+      case 'theory':
+        break;
+    }
+  }
+  return total;
+}

@@ -1,0 +1,177 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "lesson.schema.json",
+  "title": "Урок англійської",
+  "description": "Формат файлу уроку (public/lessons/lesson-XX.json).",
+  "type": "object",
+  "required": ["id", "number", "title", "grammar", "vocabulary"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "description": "Збігається з назвою файлу без .json, напр. \"lesson-03\".",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "number": { "type": "integer", "minimum": 1, "description": "Номер уроку." },
+    "title": { "type": "string", "minLength": 1, "description": "Назва уроку." },
+    "previousLessonId": {
+      "type": "string",
+      "description": "id попереднього уроку — з нього автоматично збирається повторення."
+    },
+    "review": {
+      "description": "Власні блоки повторення. Якщо не задано — повторення генерується з попереднього уроку.",
+      "$ref": "#/definitions/blocks"
+    },
+    "grammar": {
+      "type": "object",
+      "description": "Або theory + practice (одна тема), або topics (кілька підсекцій, напр. Present Simple і Present Continuous).",
+      "additionalProperties": false,
+      "properties": {
+        "theory": { "description": "Вкладка «Граматика».", "$ref": "#/definitions/blocks" },
+        "practice": { "description": "Вкладка «Граматика: тести».", "$ref": "#/definitions/blocks" },
+        "topics": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Підсекції граматики. На вкладках граматики з'являється перемикач тем.",
+          "items": { "$ref": "#/definitions/grammarTopic" }
+        },
+        "shared": {
+          "type": "object",
+          "description": "Спільне для всіх тем (напр. порівняння часів і типові помилки).",
+          "additionalProperties": false,
+          "properties": {
+            "title": { "type": "string", "description": "Назва підвкладки зі спільними тестами. Типово «Усі теми разом»." },
+            "theory": { "description": "На вкладці «Граматика» під обраною темою, хоч яка вона.", "$ref": "#/definitions/blocks" },
+            "practice": { "description": "На вкладці «Граматика: тести» — окрема підвкладка (?topic=shared).", "$ref": "#/definitions/blocks" }
+          }
+        }
+      },
+      "anyOf": [{ "required": ["topics"] }, { "required": ["theory", "practice"] }]
+    },
+    "vocabulary": {
+      "type": "object",
+      "required": ["words", "practice"],
+      "additionalProperties": false,
+      "properties": {
+        "words": {
+          "type": "array",
+          "description": "Слова уроку — картки на вкладці «Вокабуляр» і флешкартки.",
+          "items": { "$ref": "#/definitions/word" }
+        },
+        "notes": { "description": "Додаткові пояснення під картками слів.", "$ref": "#/definitions/blocks" },
+        "practice": { "description": "Вкладка «Вокабуляр: тести».", "$ref": "#/definitions/blocks" }
+      }
+    }
+  },
+  "definitions": {
+    "grammarTopic": {
+      "type": "object",
+      "required": ["id", "title", "theory", "practice"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Для посилання: ?topic=<id>, напр. \"present-continuous\"."
+        },
+        "title": { "type": "string", "minLength": 1, "description": "Назва теми на перемикачі." },
+        "theory": { "$ref": "#/definitions/blocks" },
+        "practice": { "$ref": "#/definitions/blocks" }
+      }
+    },
+    "word": {
+      "type": "object",
+      "required": ["en", "uk"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1, "description": "Слово англійською (його озвучує 🔊)." },
+        "uk": { "type": "string", "minLength": 1, "description": "Переклад." },
+        "image": { "type": "string", "description": "Шлях відносно public/, напр. \"images/breakfast.png\"." },
+        "example": { "type": "string", "description": "Приклад речення." },
+        "transcription": { "type": "string", "description": "Транскрипція, напр. \"/ˈbrekfəst/\"." }
+      }
+    },
+    "blocks": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/block" }
+    },
+    "block": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["theory", "choice", "input", "listening"] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "theory" } } },
+          "then": { "$ref": "#/definitions/theory" }
+        },
+        {
+          "if": { "properties": { "type": { "const": "choice" } } },
+          "then": { "$ref": "#/definitions/choice" }
+        },
+        {
+          "if": { "properties": { "type": { "const": "input" } } },
+          "then": { "$ref": "#/definitions/input" }
+        },
+        {
+          "if": { "properties": { "type": { "const": "listening" } } },
+          "then": { "$ref": "#/definitions/listening" }
+        }
+      ]
+    },
+    "theory": {
+      "description": "Пояснення: Markdown + необов'язкова картинка.",
+      "type": "object",
+      "required": ["type", "markdown"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "theory" },
+        "markdown": { "type": "string", "description": "Текст у Markdown (\\n — новий рядок)." },
+        "image": { "type": "string", "description": "Шлях відносно public/." }
+      }
+    },
+    "choice": {
+      "description": "Питання з варіантами відповіді.",
+      "type": "object",
+      "required": ["type", "question", "options", "answer"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "choice" },
+        "question": { "type": "string" },
+        "options": { "type": "array", "items": { "type": "string" }, "minItems": 2 },
+        "answer": { "type": "integer", "minimum": 0, "description": "Індекс правильного варіанту (з 0)." },
+        "explanation": { "type": "string", "description": "Пояснення, чому відповідь саме така. Показується після відповіді — і правильної, і ні. Можна **жирний** і *курсив*." }
+      }
+    },
+    "input": {
+      "description": "Поле вводу. Порівняння нечутливе до регістру, пробілів, апострофів і фінальних . / !",
+      "type": "object",
+      "required": ["type", "question", "answers"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "input" },
+        "question": { "type": "string" },
+        "answers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "description": "Усі прийнятні варіанти. Перший показується як правильна відповідь після помилки."
+        },
+        "explanation": { "type": "string", "description": "Пояснення, чому відповідь саме така. Показується після відповіді — і правильної, і ні. Можна **жирний** і *курсив*." }
+      }
+    },
+    "listening": {
+      "description": "Аудіо + вкладені питання (choice / input).",
+      "type": "object",
+      "required": ["type", "audio", "questions"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "listening" },
+        "audio": { "type": "string", "description": "Шлях відносно public/, напр. \"audio/l3.mp3\"." },
+        "questions": { "$ref": "#/definitions/blocks" }
+      }
+    }
+  }
+}
