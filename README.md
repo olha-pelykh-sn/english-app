@@ -190,19 +190,21 @@ src/app/
 
 Решту коду (вкладки, підсумок, повторення) змінювати не треба.
 
-## Деплой: Azure Static Web Apps (Free)
+## Деплой: GitHub Pages
 
-У `public/staticwebapp.config.json` налаштовано `navigationFallback` на `/index.html`, тож прямі посилання й F5 працюють. Відсутні файли `lessons/`, `images/` і `audio/` віддають справжній 404.
+Сайт публікується на `https://<логін>.github.io/<назва-репо>/` через `.github/workflows/deploy-pages.yml`. Кожен push у `main` проганяє тести, збирає сайт і публікує його.
 
-1. Створіть **приватний** репозиторій на GitHub і запуште проєкт:
+1. Створіть репозиторій на GitHub і запуште проєкт:
    ```bash
    git init && git add . && git commit -m "Initial commit"
    git branch -M main
    git remote add origin <url> && git push -u origin main
    ```
-2. На порталі Azure створіть ресурс **Static Web App** з планом **Free**. Як Deployment source оберіть **Other**, щоб Azure не генерував власний workflow, бо він уже є в `.github/workflows/azure-static-web-apps.yml`.
-3. У ресурсі відкрийте **Manage deployment token** і скопіюйте токен.
-4. У GitHub перейдіть у **Settings → Secrets and variables → Actions → New repository secret**, назва `AZURE_STATIC_WEB_APPS_API_TOKEN`, значення — скопійований токен.
-5. Кожен push у `main` запускає тести, збирає `dist/english-app/browser` і публікує сайт.
+   На безкоштовному акаунті GitHub Pages працює лише з **публічним** репозиторієм. Для приватного потрібен GitHub Pro (для студентів безкоштовний у GitHub Student Developer Pack).
+2. У репозиторії: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. На вкладці **Actions** відкрийте «Deploy to GitHub Pages» → **Run workflow** (або зробіть будь-який push). Адреса сайту з'явиться в **Settings → Pages** і в підсумку запуску.
 
-Якщо ви все ж обрали в Azure джерело **GitHub**, Azure додасть власний workflow. У ньому вкажіть `app_location: "/"` і `output_location: "dist/english-app/browser"`, а файл `azure-static-web-apps.yml` з цього репозиторію видаліть, щоб деплой не запускався двічі.
+Як це влаштовано:
+
+- Сайт живе в підпапці `/<назва-репо>/`. Workflow бере її з `actions/configure-pages` і збирає з `--base-href "/<назва-репо>/"`. Тому всі шляхи в JSON пишіть **відносно** (`images/cat.png`, `audio/l4.mp3`), а посилання на сторінки сайту в markdown — від кореня (`/guide/stative-verbs`): base href до них додається автоматично.
+- GitHub Pages не вміє переписувати адреси на `index.html`, тому після збірки `index.html` копіюється в `404.html`. Пряме посилання на урок чи F5 відкривають застосунок, а він показує потрібну сторінку. Технічно така сторінка приходить зі статусом 404, але учень цього не бачить.

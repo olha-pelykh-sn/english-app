@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { Location } from '@angular/common';
 import { Router } from '@angular/router';
 import { marked } from 'marked';
 import { TheoryBlock as TheoryBlockData } from '../../core/models/lesson.model';
@@ -26,11 +27,19 @@ import { TheoryBlock as TheoryBlockData } from '../../core/models/lesson.model';
 })
 export class TheoryBlock {
   readonly block = input.required<TheoryBlockData>();
-  protected readonly html = computed(
-    () => marked.parse(this.block().markdown, { async: false, gfm: true, breaks: true }) as string,
-  );
 
   private readonly router = inject(Router);
+  private readonly location = inject(Location);
+
+  /**
+   * Посилання на сторінки сайту в markdown пишуться від кореня: [текст](/guide/stative-verbs).
+   * Сайт може жити в підпапці (GitHub Pages: /<репо>/), тож до href додаємо base href —
+   * інакше «відкрити в новій вкладці» вело б на корінь домену.
+   */
+  protected readonly html = computed(() => {
+    const html = marked.parse(this.block().markdown, { async: false, gfm: true, breaks: true }) as string;
+    return html.replace(/href="(\/(?!\/)[^"]*)"/g, (_, path: string) => `href="${this.location.prepareExternalUrl(path)}"`);
+  });
 
   /** Посилання з markdown на сторінки сайту ([текст](/guide/stative-verbs)) — через роутер, без перезавантаження. */
   protected onClick(event: MouseEvent): void {
@@ -39,6 +48,7 @@ export class TheoryBlock {
     const href = link?.getAttribute('href');
     if (!href?.startsWith('/') || href.startsWith('//')) return;
     event.preventDefault();
-    void this.router.navigateByUrl(href);
+    // href уже з base href (/<репо>/guide/…) — роутеру потрібен шлях без нього
+    void this.router.navigateByUrl(this.location.normalize(href));
   }
 }
