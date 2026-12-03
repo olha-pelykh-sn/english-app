@@ -17,7 +17,7 @@ import { LessonStore } from '../../lesson.store';
 export class FlashcardsTab {
   private readonly store = inject(LessonStore);
 
-  protected readonly deck = linkedSignal(() => this.store.lesson()?.vocabulary.words ?? []);
+  protected readonly deck = linkedSignal(() => this.store.lesson()?.vocabulary?.words ?? []);
   protected readonly index = linkedSignal({ source: this.deck, computation: () => 0 });
   protected readonly front = signal<FlashcardSide>('en');
   protected readonly current = computed(() => this.deck()[this.index()]);

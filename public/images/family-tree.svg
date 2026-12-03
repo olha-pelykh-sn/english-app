@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Montserrat, Segoe UI, Arial, sans-serif">
+<rect width="700" height="380" rx="20" fill="#f8faff"/>
+<g stroke="#8fbdf5" stroke-width="3" fill="none" stroke-linecap="round">
+<line x1="342.0" y1="50" x2="368.0" y2="50"/>
+<line x1="122.0" y1="190" x2="138.0" y2="190"/>
+<line x1="402.0" y1="190" x2="418.0" y2="190"/>
+<path d="M355.0 50 V110.0"/><path d="M70 110.0 H630"/>
+<path d="M70 110.0 V170.0"/>
+<path d="M350 110.0 V170.0"/>
+<path d="M630 110.0 V170.0"/>
+<path d="M130.0 190 V250.0"/><path d="M70 250.0 H190"/>
+<path d="M70 250.0 V310.0"/>
+<path d="M190 250.0 V310.0"/>
+<path d="M410.0 190 V250.0"/><path d="M410 250.0 H410"/>
+<path d="M410 250.0 V310.0"/>
+</g>
+<text x="355.0" y="42" text-anchor="middle" font-size="18" font-weight="700" fill="#d64545">+</text>
+<text x="130.0" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#d64545">+</text>
+<text x="410.0" y="182" text-anchor="middle" font-size="18" font-weight="700" fill="#d64545">+</text>
+<rect x="238.0" y="30.0" width="104" height="40" rx="20" fill="#eaf2ff" stroke="#1f63d6" stroke-width="2"/>
+<text x="290" y="56" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Robert</text>
+<rect x="368.0" y="30.0" width="104" height="40" rx="20" fill="#fdf4c9" stroke="#f2ba00" stroke-width="2"/>
+<text x="420" y="56" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Margaret</text>
+<rect x="18.0" y="170.0" width="104" height="40" rx="20" fill="#eaf2ff" stroke="#1f63d6" stroke-width="2"/>
+<text x="70" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Tom</text>
+<rect x="138.0" y="170.0" width="104" height="40" rx="20" fill="#fdf4c9" stroke="#f2ba00" stroke-width="2"/>
+<text x="190" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Lucy</text>
+<rect x="298.0" y="170.0" width="104" height="40" rx="20" fill="#fdf4c9" stroke="#f2ba00" stroke-width="2"/>
+<text x="350" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Helen</text>
+<rect x="418.0" y="170.0" width="104" height="40" rx="20" fill="#eaf2ff" stroke="#1f63d6" stroke-width="2"/>
+<text x="470" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Mark</text>
+<rect x="578.0" y="170.0" width="104" height="40" rx="20" fill="#eaf2ff" stroke="#1f63d6" stroke-width="2"/>
+<text x="630" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Paul</text>
+<rect x="18.0" y="310.0" width="104" height="40" rx="20" fill="#fdf4c9" stroke="#f2ba00" stroke-width="2"/>
+<text x="70" y="336" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Emma</text>
+<rect x="138.0" y="310.0" width="104" height="40" rx="20" fill="#eaf2ff" stroke="#1f63d6" stroke-width="2"/>
+<text x="190" y="336" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Daniel</text>
+<rect x="358.0" y="310.0" width="104" height="40" rx="20" fill="#eaf2ff" stroke="#1f63d6" stroke-width="2"/>
+<text x="410" y="336" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Max</text>
+<text x="350" y="370" text-anchor="middle" font-size="13" fill="#5b6480">синя рамка — чоловік, жовта — жінка</text></svg>

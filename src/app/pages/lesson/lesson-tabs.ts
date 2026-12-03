@@ -1,3 +1,5 @@
+import { LessonKind } from '../../core/models/lesson.model';
+
 export interface LessonTab {
   path: string;
   label: string;
@@ -5,11 +7,20 @@ export interface LessonTab {
   keepTopic?: boolean;
 }
 
-export const LESSON_TABS: readonly LessonTab[] = [
-  { path: 'review', label: 'Повторення' },
-  { path: 'grammar', label: 'Граматика', keepTopic: true },
-  { path: 'grammar-practice', label: 'Граматика: тести', keepTopic: true },
-  { path: 'vocabulary', label: 'Вокабуляр' },
-  { path: 'vocab-practice', label: 'Вокабуляр: тести' },
-  { path: 'flashcards', label: 'Флешкартки' },
-];
+/** Вкладки уроку залежно від його типу. Перша — та, що відкривається за /lesson/:id. */
+export const LESSON_TABS: Readonly<Record<LessonKind, readonly LessonTab[]>> = {
+  grammar: [
+    { path: 'grammar', label: 'Граматика', keepTopic: true },
+    { path: 'grammar-practice', label: 'Граматика: тести', keepTopic: true },
+  ],
+  vocabulary: [
+    { path: 'vocabulary', label: 'Вокабуляр' },
+    { path: 'vocab-practice', label: 'Вокабуляр: тести' },
+    { path: 'flashcards', label: 'Флешкартки' },
+  ],
+};
+
+export const LESSON_KIND_LABEL: Readonly<Record<LessonKind, string>> = {
+  grammar: 'Граматика',
+  vocabulary: 'Вокабуляр',
+};

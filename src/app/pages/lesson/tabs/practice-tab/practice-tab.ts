@@ -60,5 +60,5 @@ export class PracticeTab {
   private readonly selection = selectGrammarTopic(this.store, this.topic, true);
   protected readonly topics = this.selection.topics;
   protected readonly active = this.selection.active;
-  protected readonly vocabBlocks = computed(() => this.store.lesson()?.vocabulary.practice ?? []);
+  protected readonly vocabBlocks = computed(() => this.store.lesson()?.vocabulary?.practice ?? []);
 }

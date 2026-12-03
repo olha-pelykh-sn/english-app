@@ -17,41 +17,63 @@ npm run build      # збірка в dist/english-app/browser
 
 | URL | Що показує |
 |---|---|
-| `/` | Список уроків з `public/lessons/index.json` |
-| `/lesson/:id` | Перенаправляє на `/lesson/:id/review` |
-| `/lesson/:id/review` | Повторення: `review` з JSON або автоматично (5 випадкових завдань і слова попереднього уроку) |
+| `/` | Дві вкладки: «Граматика» (уроки `kind: "grammar"` і довідники) та «Вокабуляр» (`/?kind=vocabulary`) |
+| `/lesson/:id` | Перенаправляє на першу вкладку уроку: `grammar` для граматичного, `vocabulary` для словникового |
 | `/lesson/:id/grammar` | `grammar.theory` (або теми `grammar.topics`, `?topic=<id>`) |
 | `/lesson/:id/grammar-practice` | `grammar.practice` + «X з Y» + «Пройти ще раз» (або практика вибраної теми) |
 | `/lesson/:id/vocabulary` | Картки слів `vocabulary.words` + `vocabulary.notes` |
 | `/lesson/:id/vocab-practice` | `vocabulary.practice` + підсумок |
 | `/lesson/:id/flashcards` | Флешкартки зі слів (клік перевертає, ← / → також з клавіатури) |
+| `/lesson/lesson-03…`, `/lesson/lesson-04…` | Старі адреси, перенаправляються на `grammar-01` і `grammar-02` |
 | `/guide/:id` | Довідник з `public/guides/<id>.json` (напр. `/guide/stative-verbs`): теорія, потім «Перевір себе» |
+
+Граматичний урок має лише вкладки «Граматика» і «Граматика: тести». Словниковий — «Вокабуляр», «Вокабуляр: тести» і «Флешкартки». Відкрити в уроці вкладку не свого типу не вийде: сайт перекине на першу.
 
 ## Як додати урок
 
-1. Створіть `public/lessons/lesson-04.json`. Найпростіше скопіювати наявний урок і змінити його вміст.
+Уроки бувають двох типів, і нумерація в кожного своя:
+
+| Тип | `kind` | Назва файлу та `id` | Що всередині |
+|---|---|---|---|
+| Граматика | `grammar` | `grammar-01`, `grammar-02`, … | лише `grammar` |
+| Вокабуляр | `vocabulary` | `vocabulary-01`, … | лише `vocabulary` |
+
+1. Створіть `public/lessons/grammar-03.json` (або `vocabulary-01.json`). Найпростіше скопіювати наявний урок і змінити його вміст.
    Перший рядок `"$schema": "./lesson.schema.json"` вмикає підказки й перевірку полів у VS Code.
-2. Додайте рядок у `public/lessons/index.json` (масив, відсортований за `number`):
+2. Додайте рядок у `public/lessons/index.json` (у межах типу — за `number`):
    ```json
-   { "id": "lesson-04", "number": 4, "title": "Can / can't" }
+   { "id": "grammar-03", "kind": "grammar", "number": 3, "title": "Past Simple" }
    ```
 3. Картинки покладіть у `public/images/`, аудіо в `public/audio/`. У JSON шляхи пишуться **без** `public/`, наприклад `"images/cat.png"` або `"audio/l4.mp3"`.
 4. `id` має збігатися з назвою файлу без `.json`.
 
 ### Формат уроку
 
+Граматичний урок:
+
 ```jsonc
 {
   "$schema": "./lesson.schema.json",
-  "id": "lesson-02",
-  "number": 2,
-  "title": "Present Simple: negatives",
-  "previousLessonId": "lesson-01",   // необов'язково: з нього збирається автоповторення
-  "review": [ /* блоки */ ],          // необов'язково: власне повторення
+  "id": "grammar-03",
+  "kind": "grammar",
+  "number": 3,
+  "title": "Past Simple",
   "grammar": {
     "theory":   [ /* блоки */ ],
     "practice": [ /* блоки */ ]
-  },
+  }
+}
+```
+
+Словниковий урок:
+
+```jsonc
+{
+  "$schema": "./lesson.schema.json",
+  "id": "vocabulary-01",
+  "kind": "vocabulary",
+  "number": 1,
+  "title": "Daily routine",
   "vocabulary": {
     "words": [
       { "en": "breakfast", "uk": "сніданок", "transcription": "/ˈbrekfəst/",
@@ -94,12 +116,11 @@ npm run build      # збірка в dist/english-app/browser
 ```
 
 - На вкладках «Граматика» і «Граматика: тести» з'являється перемикач тем (вкладки з лінією під активною). Усі теми на одній сторінці: перемикання миттєве, а відповіді й підсумок «X з Y» кожної теми зберігаються.
-- Вибрана тема записується в адресу, наприклад `/lesson/lesson-03/grammar?topic=present-continuous`. Таке посилання можна надіслати учневі, і при переході між двома вкладками граматики тема зберігається.
+- Вибрана тема записується в адресу, наприклад `/lesson/grammar-01/grammar?topic=present-continuous`. Таке посилання можна надіслати учневі, і при переході між двома вкладками граматики тема зберігається.
 - `shared` — спільне для всіх тем:
   - `shared.theory` (наприклад, таблиця «Present Simple чи Present Continuous?» і типові помилки) стоїть на вкладці «Граматика» під обраною темою, хоч яку тему вибрано;
   - `shared.practice` — окрема підвкладка на «Граматика: тести» з назвою `shared.title` (адреса `?topic=shared`, тож id `shared` для власних тем не використовуйте).
-- Автоповторення бере вправи з усіх тем.
-- Повний приклад — у `public/lessons/lesson-03.json`.
+- Повний приклад — у `public/lessons/grammar-01.json`.
 
 ### Типи блоків
 
@@ -128,12 +149,6 @@ npm run build      # збірка в dist/english-app/browser
 
 З теорії уроку на довідник можна послатися звичайним markdown-посиланням: `[Stative Verbs](/guide/stative-verbs)`. Посилання, що починаються з `/`, відкриваються без перезавантаження сторінки.
 
-### Повторення
-
-- Якщо в уроці є `review`, показуються саме ці блоки.
-- Якщо `review` немає, але є `previousLessonId`, сайт бере 5 випадкових завдань з граматики (з усіх тем) і `vocabulary.practice` попереднього уроку та показує його слова як мініфлешкартки.
-- Якщо `previousLessonId` немає, з'являється повідомлення «Це перший урок».
-
 ### Озвучка
 
 Кнопка 🔊 використовує Web Speech API (`speechSynthesis`, en-GB, швидкість 0.9). Голос залежить від браузера й ОС; найкраще звучить у Chrome та Edge.
@@ -149,12 +164,12 @@ src/app/
 │   ├── services/answer-checker.service.ts  normalize(), checkInput(), checkChoice()
 │   └── utils/random.ts                shuffle(), pickRandom()
 ├── pages/
-│   ├── home/                          список уроків
+│   ├── home/                          вкладки Граматика / Вокабуляр + список уроків
 │   └── lesson/
 │       ├── lesson-layout/             заголовок + вкладки + <router-outlet>, providers: [LessonStore]
-│       ├── lesson.store.ts            lesson / previous у signals (свій екземпляр на кожен урок)
-│       ├── lesson-tabs.ts             масив вкладок { path, label }
-│       └── tabs/                      review, grammar-theory, practice (спільна для граматики й вокабуляру),
+│       ├── lesson.store.ts            lesson / loading / error у signals (свій екземпляр на кожен урок)
+│       ├── lesson-tabs.ts             вкладки для кожного kind { path, label }
+│       └── tabs/                      grammar-theory, practice (спільна для граматики й вокабуляру),
 │                                      vocab-theory, flashcards
 ├── blocks/                            block-list + theory / choice / input / listening
 └── shared/                            word-card, flashcard, score-summary, speak-button

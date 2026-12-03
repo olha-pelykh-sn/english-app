@@ -1,42 +1,9 @@
 {
   "$schema": "./lesson.schema.json",
-  "id": "lesson-03",
-  "number": 3,
+  "id": "grammar-01",
+  "kind": "grammar",
+  "number": 1,
   "title": "Present Simple vs Present Continuous",
-  "previousLessonId": "lesson-02",
-  "review": [
-    {
-      "type": "theory",
-      "markdown": "### Згадаймо минулий урок\nI **don't** like... / She **doesn't** like..."
-    },
-    {
-      "type": "choice",
-      "question": "He ___ drink milk.",
-      "options": [
-        "don't",
-        "doesn't"
-      ],
-      "answer": 1,
-      "explanation": "**He** → у запереченні Present Simple **doesn't**."
-    },
-    {
-      "type": "input",
-      "question": "We ___ (not/have) lunch at school.",
-      "answers": [
-        "don't have",
-        "do not have"
-      ],
-      "explanation": "**We** → **don't** + дієслово без змін: **don't have**."
-    },
-    {
-      "type": "input",
-      "question": "сніданок → ?",
-      "answers": [
-        "breakfast"
-      ],
-      "explanation": "**breakfast** — сніданок."
-    }
-  ],
   "grammar": {
     "topics": [
       {
@@ -790,59 +757,5 @@
         }
       ]
     }
-  },
-  "vocabulary": {
-    "words": [
-      {
-        "en": "park",
-        "uk": "парк",
-        "transcription": "/pɑːk/",
-        "image": "images/park.svg",
-        "example": "Do you play in the park?"
-      },
-      {
-        "en": "cinema",
-        "uk": "кінотеатр",
-        "transcription": "/ˈsɪnəmə/",
-        "image": "images/cinema.svg",
-        "example": "Does she go to the cinema?"
-      },
-      {
-        "en": "swim",
-        "uk": "плавати",
-        "transcription": "/swɪm/",
-        "image": "images/swim.svg",
-        "example": "Can you swim?"
-      }
-    ],
-    "practice": [
-      {
-        "type": "input",
-        "question": "парк → ?",
-        "answers": [
-          "park"
-        ],
-        "explanation": "**park** — парк: *Do you play in the park?*"
-      },
-      {
-        "type": "choice",
-        "question": "cinema — це…",
-        "options": [
-          "театр",
-          "кінотеатр",
-          "музей"
-        ],
-        "answer": 1,
-        "explanation": "**cinema** — кінотеатр. Театр — *theatre*, музей — *museum*."
-      },
-      {
-        "type": "input",
-        "question": "плавати → ?",
-        "answers": [
-          "swim"
-        ],
-        "explanation": "**swim** — плавати: *Can you swim?*"
-      }
-    ]
   }
 }

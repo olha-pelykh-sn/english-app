@@ -1,0 +1,471 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "vocabulary-02",
+  "kind": "vocabulary",
+  "number": 2,
+  "title": "Birth, marriage and death",
+  "vocabulary": {
+    "words": [
+      {
+        "en": "have a baby",
+        "uk": "народити дитину",
+        "transcription": "/hæv ə ˈbeɪbi/",
+        "example": "My sister had a baby last week."
+      },
+      {
+        "en": "give birth (to)",
+        "uk": "народити (про пологи)",
+        "transcription": "/ɡɪv bɜːθ/",
+        "example": "She gave birth to twins in March."
+      },
+      {
+        "en": "be born",
+        "uk": "народитися",
+        "transcription": "/bi bɔːn/",
+        "example": "I was born in Kyiv in 2008."
+      },
+      {
+        "en": "weigh",
+        "uk": "важити",
+        "transcription": "/weɪ/",
+        "example": "The baby weighed three and a half kilograms."
+      },
+      {
+        "en": "call after",
+        "uk": "назвати на честь",
+        "transcription": "/kɔːl ˈɑːftə/",
+        "example": "They called their son Andrew, after his grandfather."
+      },
+      {
+        "en": "birthday",
+        "uk": "день народження",
+        "transcription": "/ˈbɜːθdeɪ/",
+        "example": "My birthday is on the 3rd of March."
+      },
+      {
+        "en": "single",
+        "uk": "неодружений, незаміжня",
+        "transcription": "/ˈsɪŋɡl/",
+        "example": "My cousin is thirty and still single."
+      },
+      {
+        "en": "married",
+        "uk": "одружений, заміжня",
+        "transcription": "/ˈmærid/",
+        "example": "Are your parents married?"
+      },
+      {
+        "en": "get married",
+        "uk": "одружитися, вийти заміж",
+        "transcription": "/ɡet ˈmærid/",
+        "example": "Kate got married to Sam in June."
+      },
+      {
+        "en": "wedding",
+        "uk": "весілля",
+        "transcription": "/ˈwedɪŋ/",
+        "example": "We danced all night at their wedding."
+      },
+      {
+        "en": "bride",
+        "uk": "наречена",
+        "transcription": "/braɪd/",
+        "example": "The bride wore a long white dress."
+      },
+      {
+        "en": "groom",
+        "uk": "наречений (також bridegroom)",
+        "transcription": "/ɡruːm/",
+        "example": "The groom was very nervous."
+      },
+      {
+        "en": "honeymoon",
+        "uk": "медовий місяць",
+        "transcription": "/ˈhʌnimuːn/",
+        "example": "They spent their honeymoon in Greece."
+      },
+      {
+        "en": "separated",
+        "uk": "які живуть окремо (без розлучення)",
+        "transcription": "/ˈsepəreɪtɪd/",
+        "example": "Her parents are separated now."
+      },
+      {
+        "en": "divorced",
+        "uk": "розлучений",
+        "transcription": "/dɪˈvɔːst/",
+        "example": "He has been divorced for two years."
+      },
+      {
+        "en": "widowed",
+        "uk": "овдовілий",
+        "transcription": "/ˈwɪdəʊd/",
+        "example": "My grandmother was widowed at sixty."
+      },
+      {
+        "en": "ill",
+        "uk": "хворий",
+        "transcription": "/ɪl/",
+        "example": "Grandpa became ill last winter."
+      },
+      {
+        "en": "die",
+        "uk": "померти",
+        "transcription": "/daɪ/",
+        "example": "Their old dog died in May."
+      },
+      {
+        "en": "die of",
+        "uk": "померти від",
+        "transcription": "/daɪ əv/",
+        "example": "He died of a heart attack."
+      },
+      {
+        "en": "dead",
+        "uk": "мертвий, неживий",
+        "transcription": "/ded/",
+        "example": "Both of his grandparents are dead."
+      },
+      {
+        "en": "death",
+        "uk": "смерть",
+        "transcription": "/deθ/",
+        "example": "Her death was a shock to the whole town."
+      },
+      {
+        "en": "funeral",
+        "uk": "похорон",
+        "transcription": "/ˈfjuːnərəl/",
+        "example": "Many people came to the funeral."
+      }
+    ],
+    "notes": [
+      {
+        "type": "theory",
+        "markdown": "## Народження\nKate <b>had a baby</b> on Monday.\nHer daughter <b>was born</b> at 6.40 in the morning.\nShe <b>weighed</b> 3.5 kilograms.\nThey are going to <b>call</b> her Rose, <b>after</b> Kate's grandmother.\nGrandma Rose's <b>birthday</b> is in May too, but she <b>was born</b> in 1950!\n\n> 📌 <b>be born</b> — завжди з <b>was / were</b>: I <b>was born</b>, they <b>were born</b>. Українською «народився» — це дія, а англійською — стан у минулому.\n\n> 📌 <b>give birth</b> — теж «народити», але без артикля (не ~~give a birth~~) і з <b>to</b> перед дитиною: She <b>gave birth to</b> a baby boy. Звучить офіційніше й говорить про самі пологи, тож так каже лише мама. У розмові природніше <b>have a baby</b>: My sister <b>had a baby</b> last week. We <b>had a baby</b>! (так може сказати й тато)"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Шлюб\n| Хто ти | Що це означає |\n|---|---|\n| <b>single</b> | у тебе немає пари |\n| <b>married</b> | у тебе є чоловік або дружина |\n| <b>separated</b> | подружжя живе окремо, але шлюб ще не розірвано |\n| <b>divorced</b> | шлюб офіційно розірвано |\n| <b>widowed</b> | чоловік або дружина помер(ла) |\n\nSam and Kate <b>got married</b> last summer.\nThe <b>wedding</b> was in a small village. The <b>bride</b> and the <b>groom</b> looked very happy.\nThey went on their <b>honeymoon</b> to Greece.\nKate's parents <b>have been married</b> for 25 years.\n\n> 📌 <b>get married</b> — подія (одружитися): They <b>got married</b> in 2015.<br><b>be married</b> — стан (бути у шлюбі): They <b>are married</b>. They <b>were married</b> for 40 years.<br>Просто <b>married</b> без get (They married in 2015) звучить офіційніше."
+      },
+      {
+        "type": "theory",
+        "markdown": "## Смерть\nThen Grandpa Joe became <b>ill</b>.\nHe <b>died</b> last spring.\nHe <b>died of</b> cancer.\nHis <b>funeral</b> was on Saturday.\nHis <b>death</b> was very sad for the family.\n\n| Слово | Частина мови | Приклад |\n|---|---|---|\n| <b>die / died</b> | дієслово: померти | He <b>died</b> in 2019. |\n| <b>dead</b> | прикметник: мертвий | He has been <b>dead</b> for five years. |\n| <b>death</b> | іменник: смерть | His <b>death</b> was a shock. |"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Типові помилки\n#### 1. have a baby, а не get a baby\n❌ Kate got a baby on Monday.<br>✅ Kate <b>had a baby</b> on Monday.\n\n#### 2. give birth, а не give a birth\n❌ She gave a birth to twins.<br>✅ She <b>gave birth to</b> twins.\n\n#### 3. was born, а не born чи is born\n❌ I born in 2008. / I am born in 2008.<br>✅ I <b>was born</b> in 2008.\n\n#### 4. married to, а не married with\n❌ Kate got married with Sam.<br>✅ Kate got married <b>to</b> Sam.\n\n#### 5. died — дієслово, dead — прикметник\n❌ He dead last year.<br>✅ He <b>died</b> last year. / He is <b>dead</b>.\n\n#### 6. die of, а не die with\n❌ He died with a heart attack.<br>✅ He died <b>of</b> a heart attack."
+      }
+    ],
+    "practice": [
+      {
+        "type": "input",
+        "question": "The name for a woman on her wedding day → ?",
+        "answers": [
+          "bride",
+          "a bride",
+          "the bride"
+        ],
+        "explanation": "Наречена — **bride**."
+      },
+      {
+        "type": "input",
+        "question": "The name for a man on his wedding day → ?",
+        "answers": [
+          "groom",
+          "bridegroom",
+          "a groom",
+          "the groom",
+          "a bridegroom",
+          "the bridegroom"
+        ],
+        "explanation": "Наречений — **groom** або **bridegroom**."
+      },
+      {
+        "type": "input",
+        "question": "What you are if you haven't got a partner → ?",
+        "answers": [
+          "single"
+        ],
+        "explanation": "Без пари — **single**."
+      },
+      {
+        "type": "input",
+        "question": "What you are if your marriage has legally ended → ?",
+        "answers": [
+          "divorced"
+        ],
+        "explanation": "Шлюб розірвано — **divorced**. separated — живуть окремо, але ще в шлюбі."
+      },
+      {
+        "type": "input",
+        "question": "What you are if your husband or wife has died → ?",
+        "answers": [
+          "widowed"
+        ],
+        "explanation": "**widowed** — овдовілий. Жінка — a widow, чоловік — a widower."
+      },
+      {
+        "type": "input",
+        "question": "A holiday that a couple takes just after their wedding → ?",
+        "answers": [
+          "honeymoon",
+          "a honeymoon",
+          "the honeymoon"
+        ],
+        "explanation": "Це **honeymoon** — медовий місяць."
+      },
+      {
+        "type": "input",
+        "question": "A ceremony for a person who has died → ?",
+        "answers": [
+          "funeral",
+          "a funeral",
+          "the funeral"
+        ],
+        "explanation": "Похорон — **funeral**."
+      },
+      {
+        "type": "input",
+        "question": "The baby ___ 3 kilograms. (= was 3 kilograms)",
+        "answers": [
+          "weighed"
+        ],
+        "explanation": "Важити — **weigh**, у минулому **weighed**."
+      },
+      {
+        "type": "choice",
+        "question": "Kate got married ___ Sam.",
+        "options": [
+          "with",
+          "to",
+          "for"
+        ],
+        "answer": 1,
+        "explanation": "Одружитися з кимось — **get married to** someone, не with."
+      },
+      {
+        "type": "choice",
+        "question": "Her grandfather died ___ old age.",
+        "options": [
+          "from",
+          "with",
+          "of"
+        ],
+        "answer": 2,
+        "explanation": "Причина смерті — **die of**: die of old age, die of a heart attack."
+      },
+      {
+        "type": "choice",
+        "question": "They called him Leo, ___ his uncle.",
+        "options": [
+          "after",
+          "for",
+          "like"
+        ],
+        "answer": 0,
+        "explanation": "Назвати на честь когось — **call after** someone."
+      },
+      {
+        "type": "choice",
+        "question": "Taras Shevchenko was born ___ 1814.",
+        "options": [
+          "on",
+          "at",
+          "in"
+        ],
+        "answer": 2,
+        "explanation": "З роком — **in**: in 1814."
+      },
+      {
+        "type": "choice",
+        "question": "I was born ___ the 5th of May.",
+        "options": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "З датою — **on**: on the 5th of May."
+      },
+      {
+        "type": "choice",
+        "question": "My grandparents were married ___ 50 years.",
+        "options": [
+          "for",
+          "since",
+          "during"
+        ],
+        "answer": 0,
+        "explanation": "Скільки часу — **for**: for 50 years."
+      },
+      {
+        "type": "choice",
+        "question": "They went ___ their honeymoon to Italy.",
+        "options": [
+          "in",
+          "at",
+          "on"
+        ],
+        "answer": 2,
+        "explanation": "Поїхати у весільну подорож — **go on (a / their) honeymoon**."
+      },
+      {
+        "type": "choice",
+        "question": "Sam and Kate ___ in 2015.",
+        "options": [
+          "got married",
+          "were married for"
+        ],
+        "answer": 0,
+        "explanation": "Подія в конкретний момент — **got married**."
+      },
+      {
+        "type": "choice",
+        "question": "Sam and Kate ___ ten years now.",
+        "options": [
+          "have got married for",
+          "have been married for"
+        ],
+        "answer": 1,
+        "explanation": "Стан, що триває, — **have been married for** ten years."
+      },
+      {
+        "type": "choice",
+        "question": "My aunt ___ a baby yesterday.",
+        "options": [
+          "got",
+          "had",
+          "was"
+        ],
+        "answer": 1,
+        "explanation": "Народити дитину — **have a baby**, у минулому **had a baby**."
+      },
+      {
+        "type": "choice",
+        "question": "She ___ to a healthy baby girl.",
+        "options": [
+          "gave a birth",
+          "gave birth",
+          "had birth"
+        ],
+        "answer": 1,
+        "explanation": "Стала фраза **give birth to** — без артикля: she **gave birth to** a baby girl."
+      },
+      {
+        "type": "choice",
+        "question": "Tom (the father): «Great news! We ___ a baby yesterday!»",
+        "options": [
+          "gave birth to",
+          "had"
+        ],
+        "answer": 1,
+        "explanation": "**give birth** — це про пологи, тож так каже лише мама. Тато чи пара кажуть **We had a baby**."
+      },
+      {
+        "type": "choice",
+        "question": "Lesya Ukrainka ___ in 1871.",
+        "options": [
+          "born",
+          "is born",
+          "was born"
+        ],
+        "answer": 2,
+        "explanation": "Народитися — завжди **was / were born**."
+      },
+      {
+        "type": "input",
+        "question": "Lesya Ukrainka (1871–1913). → She was born in 1871 and ___ in 1913.",
+        "answers": [
+          "died"
+        ],
+        "explanation": "Померти в минулому — **died**."
+      },
+      {
+        "type": "input",
+        "question": "Where ___ you born? — In Odesa.",
+        "answers": [
+          "were"
+        ],
+        "explanation": "Питання в минулому: **Where were you born?** (з you — were)."
+      },
+      {
+        "type": "input",
+        "question": "Her grandmother ___ last year. (died / dead / death)",
+        "answers": [
+          "died"
+        ],
+        "explanation": "Потрібне дієслово — **died**."
+      },
+      {
+        "type": "input",
+        "question": "His ___ was a shock to everyone. (died / dead / death)",
+        "answers": [
+          "death"
+        ],
+        "explanation": "Після his потрібен іменник — **death**."
+      },
+      {
+        "type": "input",
+        "question": "Their old cat has been ___ for two years now. (died / dead / death)",
+        "answers": [
+          "dead"
+        ],
+        "explanation": "Після has been потрібен прикметник — **dead**."
+      },
+      {
+        "type": "input",
+        "question": "He ___ of a heart attack. (died / dead / death)",
+        "answers": [
+          "died"
+        ],
+        "explanation": "Дієслово в минулому: **died of** a heart attack."
+      },
+      {
+        "type": "choice",
+        "question": "Which sentence is correct?",
+        "options": [
+          "He died last year.",
+          "He dead last year.",
+          "He death last year."
+        ],
+        "answer": 0,
+        "explanation": "Потрібне дієслово в минулому — **died**."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: I am born in 2009. → I ___ in 2009.",
+        "answers": [
+          "was born",
+          "I was born"
+        ],
+        "explanation": "Про своє народження кажемо в минулому: **was born**."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: Kate got married with Sam. → Kate got married ___ Sam.",
+        "answers": [
+          "to"
+        ],
+        "explanation": "Одружитися з кимось — **married to**."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: My sister got a baby in May. → My sister ___ a baby in May.",
+        "answers": [
+          "had"
+        ],
+        "explanation": "Народити дитину — **have a baby**: had a baby."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: She gave a birth to twins. → She ___ to twins.",
+        "answers": [
+          "gave birth",
+          "She gave birth"
+        ],
+        "explanation": "**give birth** вживається без артикля: She **gave birth** to twins."
+      }
+    ]
+  }
+}

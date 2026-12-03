@@ -1,6 +1,6 @@
 [
-  { "id": "lesson-01", "number": 1, "title": "Present Simple: positives" },
-  { "id": "lesson-02", "number": 2, "title": "Present Simple: negatives" },
-  { "id": "lesson-03", "number": 3, "title": "Present Simple vs Present Continuous" },
-  { "id": "lesson-04", "number": 4, "title": "Present Perfect vs Present Perfect Continuous" }
+  {"id": "grammar-01", "kind": "grammar", "number": 1, "title": "Present Simple vs Present Continuous"},
+  {"id": "grammar-02", "kind": "grammar", "number": 2, "title": "Present Perfect vs Present Perfect Continuous"},
+  {"id": "vocabulary-01", "kind": "vocabulary", "number": 1, "title": "The family"},
+  {"id": "vocabulary-02", "kind": "vocabulary", "number": 2, "title": "Birth, marriage and death"}
 ]

@@ -20,15 +20,23 @@ export type ChoiceBlock = BlockOf<'choice'>;
 export type InputBlock = BlockOf<'input'>;
 export type ListeningBlock = BlockOf<'listening'>;
 
+/** Граматичний урок має лише вкладки граматики, словниковий — лише вокабуляр і флешкартки. */
+export type LessonKind = 'grammar' | 'vocabulary';
+
 export interface Lesson {
   $schema?: string;
-  id: string;
-  number: number;
+  id: string; // grammar-01, vocabulary-01 …
+  kind: LessonKind;
+  number: number; // нумерація окрема для граматики й для вокабуляру
   title: string;
-  previousLessonId?: string;
-  review?: Block[]; // якщо немає — повторення генерується автоматично
-  grammar: Grammar;
-  vocabulary: { words: Word[]; notes?: Block[]; practice: Block[] };
+  grammar?: Grammar; // для kind: 'grammar'
+  vocabulary?: Vocabulary; // для kind: 'vocabulary'
+}
+
+export interface Vocabulary {
+  words: Word[];
+  notes?: Block[];
+  practice: Block[];
 }
 
 /** Підсекція граматики, напр. «Present Simple» і «Present Continuous» в одному уроці. */
@@ -71,7 +79,7 @@ export function grammarTopics(grammar: Grammar): GrammarTopic[] {
   return [{ id: 'main', title: '', theory: grammar.theory ?? [], practice: grammar.practice ?? [] }];
 }
 
-/** Усі граматичні вправи уроку з усіх тем (для автоповторення й лічильника завдань). */
+/** Усі граматичні вправи уроку з усіх тем (для лічильника завдань). */
 export function allGrammarPractice(grammar: Grammar): Block[] {
   return [...grammarTopics(grammar).flatMap((t) => t.practice), ...(grammar.shared?.practice ?? [])];
 }
@@ -103,6 +111,7 @@ export interface GuideMeta {
 
 export interface LessonMeta {
   id: string;
+  kind: LessonKind;
   number: number;
   title: string;
 }

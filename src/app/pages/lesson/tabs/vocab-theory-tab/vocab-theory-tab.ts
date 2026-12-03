@@ -34,6 +34,6 @@ import { LessonStore } from '../../lesson.store';
 })
 export class VocabTheoryTab {
   private readonly store = inject(LessonStore);
-  protected readonly words = computed(() => this.store.lesson()?.vocabulary.words ?? []);
-  protected readonly notes = computed(() => this.store.lesson()?.vocabulary.notes ?? []);
+  protected readonly words = computed(() => this.store.lesson()?.vocabulary?.words ?? []);
+  protected readonly notes = computed(() => this.store.lesson()?.vocabulary?.notes ?? []);
 }

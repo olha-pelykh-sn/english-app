@@ -1,14 +1,30 @@
 <p class="eyebrow">English lessons <span class="pill">Обери урок</span></p>
 <h1>Уроки англійської</h1>
 
+<nav class="kinds" role="tablist" aria-label="Тип уроків">
+  @for (k of kinds; track k) {
+    <a
+      class="kind"
+      role="tab"
+      routerLink="/"
+      [queryParams]="k === 'grammar' ? {} : { kind: k }"
+      [replaceUrl]="true"
+      [class.kind--active]="k === activeKind()"
+      [attr.aria-selected]="k === activeKind()"
+    >
+      {{ kindLabel[k] }}
+    </a>
+  }
+</nav>
+
 @let s = state();
 @if (s.status === 'loading') {
   <p class="muted">Завантаження…</p>
 } @else if (s.status === 'error') {
   <p class="message message--error">Не вдалося завантажити список уроків.</p>
 } @else {
-  <ul class="lesson-list">
-    @for (lesson of s.lessons; track lesson.id) {
+  <ul class="lesson-list" role="tabpanel">
+    @for (lesson of lessons(); track lesson.id) {
       <li>
         <a class="lesson-link" [routerLink]="['/lesson', lesson.id]">
           <span class="badge">{{ lesson.number }}</span>
@@ -20,12 +36,18 @@
         </a>
       </li>
     } @empty {
-      <li class="muted">Уроків поки немає.</li>
+      <li class="muted">
+        @if (activeKind() === 'vocabulary') {
+          Уроків з вокабуляру поки немає.
+        } @else {
+          Уроків з граматики поки немає.
+        }
+      </li>
     }
   </ul>
 }
 
-@if (guides().length) {
+@if (activeKind() === 'grammar' && guides().length) {
   <h2 class="section-title">Довідники</h2>
   <ul class="lesson-list">
     @for (guide of guides(); track guide.id) {

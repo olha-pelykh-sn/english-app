@@ -64,5 +64,5 @@ export class GrammarTheoryTab {
   private readonly selection = selectGrammarTopic(this.store, this.topic);
   protected readonly topics = this.selection.topics;
   protected readonly active = this.selection.active;
-  protected readonly shared = computed(() => this.store.lesson()?.grammar.shared?.theory ?? []);
+  protected readonly shared = computed(() => this.store.lesson()?.grammar?.shared?.theory ?? []);
 }

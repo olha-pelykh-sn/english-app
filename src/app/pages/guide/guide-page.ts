@@ -8,7 +8,6 @@ import {
 } from '@angular/core';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
 import { Title } from '@angular/platform-browser';
-import { RouterLink } from '@angular/router';
 import { catchError, map, of, startWith, switchMap } from 'rxjs';
 import { BlockList } from '../../blocks/block-list/block-list';
 import { Guide, countGradable } from '../../core/models/lesson.model';
@@ -19,11 +18,9 @@ type GuideState = { status: 'loading' } | { status: 'error' } | { status: 'ok'; 
 /** /guide/:id — довідник з public/guides/<id>.json: теорія, потім тести. */
 @Component({
   selector: 'app-guide-page',
-  imports: [RouterLink, BlockList],
+  imports: [BlockList],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
-    <a routerLink="/" class="back-link">← Усі уроки</a>
-
     @let s = state();
     @if (s.status === 'loading') {
       <p class="muted">Завантаження…</p>
@@ -53,16 +50,6 @@ type GuideState = { status: 'loading' } | { status: 'error' } | { status: 'ok'; 
   styles: `
     :host {
       display: block;
-    }
-    .back-link {
-      display: inline-block;
-      margin-bottom: 18px;
-      color: var(--muted);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .back-link:hover {
-      color: var(--primary);
     }
     .guide-title {
       margin: 0 0 8px;

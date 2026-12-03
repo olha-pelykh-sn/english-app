@@ -14,7 +14,7 @@ export function selectGrammarTopic(
 ) {
   const topics = computed<GrammarTopic[]>(() => {
     const lesson = store.lesson();
-    if (!lesson) return [];
+    if (!lesson?.grammar) return [];
     return forPractice ? grammarPracticeTopics(lesson.grammar) : grammarTopics(lesson.grammar);
   });
   const active = computed<GrammarTopic | undefined>(() => {

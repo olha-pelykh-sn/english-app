@@ -1,9 +1,10 @@
-import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { RouterLink } from '@angular/router';
 import { catchError, map, of } from 'rxjs';
-import { GuideMeta, LessonMeta } from '../../core/models/lesson.model';
+import { GuideMeta, LessonKind, LessonMeta } from '../../core/models/lesson.model';
 import { LessonService } from '../../core/services/lesson.service';
+import { LESSON_KIND_LABEL } from '../lesson/lesson-tabs';
 
 type HomeState = { status: 'loading' } | { status: 'error' } | { status: 'ok'; lessons: LessonMeta[] };
 
@@ -15,17 +16,30 @@ type HomeState = { status: 'loading' } | { status: 'error' } | { status: 'ok'; l
   styleUrl: './home.css',
 })
 export class Home {
+  /** ?kind=vocabulary з URL; будь-що інше → граматика */
+  readonly kind = input<string>();
+
+  protected readonly kinds: readonly LessonKind[] = ['grammar', 'vocabulary'];
+  protected readonly kindLabel = LESSON_KIND_LABEL;
+  protected readonly activeKind = computed<LessonKind>(() =>
+    this.kind() === 'vocabulary' ? 'vocabulary' : 'grammar',
+  );
+
   private readonly lessonService = inject(LessonService);
 
   protected readonly state = toSignal(
-    this.lessonService
-      .getAll()
-      .pipe(
-        map((lessons): HomeState => ({ status: 'ok', lessons })),
-        catchError(() => of<HomeState>({ status: 'error' })),
-      ),
+    this.lessonService.getAll().pipe(
+      map((lessons): HomeState => ({ status: 'ok', lessons })),
+      catchError(() => of<HomeState>({ status: 'error' })),
+    ),
     { initialValue: { status: 'loading' } as HomeState },
   );
+
+  /** Уроки обраної вкладки */
+  protected readonly lessons = computed(() => {
+    const s = this.state();
+    return s.status === 'ok' ? s.lessons.filter((l) => l.kind === this.activeKind()) : [];
+  });
 
   /** Довідники — необов'язкові: якщо guides/index.json немає, секція просто не показується. */
   protected readonly guides = toSignal(

@@ -6,17 +6,23 @@ export const routes: Routes = [
     title: 'Уроки англійської',
     loadComponent: () => import('./pages/home/home').then((m) => m.Home),
   },
+  // Старі адреси (до поділу на граматику й вокабуляр) ведуть на нові.
+  { path: 'lesson/lesson-03', redirectTo: 'lesson/grammar-01' },
+  { path: 'lesson/lesson-03/:tab', redirectTo: 'lesson/grammar-01/:tab' },
+  { path: 'lesson/lesson-04', redirectTo: 'lesson/grammar-02' },
+  { path: 'lesson/lesson-04/:tab', redirectTo: 'lesson/grammar-02/:tab' },
+  { path: 'lesson/lesson-01', redirectTo: '' },
+  { path: 'lesson/lesson-01/:tab', redirectTo: '' },
+  { path: 'lesson/lesson-02', redirectTo: '' },
+  { path: 'lesson/lesson-02/:tab', redirectTo: '' },
   {
     path: 'lesson/:id',
     loadComponent: () =>
       import('./pages/lesson/lesson-layout/lesson-layout').then((m) => m.LessonLayout),
     children: [
-      { path: '', pathMatch: 'full', redirectTo: 'review' },
-      {
-        path: 'review',
-        loadComponent: () =>
-          import('./pages/lesson/tabs/review-tab/review-tab').then((m) => m.ReviewTab),
-      },
+      // Яку вкладку відкрити, залежить від типу уроку — його знаємо лише після завантаження JSON,
+      // тож '' і невідомі адреси порожні, а LessonLayout перенаправляє на першу вкладку уроку.
+      { path: '', pathMatch: 'full', children: [] },
       {
         path: 'grammar',
         loadComponent: () =>
@@ -48,7 +54,7 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./pages/lesson/tabs/flashcards-tab/flashcards-tab').then((m) => m.FlashcardsTab),
       },
-      { path: '**', redirectTo: 'review' },
+      { path: '**', children: [] },
     ],
   },
   {

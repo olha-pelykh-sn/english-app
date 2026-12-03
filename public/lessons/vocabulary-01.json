@@ -1,0 +1,422 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "vocabulary-01",
+  "kind": "vocabulary",
+  "number": 1,
+  "title": "The family",
+  "vocabulary": {
+    "words": [
+      {
+        "en": "relatives",
+        "uk": "родичі (також relations)",
+        "transcription": "/ˈrelətɪvz/",
+        "example": "We visit our relatives in Lviv every summer."
+      },
+      {
+        "en": "parents",
+        "uk": "батьки (мама й тато)",
+        "transcription": "/ˈpeərənts/",
+        "example": "My parents live in a small house by the sea."
+      },
+      {
+        "en": "child",
+        "uk": "дитина (мн. children)",
+        "transcription": "/tʃaɪld/",
+        "example": "Tom and Lucy have two children."
+      },
+      {
+        "en": "husband",
+        "uk": "чоловік (у шлюбі)",
+        "transcription": "/ˈhʌzbənd/",
+        "example": "Mark is Helen's husband."
+      },
+      {
+        "en": "wife",
+        "uk": "дружина (мн. wives)",
+        "transcription": "/waɪf/",
+        "example": "Lucy is Tom's wife."
+      },
+      {
+        "en": "father",
+        "uk": "батько, тато",
+        "transcription": "/ˈfɑːðə/",
+        "example": "My father works at a hospital."
+      },
+      {
+        "en": "mother",
+        "uk": "мати, мама",
+        "transcription": "/ˈmʌðə/",
+        "example": "Her mother speaks three languages."
+      },
+      {
+        "en": "son",
+        "uk": "син",
+        "transcription": "/sʌn/",
+        "example": "Daniel is Tom and Lucy's son."
+      },
+      {
+        "en": "daughter",
+        "uk": "донька",
+        "transcription": "/ˈdɔːtə/",
+        "example": "Emma is their daughter."
+      },
+      {
+        "en": "brother",
+        "uk": "брат",
+        "transcription": "/ˈbrʌðə/",
+        "example": "My brother is two years older than me."
+      },
+      {
+        "en": "sister",
+        "uk": "сестра",
+        "transcription": "/ˈsɪstə/",
+        "example": "Have you got a sister?"
+      },
+      {
+        "en": "grandparents",
+        "uk": "дідусь і бабуся",
+        "transcription": "/ˈɡrænpeərənts/",
+        "example": "I often stay with my grandparents."
+      },
+      {
+        "en": "grandfather",
+        "uk": "дідусь",
+        "transcription": "/ˈɡrænfɑːðə/",
+        "example": "My grandfather loves fishing."
+      },
+      {
+        "en": "grandmother",
+        "uk": "бабуся",
+        "transcription": "/ˈɡrænmʌðə/",
+        "example": "Our grandmother makes the best cakes."
+      },
+      {
+        "en": "grandson",
+        "uk": "онук",
+        "transcription": "/ˈɡrænsʌn/",
+        "example": "Max is Robert's grandson."
+      },
+      {
+        "en": "granddaughter",
+        "uk": "онука",
+        "transcription": "/ˈɡrændɔːtə/",
+        "example": "Emma is Margaret's granddaughter."
+      },
+      {
+        "en": "uncle",
+        "uk": "дядько",
+        "transcription": "/ˈʌŋkl/",
+        "example": "My uncle lives in Canada."
+      },
+      {
+        "en": "aunt",
+        "uk": "тітка",
+        "transcription": "/ɑːnt/",
+        "example": "Aunt Helen always remembers my birthday."
+      },
+      {
+        "en": "nephew",
+        "uk": "племінник",
+        "transcription": "/ˈnefjuː/",
+        "example": "Paul plays football with his nephews."
+      },
+      {
+        "en": "niece",
+        "uk": "племінниця",
+        "transcription": "/niːs/",
+        "example": "Emma is Paul's niece."
+      },
+      {
+        "en": "cousin",
+        "uk": "двоюрідний брат / двоюрідна сестра",
+        "transcription": "/ˈkʌzn/",
+        "example": "My cousin and I go to the same school."
+      },
+      {
+        "en": "only child",
+        "uk": "єдина дитина в сім'ї",
+        "transcription": "/ˈəʊnli tʃaɪld/",
+        "example": "Max is an only child."
+      }
+    ],
+    "notes": [
+      {
+        "type": "theory",
+        "image": "images/family-tree.svg",
+        "markdown": "## Сім'я Міллерів\nЦе сімейне дерево Міллерів. Подивимося на родичів (<b>relatives</b> або <b>relations</b>) очима Емми та Деніела."
+      },
+      {
+        "type": "theory",
+        "markdown": "#### Tom, Lucy and their children\nTom is Lucy's <b>husband</b> and Emma and Daniel's <b>father</b>.\nLucy is Tom's <b>wife</b> and Emma and Daniel's <b>mother</b>.\nTom and Lucy are Emma and Daniel's <b>parents</b>.\nEmma is their <b>daughter</b>. Daniel is their <b>son</b>.\nEmma is Daniel's <b>sister</b>. Daniel is Emma's <b>brother</b>.\n\n#### Robert and Margaret\nRobert is Emma and Daniel's <b>grandfather</b>. Margaret is their <b>grandmother</b>.\nRobert and Margaret are their <b>grandparents</b>.\nEmma is Robert and Margaret's <b>granddaughter</b>. Daniel is their <b>grandson</b>.\n\n#### Helen, Mark and Paul\nPaul and Mark are Emma and Daniel's <b>uncles</b>. Helen is their <b>aunt</b>.\nEmma is Helen, Mark and Paul's <b>niece</b>. Daniel is their <b>nephew</b>.\nMax is Emma and Daniel's <b>cousin</b>. He has no brothers or sisters: he is an <b>only child</b>."
+      },
+      {
+        "type": "theory",
+        "markdown": "## Як запитати про сім'ю\n<b>Have you got any</b> brothers or sisters? — No, I'm <b>an only child</b>.\n<b>Have you got any</b> cousins? — Yes, I've got four cousins.\n<b>Do you come from a big family?</b> — Yes, I've got two brothers and a sister.\n\n> 📌 Пари «він — вона»: father — mother, son — daughter, brother — sister, husband — wife, uncle — aunt, nephew — niece, grandson — granddaughter. А <b>cousin</b> — одне слово і для двоюрідного брата, і для двоюрідної сестри."
+      },
+      {
+        "type": "theory",
+        "markdown": "## Типові помилки\n#### 1. wife → wives\n❌ Tom and Mark love their wifes.<br>✅ Tom and Mark love their <b>wives</b>.<br>Одна — <b>my wife</b>, кілька — <b>our / their wives</b>.\n\n#### 2. child → children\n❌ They have three childs.<br>✅ They have three <b>children</b>.\n\n#### 3. parents — це не «родичі»\n❌ All my parents came to the party: aunts, uncles and cousins.<br>✅ All my <b>relatives</b> came to the party.<br><b>parents</b> — лише мама й тато.\n\n#### 4. granddaughter — дві d\n❌ grandaughter<br>✅ gran<b>dd</b>aughter (grand + daughter)"
+      }
+    ],
+    "practice": [
+      {
+        "type": "theory",
+        "image": "images/family-tree.svg",
+        "markdown": "### Сімейне дерево Міллерів\nПерші завдання — за цим деревом."
+      },
+      {
+        "type": "input",
+        "question": "Daniel is Emma's ___.",
+        "answers": [
+          "brother"
+        ],
+        "explanation": "Tom і Lucy — батьки обох, а Daniel — хлопець, тож для Емми він **brother**."
+      },
+      {
+        "type": "input",
+        "question": "Emma is Daniel's ___.",
+        "answers": [
+          "sister"
+        ],
+        "explanation": "Emma — дівчина з тих самих батьків, тож для Деніела вона **sister**."
+      },
+      {
+        "type": "input",
+        "question": "Lucy is Tom's ___.",
+        "answers": [
+          "wife"
+        ],
+        "explanation": "Tom і Lucy — подружня пара. Жінка в шлюбі — **wife**."
+      },
+      {
+        "type": "input",
+        "question": "Mark is Helen's ___.",
+        "answers": [
+          "husband"
+        ],
+        "explanation": "Mark одружений з Helen. Чоловік у шлюбі — **husband**."
+      },
+      {
+        "type": "input",
+        "question": "Robert is Emma's ___.",
+        "answers": [
+          "grandfather",
+          "grandad",
+          "granddad"
+        ],
+        "explanation": "Robert — батько Тома, тобто тато її тата. Це **grandfather**."
+      },
+      {
+        "type": "input",
+        "question": "Margaret is Max's ___.",
+        "answers": [
+          "grandmother",
+          "grandma",
+          "granny"
+        ],
+        "explanation": "Margaret — мама Гелен, тобто мама його мами. Це **grandmother**."
+      },
+      {
+        "type": "input",
+        "question": "Tom, Helen and Paul are Robert and Margaret's ___.",
+        "answers": [
+          "children"
+        ],
+        "explanation": "Троє дітей — **children**. Однина — child."
+      },
+      {
+        "type": "input",
+        "question": "Paul is Daniel's ___.",
+        "answers": [
+          "uncle"
+        ],
+        "explanation": "Paul — брат Тома, тобто брат його тата. Це **uncle**."
+      },
+      {
+        "type": "input",
+        "question": "Helen is Emma's ___.",
+        "answers": [
+          "aunt"
+        ],
+        "explanation": "Helen — сестра Тома, тобто сестра її тата. Це **aunt**."
+      },
+      {
+        "type": "input",
+        "question": "Max is Tom's ___.",
+        "answers": [
+          "nephew"
+        ],
+        "explanation": "Max — син сестри Тома. Хлопець — **nephew**, дівчина була б niece."
+      },
+      {
+        "type": "input",
+        "question": "Emma is Paul's ___.",
+        "answers": [
+          "niece"
+        ],
+        "explanation": "Emma — донька брата Пола. Дівчина — **niece**."
+      },
+      {
+        "type": "input",
+        "question": "Max is Emma's ___.",
+        "answers": [
+          "cousin"
+        ],
+        "explanation": "Мами й тата в них різні, але бабуся з дідусем спільні. Це **cousin**."
+      },
+      {
+        "type": "input",
+        "question": "Emma is Margaret's ___.",
+        "answers": [
+          "granddaughter"
+        ],
+        "explanation": "Emma — донька сина Маргарет. Це **granddaughter** (з двома d)."
+      },
+      {
+        "type": "input",
+        "question": "Max hasn't got any brothers or sisters. He is an ___.",
+        "answers": [
+          "only child"
+        ],
+        "explanation": "Дитина без братів і сестер — **an only child**."
+      },
+      {
+        "type": "choice",
+        "question": "uncle — aunt, nephew — ?",
+        "options": [
+          "cousin",
+          "niece",
+          "aunt"
+        ],
+        "answer": 1,
+        "explanation": "Пари «він — вона»: uncle — aunt, **nephew — niece**."
+      },
+      {
+        "type": "choice",
+        "question": "husband — ?",
+        "options": [
+          "wife",
+          "sister",
+          "mother"
+        ],
+        "answer": 0,
+        "explanation": "Чоловік і дружина в шлюбі: **husband — wife**."
+      },
+      {
+        "type": "choice",
+        "question": "cousin — це…",
+        "options": [
+          "лише двоюрідний брат",
+          "лише двоюрідна сестра",
+          "і двоюрідний брат, і двоюрідна сестра"
+        ],
+        "answer": 2,
+        "explanation": "**cousin** не має окремих слів для хлопця й дівчини."
+      },
+      {
+        "type": "choice",
+        "question": "parents — це…",
+        "options": [
+          "батьки (мама й тато)",
+          "родичі",
+          "дідусь і бабуся"
+        ],
+        "answer": 0,
+        "explanation": "**parents** — тільки мама й тато. Родичі — relatives, дідусь і бабуся — grandparents."
+      },
+      {
+        "type": "choice",
+        "question": "Tom and Mark love their ___.",
+        "options": [
+          "wifes",
+          "wives",
+          "wife"
+        ],
+        "answer": 1,
+        "explanation": "Множина від wife — **wives**: f змінюється на v."
+      },
+      {
+        "type": "choice",
+        "question": "«Have you got any brothers or sisters?» — «No, I'm ___.»",
+        "options": [
+          "a only child",
+          "an only child",
+          "one child"
+        ],
+        "answer": 1,
+        "explanation": "Перед голосним звуком — **an**: an only child."
+      },
+      {
+        "type": "choice",
+        "question": "«Do you come from a big family?» Яка відповідь підходить?",
+        "options": [
+          "Yes, I've got two brothers and a sister.",
+          "Yes, I come.",
+          "No, I'm big."
+        ],
+        "answer": 0,
+        "explanation": "Питають, чи велика в тебе сім'я. Відповідаємо, скільки в тебе братів і сестер."
+      },
+      {
+        "type": "input",
+        "question": "дідусь і бабуся → ?",
+        "answers": [
+          "grandparents"
+        ],
+        "explanation": "**grandparents** = grandfather + grandmother."
+      },
+      {
+        "type": "input",
+        "question": "онук → ?",
+        "answers": [
+          "grandson"
+        ],
+        "explanation": "**grandson** — онук, **granddaughter** — онука."
+      },
+      {
+        "type": "input",
+        "question": "родичі → ?",
+        "answers": [
+          "relatives",
+          "relations"
+        ],
+        "explanation": "Обидва слова означають «родичі»: **relatives** і **relations**."
+      },
+      {
+        "type": "input",
+        "question": "племінниця → ?",
+        "answers": [
+          "niece"
+        ],
+        "explanation": "**niece** — племінниця, **nephew** — племінник."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: They have three childs. → They have three ___.",
+        "answers": [
+          "children",
+          "They have three children"
+        ],
+        "explanation": "Множина від child неправильна: **children**."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: Emma is Robert's grandaughter. → Emma is Robert's ___.",
+        "answers": [
+          "granddaughter",
+          "Emma is Robert's granddaughter"
+        ],
+        "explanation": "grand + daughter, тож у слові дві d: **granddaughter**."
+      },
+      {
+        "type": "input",
+        "question": "Виправ помилку: All my parents came to the wedding: aunts, uncles and cousins. → All my ___ came to the wedding.",
+        "answers": [
+          "relatives",
+          "relations"
+        ],
+        "explanation": "Тітки, дядьки й кузени — це **relatives**. parents — лише мама й тато."
+      }
+    ]
+  }
+}

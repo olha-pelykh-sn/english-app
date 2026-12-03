@@ -1,5 +1,5 @@
 import { DestroyRef, Injectable, inject, signal } from '@angular/core';
-import { Observable, Subscription, catchError, of, switchMap, tap } from 'rxjs';
+import { Subscription } from 'rxjs';
 import { Lesson } from '../../core/models/lesson.model';
 import { LessonService } from '../../core/services/lesson.service';
 
@@ -13,9 +13,7 @@ export class LessonStore {
   private sub?: Subscription;
 
   readonly lesson = signal<Lesson | null>(null);
-  readonly previous = signal<Lesson | null>(null);
   readonly loading = signal(false);
-  readonly previousLoading = signal(false);
   readonly error = signal<string | null>(null);
 
   constructor() {
@@ -25,33 +23,18 @@ export class LessonStore {
   load(id: string): void {
     this.sub?.unsubscribe();
     this.lesson.set(null);
-    this.previous.set(null);
     this.error.set(null);
     this.loading.set(true);
-    this.previousLoading.set(false);
 
-    this.sub = this.service
-      .getById(id)
-      .pipe(
-        tap((lesson) => {
-          this.lesson.set(lesson);
-          this.loading.set(false);
-        }),
-        switchMap((lesson): Observable<Lesson | null> => {
-          if (!lesson.previousLessonId) return of(null);
-          this.previousLoading.set(true);
-          return this.service.getById(lesson.previousLessonId).pipe(catchError(() => of(null)));
-        }),
-      )
-      .subscribe({
-        next: (previous) => {
-          this.previous.set(previous);
-          this.previousLoading.set(false);
-        },
-        error: () => {
-          this.loading.set(false);
-          this.error.set(`Урок «${id}» не знайдено.`);
-        },
-      });
+    this.sub = this.service.getById(id).subscribe({
+      next: (lesson) => {
+        this.lesson.set(lesson);
+        this.loading.set(false);
+      },
+      error: () => {
+        this.loading.set(false);
+        this.error.set(`Урок «${id}» не знайдено.`);
+      },
+    });
   }
 }

@@ -7,11 +7,20 @@ import {
   input,
   untracked,
 } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { Title } from '@angular/platform-browser';
-import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
-import { allGrammarPractice } from '../../../core/models/lesson.model';
+import {
+  ActivatedRoute,
+  NavigationEnd,
+  Router,
+  RouterLink,
+  RouterLinkActive,
+  RouterOutlet,
+} from '@angular/router';
+import { filter, map } from 'rxjs';
+import { allGrammarPractice, countGradable } from '../../../core/models/lesson.model';
 import { LessonStore } from '../lesson.store';
-import { LESSON_TABS } from '../lesson-tabs';
+import { LESSON_KIND_LABEL, LESSON_TABS } from '../lesson-tabs';
 
 @Component({
   selector: 'app-lesson-layout',
@@ -26,16 +35,60 @@ export class LessonLayout {
   readonly id = input.required<string>();
 
   protected readonly store = inject(LessonStore);
-  protected readonly tabs = LESSON_TABS;
+  protected readonly kindLabel = LESSON_KIND_LABEL;
   private readonly title = inject(Title);
+  private readonly router = inject(Router);
+  private readonly route = inject(ActivatedRoute);
+
+  protected readonly tabs = computed(() => {
+    const lesson = this.store.lesson();
+    return lesson ? LESSON_TABS[lesson.kind] : [];
+  });
+
+  protected readonly wordCount = computed(() => this.store.lesson()?.vocabulary?.words.length ?? 0);
 
   protected readonly taskCount = computed(() => {
     const lesson = this.store.lesson();
     if (!lesson) return 0;
-    return allGrammarPractice(lesson.grammar).length + lesson.vocabulary.practice.length;
+    const grammar = lesson.grammar ? countGradable(allGrammarPractice(lesson.grammar)) : 0;
+    return grammar + countGradable(lesson.vocabulary?.practice ?? []);
   });
 
+  /** 1 слово, 2 слова, 5 слів — українське відмінювання після числа. */
+  protected plural(n: number, one: string, few: string, many: string): string {
+    const d = n % 10;
+    const dd = n % 100;
+    if (d === 1 && dd !== 11) return one;
+    if (d >= 2 && d <= 4 && (dd < 12 || dd > 14)) return few;
+    return many;
+  }
+
+  /** Поточна адреса — щоб після кожної навігації перевіряти, чи вкладка підходить уроку. */
+  private readonly url = toSignal(
+    this.router.events.pipe(
+      filter((e) => e instanceof NavigationEnd),
+      map(() => this.router.url),
+    ),
+    { initialValue: this.router.url },
+  );
+
   constructor() {
+    // /lesson/:id, невідома вкладка або вкладка іншого типу уроку → перша вкладка цього уроку
+    effect(() => {
+      this.url();
+      const tabs = this.tabs();
+      if (!tabs.length) return;
+      const current = this.route.firstChild?.snapshot.url[0]?.path;
+      if (tabs.some((t) => t.path === current)) return;
+      untracked(() =>
+        this.router.navigate([tabs[0].path], {
+          relativeTo: this.route,
+          replaceUrl: true,
+          queryParamsHandling: 'preserve',
+        }),
+      );
+    });
+
     effect(() => {
       const id = this.id();
       untracked(() => this.store.load(id));

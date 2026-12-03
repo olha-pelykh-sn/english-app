@@ -1,9 +1,9 @@
 {
   "$schema": "./lesson.schema.json",
-  "id": "lesson-04",
-  "number": 4,
+  "id": "grammar-02",
+  "kind": "grammar",
+  "number": 2,
   "title": "Present Perfect vs Present Perfect Continuous",
-  "previousLessonId": "lesson-03",
   "grammar": {
     "topics": [
       {
@@ -564,9 +564,5 @@
         ]
       }
     ]
-  },
-  "vocabulary": {
-    "words": [],
-    "practice": []
   }
 }
