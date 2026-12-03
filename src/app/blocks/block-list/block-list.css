@@ -2,3 +2,12 @@
   display: grid;
   gap: 16px;
 }
+
+/* Заголовок групи завдань — без картки, з відступом від попередньої групи. */
+.group-heading {
+  margin: 20px 0 -4px;
+  font-size: 1.2rem;
+}
+.group-heading:first-child {
+  margin-top: 0;
+}

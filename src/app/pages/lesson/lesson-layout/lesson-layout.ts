@@ -20,7 +20,7 @@ import {
 import { filter, map } from 'rxjs';
 import { allGrammarPractice, countGradable } from '../../../core/models/lesson.model';
 import { LessonStore } from '../lesson.store';
-import { LESSON_KIND_LABEL, LESSON_TABS } from '../lesson-tabs';
+import { HOMEWORK_TAB, LESSON_KIND_LABEL, LESSON_TABS } from '../lesson-tabs';
 
 @Component({
   selector: 'app-lesson-layout',
@@ -42,7 +42,9 @@ export class LessonLayout {
 
   protected readonly tabs = computed(() => {
     const lesson = this.store.lesson();
-    return lesson ? LESSON_TABS[lesson.kind] : [];
+    if (!lesson) return [];
+    const tabs = LESSON_TABS[lesson.kind];
+    return lesson.homework?.length ? [...tabs, HOMEWORK_TAB] : tabs;
   });
 
   protected readonly wordCount = computed(() => this.store.lesson()?.vocabulary?.words.length ?? 0);
@@ -51,7 +53,11 @@ export class LessonLayout {
     const lesson = this.store.lesson();
     if (!lesson) return 0;
     const grammar = lesson.grammar ? countGradable(allGrammarPractice(lesson.grammar)) : 0;
-    return grammar + countGradable(lesson.vocabulary?.practice ?? []);
+    return (
+      grammar +
+      countGradable(lesson.vocabulary?.practice ?? []) +
+      countGradable(lesson.homework ?? [])
+    );
   });
 
   /** 1 слово, 2 слова, 5 слів — українське відмінювання після числа. */

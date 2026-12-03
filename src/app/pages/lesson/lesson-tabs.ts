@@ -20,6 +20,9 @@ export const LESSON_TABS: Readonly<Record<LessonKind, readonly LessonTab[]>> = {
   ],
 };
 
+/** Остання вкладка будь-якого уроку — лише якщо в JSON є homework. */
+export const HOMEWORK_TAB: LessonTab = { path: 'homework', label: 'Homework' };
+
 export const LESSON_KIND_LABEL: Readonly<Record<LessonKind, string>> = {
   grammar: 'Граматика',
   vocabulary: 'Вокабуляр',

@@ -4,9 +4,9 @@ import { TopicSwitcher } from '../../../../shared/topic-switcher/topic-switcher'
 import { selectGrammarTopic } from '../../grammar-topic';
 import { LessonStore } from '../../lesson.store';
 
-export type PracticeSection = 'grammar' | 'vocabulary';
+export type PracticeSection = 'grammar' | 'vocabulary' | 'homework';
 
-/** Одна вкладка для «Граматика: тести» і «Вокабуляр: тести». section приходить з data роуту. */
+/** Одна вкладка для «Граматика: тести», «Вокабуляр: тести» і «Homework». section приходить з data роуту. */
 @Component({
   selector: 'app-practice-tab',
   imports: [BlockList, TopicSwitcher],
@@ -38,8 +38,8 @@ export type PracticeSection = 'grammar' | 'vocabulary';
         <p class="muted">У цьому уроці поки немає завдань.</p>
       }
     } @else {
-      @if (vocabBlocks().length) {
-        <app-block-list [blocks]="vocabBlocks()" />
+      @if (blocks().length) {
+        <app-block-list [blocks]="blocks()" />
       } @else {
         <p class="muted">У цьому уроці поки немає завдань.</p>
       }
@@ -60,5 +60,8 @@ export class PracticeTab {
   private readonly selection = selectGrammarTopic(this.store, this.topic, true);
   protected readonly topics = this.selection.topics;
   protected readonly active = this.selection.active;
-  protected readonly vocabBlocks = computed(() => this.store.lesson()?.vocabulary?.practice ?? []);
+  protected readonly blocks = computed(() => {
+    const lesson = this.store.lesson();
+    return (this.section() === 'homework' ? lesson?.homework : lesson?.vocabulary?.practice) ?? [];
+  });
 }

@@ -1,0 +1,659 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "vocabulary-03",
+  "kind": "vocabulary",
+  "number": 3,
+  "title": "Parts of the body",
+  "vocabulary": {
+    "words": [
+      {
+        "en": "hair",
+        "uk": "волосся",
+        "transcription": "/heə/",
+        "example": "My sister has long dark hair."
+      },
+      {
+        "en": "eye",
+        "uk": "око",
+        "transcription": "/aɪ/",
+        "example": "Close your eyes and count to ten."
+      },
+      {
+        "en": "ear",
+        "uk": "вухо",
+        "transcription": "/ɪə/",
+        "example": "The dog has very big ears."
+      },
+      {
+        "en": "nose",
+        "uk": "ніс",
+        "transcription": "/nəʊz/",
+        "example": "He broke his nose playing football."
+      },
+      {
+        "en": "mouth",
+        "uk": "рот",
+        "transcription": "/maʊθ/",
+        "example": "Don't talk with your mouth full!"
+      },
+      {
+        "en": "lip",
+        "uk": "губа",
+        "transcription": "/lɪp/",
+        "example": "My lips are dry in winter."
+      },
+      {
+        "en": "tooth / teeth",
+        "uk": "зуб / зуби",
+        "transcription": "/tuːθ/ /tiːθ/",
+        "example": "Brush your teeth twice a day."
+      },
+      {
+        "en": "neck",
+        "uk": "шия",
+        "transcription": "/nek/",
+        "example": "She wears a scarf round her neck."
+      },
+      {
+        "en": "shoulder",
+        "uk": "плече",
+        "transcription": "/ˈʃəʊldə/",
+        "example": "He carries his bag on one shoulder."
+      },
+      {
+        "en": "arm",
+        "uk": "рука (від плеча до кисті)",
+        "transcription": "/ɑːm/",
+        "example": "She broke her arm last year."
+      },
+      {
+        "en": "hand",
+        "uk": "кисть руки",
+        "transcription": "/hænd/",
+        "example": "Raise your hand if you know the answer."
+      },
+      {
+        "en": "finger",
+        "uk": "палець руки",
+        "transcription": "/ˈfɪŋɡə/",
+        "example": "She wears a ring on her finger."
+      },
+      {
+        "en": "thumb",
+        "uk": "великий палець руки",
+        "transcription": "/θʌm/",
+        "example": "The baby sucks his thumb."
+      },
+      {
+        "en": "index finger",
+        "uk": "вказівний палець",
+        "transcription": "/ˈɪndeks ˌfɪŋɡə/",
+        "example": "Point at the picture with your index finger."
+      },
+      {
+        "en": "middle finger",
+        "uk": "середній палець",
+        "transcription": "/ˌmɪdl ˈfɪŋɡə/",
+        "example": "Your middle finger is the longest."
+      },
+      {
+        "en": "ring finger",
+        "uk": "безіменний палець",
+        "transcription": "/ˈrɪŋ ˌfɪŋɡə/",
+        "example": "She wears her wedding ring on her ring finger."
+      },
+      {
+        "en": "little finger",
+        "uk": "мізинець",
+        "transcription": "/ˌlɪtl ˈfɪŋɡə/",
+        "example": "The little finger is the smallest finger."
+      },
+      {
+        "en": "nail",
+        "uk": "ніготь",
+        "transcription": "/neɪl/",
+        "example": "Don't bite your nails!"
+      },
+      {
+        "en": "chest",
+        "uk": "груди, грудна клітка",
+        "transcription": "/tʃest/",
+        "example": "He has a pain in his chest."
+      },
+      {
+        "en": "side",
+        "uk": "бік",
+        "transcription": "/saɪd/",
+        "example": "I sleep on my left side."
+      },
+      {
+        "en": "stomach",
+        "uk": "живіт, шлунок",
+        "transcription": "/ˈstʌmək/",
+        "example": "I've got a pain in my stomach."
+      },
+      {
+        "en": "back",
+        "uk": "спина",
+        "transcription": "/bæk/",
+        "example": "Sit up straight, or your back will hurt."
+      },
+      {
+        "en": "waist",
+        "uk": "талія",
+        "transcription": "/weɪst/",
+        "example": "These jeans are too big round the waist."
+      },
+      {
+        "en": "hip",
+        "uk": "стегно (бік таза)",
+        "transcription": "/hɪp/",
+        "example": "She put her hands on her hips."
+      },
+      {
+        "en": "leg",
+        "uk": "нога (від стегна до стопи)",
+        "transcription": "/leɪɡ/",
+        "example": "Flamingos often stand on one leg."
+      },
+      {
+        "en": "knee",
+        "uk": "коліно",
+        "transcription": "/niː/",
+        "example": "I hurt my knee when I fell off my bike."
+      },
+      {
+        "en": "foot / feet",
+        "uk": "стопа / стопи",
+        "transcription": "/fʊt/ /fiːt/",
+        "example": "My feet are cold."
+      },
+      {
+        "en": "toe",
+        "uk": "палець ноги",
+        "transcription": "/təʊ/",
+        "example": "Ouch! You stepped on my toe!"
+      },
+      {
+        "en": "skin",
+        "uk": "шкіра",
+        "transcription": "/skɪn/",
+        "example": "Babies have very soft skin."
+      },
+      {
+        "en": "heart",
+        "uk": "серце",
+        "transcription": "/hɑːt/",
+        "example": "Your heart beats faster when you run."
+      },
+      {
+        "en": "brain",
+        "uk": "мозок",
+        "transcription": "/breɪn/",
+        "example": "Sleep is important for your brain."
+      },
+      {
+        "en": "blood",
+        "uk": "кров",
+        "transcription": "/blʌd/",
+        "example": "What's your blood type?"
+      }
+    ],
+    "notes": [
+      {
+        "type": "theory",
+        "image": "images/body-face.svg",
+        "markdown": "## Голова й обличчя / Head and face"
+      },
+      {
+        "type": "theory",
+        "image": "images/body-figure.svg",
+        "markdown": "## Тіло / Body\nУсе тіло вкриває <b>skin</b> — шкіра.\n\n> 📌 Українською «рука» і «нога» — це все від плеча чи стегна до кінчиків пальців. Англійською частини різні: <b>arm</b> — рука до зап'ястка, <b>hand</b> — кисть; <b>leg</b> — нога до щиколотки, <b>foot</b> — стопа."
+      },
+      {
+        "type": "theory",
+        "image": "images/body-hand.svg",
+        "markdown": "## Кисть / Hand\n<b>finger</b> — палець руки, <b>toe</b> — палець ноги.\n\nНазви пальців руки, від великого до мізинця:\n- <b>thumb</b> — великий\n- <b>index finger</b> — вказівний\n- <b>middle finger</b> — середній\n- <b>ring finger</b> — безіменний (на ньому носять обручку — ring)\n- <b>little finger</b> — мізинець"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Усередині тіла / Inside the body\n🫀 <b>heart</b> — серце\n🧠 <b>brain</b> — мозок\n🩸 <b>blood</b> — кров"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Вимова / Pronunciation\n| Слово | Як звучить | Зверни увагу |\n|---|---|---|\n| <b>eye</b> | /aɪ/ | як «ай» |\n| <b>knee</b> | /niː/ | k не читається |\n| <b>stomach</b> | /ˈstʌmək/ | ch читається як «к» |\n| <b>heart</b> | /hɑːt/ | ea читається як довге «а» |\n| <b>blood</b> | /blʌd/ | oo читається як коротке «а» |\n| <b>foot</b> | /fʊt/ | коротке «у» |\n| <b>tooth</b> | /tuːθ/ | довге «у» |"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Однина й множина / Singular and plural\none <b>foot</b> — two <b>feet</b>\none <b>tooth</b> — two <b>teeth</b>\n\n> 📌 <b>hair</b> (волосся на голові) — однина: My hair <b>is</b> wet — I need to dry <b>it</b>."
+      },
+      {
+        "type": "theory",
+        "markdown": "## Типові помилки / Common mistakes\n#### 1. my / your / his / her перед частиною тіла\n❌ Anna is brushing the hair.<br>✅ Anna is brushing <b>her</b> hair.<br>❌ I've got a pain in the knee.<br>✅ I've got a pain in <b>my</b> knee.\n\n#### 2. feet і teeth, а не foots і tooths\n❌ My foots are cold.<br>✅ My <b>feet</b> are cold.\n\n#### 3. hair — однина\n❌ My hairs are wet.<br>✅ My <b>hair is</b> wet."
+      }
+    ],
+    "practice": [
+      {
+        "type": "heading",
+        "text": "Unscramble the letters"
+      },
+      {
+        "type": "input",
+        "question": "neek",
+        "answers": [
+          "knee"
+        ],
+        "explanation": "**knee** — коліно. Перша k не читається: /niː/."
+      },
+      {
+        "type": "input",
+        "question": "snoe",
+        "answers": [
+          "nose"
+        ],
+        "explanation": "**nose** — ніс."
+      },
+      {
+        "type": "input",
+        "question": "tearh",
+        "answers": [
+          "heart"
+        ],
+        "explanation": "**heart** — серце."
+      },
+      {
+        "type": "input",
+        "question": "chomast",
+        "answers": [
+          "stomach"
+        ],
+        "explanation": "**stomach** — живіт. ch тут читається як «к»."
+      },
+      {
+        "type": "input",
+        "question": "rouldesh",
+        "answers": [
+          "shoulder"
+        ],
+        "explanation": "**shoulder** — плече."
+      },
+      {
+        "type": "input",
+        "question": "rea",
+        "answers": [
+          "ear"
+        ],
+        "explanation": "**ear** — вухо."
+      },
+      {
+        "type": "input",
+        "question": "thoot",
+        "answers": [
+          "tooth"
+        ],
+        "explanation": "**tooth** — зуб, у множині teeth."
+      },
+      {
+        "type": "input",
+        "question": "mubth",
+        "answers": [
+          "thumb"
+        ],
+        "explanation": "**thumb** — великий палець. b у кінці не читається."
+      },
+      {
+        "type": "input",
+        "question": "kcab",
+        "answers": [
+          "back"
+        ],
+        "explanation": "**back** — спина."
+      },
+      {
+        "type": "input",
+        "question": "stiwa",
+        "answers": [
+          "waist"
+        ],
+        "explanation": "**waist** — талія."
+      },
+      {
+        "type": "heading",
+        "text": "Complete the sentences"
+      },
+      {
+        "type": "input",
+        "question": "There are five ___ on each hand.",
+        "answers": [
+          "fingers"
+        ],
+        "explanation": "На кисті п'ять пальців — **fingers** (thumb теж часто рахують як finger)."
+      },
+      {
+        "type": "input",
+        "question": "Each foot has five ___.",
+        "answers": [
+          "toes"
+        ],
+        "explanation": "Пальці ноги — **toes**."
+      },
+      {
+        "type": "input",
+        "question": "Adults usually have 32 ___.",
+        "answers": [
+          "teeth"
+        ],
+        "explanation": "Множина від tooth — **teeth**."
+      },
+      {
+        "type": "input",
+        "question": "We use our ___ to smell things.",
+        "answers": [
+          "nose"
+        ],
+        "explanation": "Нюхаємо носом — **nose**."
+      },
+      {
+        "type": "input",
+        "question": "On Valentine's Day people send cards with a red ___ on them.",
+        "answers": [
+          "heart"
+        ],
+        "explanation": "Серце — символ любові: **heart**."
+      },
+      {
+        "type": "input",
+        "question": "We listen with our ___.",
+        "answers": [
+          "ears"
+        ],
+        "explanation": "Слухаємо вухами — **ears**."
+      },
+      {
+        "type": "input",
+        "question": "The little boy is sitting on his dad's ___ to see the parade.",
+        "answers": [
+          "shoulders",
+          "knee",
+          "knees"
+        ],
+        "explanation": "Дитина може сидіти в тата на плечах — **shoulders** — або на колінах — **knee(s)**."
+      },
+      {
+        "type": "input",
+        "question": "There are four ___ groups: A, B, AB and O.",
+        "answers": [
+          "blood"
+        ],
+        "explanation": "Групи крові — **blood** groups."
+      },
+      {
+        "type": "input",
+        "question": "You need your ___ to think and remember.",
+        "answers": [
+          "brain"
+        ],
+        "explanation": "Думаємо мозком — **brain**."
+      },
+      {
+        "type": "heading",
+        "text": "Find the word"
+      },
+      {
+        "type": "input",
+        "question": "The part of the body between your head and your shoulders",
+        "answers": [
+          "neck"
+        ],
+        "explanation": "Шия — **neck**."
+      },
+      {
+        "type": "input",
+        "question": "The part in the middle of your leg that bends",
+        "answers": [
+          "knee"
+        ],
+        "explanation": "Коліно — **knee**."
+      },
+      {
+        "type": "input",
+        "question": "The narrow middle part of your body, where you wear a belt",
+        "answers": [
+          "waist"
+        ],
+        "explanation": "Талія — **waist**."
+      },
+      {
+        "type": "input",
+        "question": "The finger you wear a wedding ring on",
+        "answers": [
+          "ring finger",
+          "the ring finger"
+        ],
+        "explanation": "Обручку (ring) носять на безіменному пальці — **ring finger**."
+      },
+      {
+        "type": "input",
+        "question": "The smallest finger on your hand",
+        "answers": [
+          "little finger",
+          "the little finger",
+          "pinkie",
+          "pinky"
+        ],
+        "explanation": "Мізинець — **little finger** (у розмові ще pinkie)."
+      },
+      {
+        "type": "heading",
+        "text": "Choose the correct answer"
+      },
+      {
+        "type": "choice",
+        "question": "You point at things with your ___.",
+        "options": [
+          "index finger",
+          "middle finger",
+          "thumb"
+        ],
+        "answer": 0,
+        "explanation": "Вказуємо **index finger** — вказівним пальцем."
+      },
+      {
+        "type": "choice",
+        "question": "Which finger is the longest?",
+        "options": [
+          "the ring finger",
+          "the middle finger",
+          "the little finger"
+        ],
+        "answer": 1,
+        "explanation": "Найдовший — середній, **middle finger**."
+      },
+      {
+        "type": "choice",
+        "question": "one tooth — two ___",
+        "options": [
+          "tooths",
+          "teeth",
+          "teeths"
+        ],
+        "answer": 1,
+        "explanation": "Множина неправильна: tooth → **teeth**."
+      },
+      {
+        "type": "choice",
+        "question": "one foot — two ___",
+        "options": [
+          "feet",
+          "foots",
+          "feets"
+        ],
+        "answer": 0,
+        "explanation": "Множина неправильна: foot → **feet**."
+      },
+      {
+        "type": "choice",
+        "question": "My hair ___ really long now.",
+        "options": [
+          "are",
+          "is"
+        ],
+        "answer": 1,
+        "explanation": "**hair** — однина, тож **is**."
+      },
+      {
+        "type": "choice",
+        "question": "У якому слові не читається перша літера?",
+        "options": [
+          "neck",
+          "knee",
+          "nose"
+        ],
+        "answer": 1,
+        "explanation": "**knee** /niː/ — k на початку мовчить."
+      },
+      {
+        "type": "choice",
+        "question": "Як звучить blood?",
+        "options": [
+          "/bluːd/",
+          "/blʌd/",
+          "/bləʊd/"
+        ],
+        "answer": 1,
+        "explanation": "**blood** /blʌd/ — oo тут як коротке «а»."
+      },
+      {
+        "type": "choice",
+        "question": "eye читається як…",
+        "options": [
+          "«ай»",
+          "«ей»",
+          "«і»"
+        ],
+        "answer": 0,
+        "explanation": "**eye** /aɪ/ — як «ай»."
+      },
+      {
+        "type": "heading",
+        "text": "Correct the mistakes"
+      },
+      {
+        "type": "input",
+        "question": "My sister has very small foots. → My sister has very small ___.",
+        "answers": [
+          "feet"
+        ],
+        "explanation": "Множина від foot — **feet**."
+      },
+      {
+        "type": "input",
+        "question": "My dad has a pain in the back. → My dad has a pain in ___ back.",
+        "answers": [
+          "his"
+        ],
+        "explanation": "Перед частиною тіла ставимо присвійний займенник: **his** back."
+      },
+      {
+        "type": "input",
+        "question": "My baby brother has got three tooths now. → My baby brother has got three ___ now.",
+        "answers": [
+          "teeth"
+        ],
+        "explanation": "Множина від tooth — **teeth**."
+      },
+      {
+        "type": "input",
+        "question": "Wash the hands before lunch, kids! → Wash ___ hands before lunch, kids!",
+        "answers": [
+          "your"
+        ],
+        "explanation": "Звертаємося до дітей, тож **your** hands."
+      },
+      {
+        "type": "input",
+        "question": "Her hairs are very long. → Her hair ___ very long.",
+        "answers": [
+          "is",
+          "'s"
+        ],
+        "explanation": "**hair** — однина: Her hair **is** long."
+      },
+      {
+        "type": "input",
+        "question": "I've got a pain in the stomach. → I've got a pain in ___ stomach.",
+        "answers": [
+          "my"
+        ],
+        "explanation": "Про своє тіло — **my** stomach."
+      },
+      {
+        "type": "heading",
+        "text": "Make compound nouns"
+      },
+      {
+        "type": "input",
+        "question": "___chair (крісло з підлокітниками)",
+        "answers": [
+          "arm",
+          "armchair"
+        ],
+        "explanation": "**armchair** — крісло: на підлокітники кладуть arms."
+      },
+      {
+        "type": "input",
+        "question": "___ball (гра, де м'яч б'ють ногою)",
+        "answers": [
+          "foot",
+          "football"
+        ],
+        "explanation": "**football** — foot + ball."
+      },
+      {
+        "type": "input",
+        "question": "___stick (помада)",
+        "answers": [
+          "lip",
+          "lipstick"
+        ],
+        "explanation": "**lipstick** — паличка для губ (lips)."
+      },
+      {
+        "type": "input",
+        "question": "___brush (гребінець-щітка для волосся)",
+        "answers": [
+          "hair",
+          "hairbrush"
+        ],
+        "explanation": "**hairbrush** — щітка для волосся."
+      },
+      {
+        "type": "input",
+        "question": "___brush (зубна щітка)",
+        "answers": [
+          "tooth",
+          "toothbrush"
+        ],
+        "explanation": "**toothbrush** — tooth + brush."
+      },
+      {
+        "type": "input",
+        "question": "___scarf (хустка на голову)",
+        "answers": [
+          "head",
+          "headscarf"
+        ],
+        "explanation": "**headscarf** — шарф на голову (head)."
+      },
+      {
+        "type": "input",
+        "question": "___bag (жіноча сумочка)",
+        "answers": [
+          "hand",
+          "handbag"
+        ],
+        "explanation": "**handbag** — сумка, яку носять у руці (hand)."
+      }
+    ]
+  }
+}

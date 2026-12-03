@@ -22,6 +22,10 @@
     },
     "number": { "type": "integer", "minimum": 1, "description": "Номер уроку серед уроків свого типу." },
     "title": { "type": "string", "minLength": 1, "description": "Назва уроку." },
+    "homework": {
+      "description": "Вкладка «Homework» (остання): 10–15 завдань на повторення й закріплення всього уроку. Якщо немає — вкладки теж немає.",
+      "$ref": "#/definitions/blocks"
+    },
     "grammar": {
       "type": "object",
       "description": "Або theory + practice (одна тема), або topics (кілька підсекцій, напр. Present Simple і Present Continuous).",
@@ -99,9 +103,13 @@
       "type": "object",
       "required": ["type"],
       "properties": {
-        "type": { "enum": ["theory", "choice", "input", "listening"] }
+        "type": { "enum": ["heading", "theory", "choice", "input", "listening"] }
       },
       "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "heading" } } },
+          "then": { "$ref": "#/definitions/heading" }
+        },
         {
           "if": { "properties": { "type": { "const": "theory" } } },
           "then": { "$ref": "#/definitions/theory" }
@@ -119,6 +127,16 @@
           "then": { "$ref": "#/definitions/listening" }
         }
       ]
+    },
+    "heading": {
+      "description": "Заголовок групи завдань однакового формату, напр. «Розстав літери». Завдання під ним пишуться без цієї інструкції.",
+      "type": "object",
+      "required": ["type", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "heading" },
+        "text": { "type": "string", "minLength": 1 }
+      }
     },
     "theory": {
       "description": "Пояснення: Markdown + необов'язкова картинка.",

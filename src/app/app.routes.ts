@@ -54,6 +54,12 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./pages/lesson/tabs/flashcards-tab/flashcards-tab').then((m) => m.FlashcardsTab),
       },
+      {
+        path: 'homework',
+        data: { section: 'homework' },
+        loadComponent: () =>
+          import('./pages/lesson/tabs/practice-tab/practice-tab').then((m) => m.PracticeTab),
+      },
       { path: '**', children: [] },
     ],
   },

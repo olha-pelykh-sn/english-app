@@ -7,6 +7,7 @@ export interface Word {
 }
 
 export type Block =
+  | { type: 'heading'; text: string } // заголовок групи завдань, напр. «Розстав літери»
   | { type: 'theory'; markdown: string; image?: string }
   | { type: 'choice'; question: string; options: string[]; answer: number; explanation?: string } // answer = індекс
   | { type: 'input'; question: string; answers: string[]; explanation?: string } // усі прийнятні варіанти
@@ -31,6 +32,7 @@ export interface Lesson {
   title: string;
   grammar?: Grammar; // для kind: 'grammar'
   vocabulary?: Vocabulary; // для kind: 'vocabulary'
+  homework?: Block[]; // вкладка «Homework»: повторення й закріплення всього уроку
 }
 
 export interface Vocabulary {
@@ -128,6 +130,7 @@ export function countGradable(blocks: readonly Block[]): number {
       case 'listening':
         total += countGradable(b.questions);
         break;
+      case 'heading':
       case 'theory':
         break;
     }

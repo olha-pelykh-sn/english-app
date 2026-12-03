@@ -2,6 +2,9 @@
   @for (item of items(); track item) {
     @let b = item.block;
     @switch (b.type) {
+      @case ('heading') {
+        <h3 class="group-heading">{{ b.text }}</h3>
+      }
       @case ('theory') {
         <app-theory-block [block]="b" />
       }

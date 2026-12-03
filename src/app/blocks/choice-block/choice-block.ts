@@ -9,7 +9,9 @@ import { Explanation } from '../../shared/explanation/explanation';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <div class="card exercise">
-      <p class="question">{{ block().question }}</p>
+      @if (block().question) {
+        <p class="question">{{ block().question }}</p>
+      }
       <div class="options">
         @for (option of block().options; track $index) {
           <button

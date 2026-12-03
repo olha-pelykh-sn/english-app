@@ -33,6 +33,10 @@
         ],
         "practice": [
           {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
             "type": "input",
             "question": "Penguins ___ (not fly).",
             "answers": [
@@ -83,6 +87,10 @@
               "goes"
             ],
             "explanation": "Загальновідома істина → Present Simple. **The Moon** = it, **go** закінчується на -o → **goes**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
           },
           {
             "type": "choice",
@@ -183,8 +191,12 @@
             "explanation": "Подія **за розкладом** у майбутньому → Present Simple. **Our plane** = it → **leaves**."
           },
           {
+            "type": "heading",
+            "text": "Make sentences"
+          },
+          {
             "type": "input",
-            "question": "Склади речення: always / the cooking / my mum / do",
+            "question": "always / the cooking / my mum / do",
             "answers": [
               "My mum always does the cooking."
             ],
@@ -192,7 +204,7 @@
           },
           {
             "type": "input",
-            "question": "Склади речення: usually / dinner / make / my brother",
+            "question": "usually / dinner / make / my brother",
             "answers": [
               "My brother usually makes dinner."
             ],
@@ -200,7 +212,7 @@
           },
           {
             "type": "input",
-            "question": "Склади речення: often / I / tired / in the evening (to be)",
+            "question": "often / I / tired / in the evening (to be)",
             "answers": [
               "I am often tired in the evening.",
               "I'm often tired in the evening."
@@ -209,7 +221,7 @@
           },
           {
             "type": "input",
-            "question": "Склади речення: sometimes / walk / we / to work",
+            "question": "sometimes / walk / we / to work",
             "answers": [
               "We sometimes walk to work."
             ],
@@ -217,15 +229,19 @@
           },
           {
             "type": "input",
-            "question": "Склади речення: rarely / my grandpa / TV / watch",
+            "question": "rarely / my grandpa / TV / watch",
             "answers": [
               "My grandpa rarely watches TV."
             ],
             "explanation": "**rarely** — перед дієсловом; **my grandpa** = he, **watch** → **watches**: My grandpa **rarely watches** TV."
           },
           {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
             "type": "choice",
-            "question": "Обери правильне речення:",
+            "question": "",
             "options": [
               "She always is busy.",
               "She is always busy."
@@ -234,8 +250,12 @@
             "explanation": "Прислівник частоти стоїть **після to be**: She **is always** busy."
           },
           {
+            "type": "heading",
+            "text": "Write the he / she / it form"
+          },
+          {
             "type": "input",
-            "question": "he/she/it: fix →",
+            "question": "fix →",
             "answers": [
               "fixes"
             ],
@@ -243,7 +263,7 @@
           },
           {
             "type": "input",
-            "question": "he/she/it: catch →",
+            "question": "catch →",
             "answers": [
               "catches"
             ],
@@ -251,7 +271,7 @@
           },
           {
             "type": "input",
-            "question": "he/she/it: carry →",
+            "question": "carry →",
             "answers": [
               "carries"
             ],
@@ -259,7 +279,7 @@
           },
           {
             "type": "input",
-            "question": "he/she/it: stay →",
+            "question": "stay →",
             "answers": [
               "stays"
             ],
@@ -267,7 +287,7 @@
           },
           {
             "type": "input",
-            "question": "he/she/it: go →",
+            "question": "go →",
             "answers": [
               "goes"
             ],
@@ -293,6 +313,10 @@
           }
         ],
         "practice": [
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
           {
             "type": "input",
             "question": "Olga ___ (walk) past the bakery.",
@@ -367,8 +391,12 @@
             "explanation": "Дія в процесі → Present Continuous. **My classmates** = they → **are playing**."
           },
           {
+            "type": "heading",
+            "text": "Make sentences"
+          },
+          {
             "type": "input",
-            "question": "Склади речення: he / go to the shop now",
+            "question": "he / go to the shop now",
             "answers": [
               "He is going to the shop now.",
               "He's going to the shop now."
@@ -377,7 +405,7 @@
           },
           {
             "type": "input",
-            "question": "Склади речення: I / watch a funny series",
+            "question": "I / watch a funny series",
             "answers": [
               "I am watching a funny series.",
               "I'm watching a funny series."
@@ -386,7 +414,7 @@
           },
           {
             "type": "input",
-            "question": "Склади речення: she / not / dry her hair",
+            "question": "she / not / dry her hair",
             "answers": [
               "She isn't drying her hair.",
               "She is not drying her hair.",
@@ -396,23 +424,7 @@
           },
           {
             "type": "input",
-            "question": "Склади питання: the dog / chase the ball?",
-            "answers": [
-              "Is the dog chasing the ball?"
-            ],
-            "explanation": "У питанні **to be** стоїть на першому місці: **Is** the dog **chasing** the ball?"
-          },
-          {
-            "type": "input",
-            "question": "Склади питання: he / laugh?",
-            "answers": [
-              "Is he laughing?"
-            ],
-            "explanation": "Питання Present Continuous: **Is** + he + laugh**ing**?"
-          },
-          {
-            "type": "input",
-            "question": "Склади речення: they / not / learn French",
+            "question": "they / not / learn French",
             "answers": [
               "They aren't learning French.",
               "They are not learning French.",
@@ -421,8 +433,28 @@
             "explanation": "**They** → **aren't** + V-ing: They **aren't learning** French."
           },
           {
+            "type": "heading",
+            "text": "Make questions"
+          },
+          {
             "type": "input",
-            "question": "Склади питання: where / you / go now?",
+            "question": "the dog / chase the ball?",
+            "answers": [
+              "Is the dog chasing the ball?"
+            ],
+            "explanation": "У питанні **to be** стоїть на першому місці: **Is** the dog **chasing** the ball?"
+          },
+          {
+            "type": "input",
+            "question": "he / laugh?",
+            "answers": [
+              "Is he laughing?"
+            ],
+            "explanation": "Питання Present Continuous: **Is** + he + laugh**ing**?"
+          },
+          {
+            "type": "input",
+            "question": "where / you / go now?",
             "answers": [
               "Where are you going now?",
               "Where are you going?"
@@ -430,8 +462,12 @@
             "explanation": "Спеціальне питання: **Where** + **are** + you + go**ing**?"
           },
           {
+            "type": "heading",
+            "text": "Which rule is it?"
+          },
+          {
             "type": "choice",
-            "question": "Яке правило? «We're having a picnic on Sunday.»",
+            "question": "«We're having a picnic on Sunday.»",
             "options": [
               "Заплановані (організовані) дії",
               "Дія в момент мовлення"
@@ -441,7 +477,7 @@
           },
           {
             "type": "choice",
-            "question": "Яке правило? «She's looking for a new flat these days.»",
+            "question": "«She's looking for a new flat these days.»",
             "options": [
               "Заплановані (організовані) дії",
               "Дія відбувається «around now»"
@@ -451,7 +487,7 @@
           },
           {
             "type": "choice",
-            "question": "Яке правило? «Listen! Someone is knocking at the door.»",
+            "question": "«Listen! Someone is knocking at the door.»",
             "options": [
               "Тимчасова дія або ситуація",
               "Дія в момент мовлення"
@@ -461,7 +497,7 @@
           },
           {
             "type": "choice",
-            "question": "Яке правило? «I'm reading a book about space these days.»",
+            "question": "«I'm reading a book about space these days.»",
             "options": [
               "Дія відбувається «around now»",
               "Заплановані (організовані) дії"
@@ -471,7 +507,7 @@
           },
           {
             "type": "choice",
-            "question": "Яке правило? «We're starting a new project next month.»",
+            "question": "«We're starting a new project next month.»",
             "options": [
               "Заплановані (організовані) дії",
               "Ситуація, що змінюється"
@@ -481,7 +517,7 @@
           },
           {
             "type": "choice",
-            "question": "Яке правило? «More and more people are buying electric cars.»",
+            "question": "«More and more people are buying electric cars.»",
             "options": [
               "Тимчасова дія або ситуація",
               "Ситуація, що змінюється"
@@ -491,7 +527,7 @@
           },
           {
             "type": "choice",
-            "question": "Яке правило? «I'm working at a summer camp this month.»",
+            "question": "«I'm working at a summer camp this month.»",
             "options": [
               "Заплановані (організовані) дії",
               "Тимчасова дія або ситуація"
@@ -500,8 +536,12 @@
             "explanation": "Робота в таборі лише **на цей місяць** — це **тимчасова ситуація**."
           },
           {
+            "type": "heading",
+            "text": "Add -ing"
+          },
+          {
             "type": "input",
-            "question": "-ing: make →",
+            "question": "make →",
             "answers": [
               "making"
             ],
@@ -509,7 +549,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: see →",
+            "question": "see →",
             "answers": [
               "seeing"
             ],
@@ -517,7 +557,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: swim →",
+            "question": "swim →",
             "answers": [
               "swimming"
             ],
@@ -525,7 +565,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: open →",
+            "question": "open →",
             "answers": [
               "opening"
             ],
@@ -533,7 +573,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: lie →",
+            "question": "lie →",
             "answers": [
               "lying"
             ],
@@ -555,6 +595,10 @@
         }
       ],
       "practice": [
+        {
+          "type": "heading",
+          "text": "Choose the correct answer"
+        },
         {
           "type": "choice",
           "question": "The tram ___ at 7:15 every morning.",
@@ -636,6 +680,10 @@
           "explanation": "**right now** — автобус відʼїжджає саме зараз → Present Continuous: **is leaving**."
         },
         {
+          "type": "heading",
+          "text": "Put the verb in the correct form"
+        },
+        {
           "type": "input",
           "question": "Tom ___ (ride) his bike to school every day.",
           "answers": [
@@ -709,8 +757,12 @@
           "explanation": "Навчання триває цей період («around now»), а не в цю секунду → **is learning**."
         },
         {
+          "type": "heading",
+          "text": "Choose the correct sentence or question"
+        },
+        {
           "type": "choice",
-          "question": "Обери правильне питання:",
+          "question": "",
           "options": [
             "What do you doing?",
             "What are you doing?"
@@ -719,26 +771,8 @@
           "explanation": "**Do/does** вживаємо тільки в Present Simple. У Present Continuous питання будуємо з **to be**: What **are** you **doing**?"
         },
         {
-          "type": "input",
-          "question": "Виправ помилку: I am knowing his name. → I ___ his name.",
-          "answers": [
-            "know",
-            "I know"
-          ],
-          "explanation": "**know** — дієслово стану, у Continuous не вживається → I **know** his name."
-        },
-        {
-          "type": "input",
-          "question": "Виправ помилку: My brother cooking dinner now. → My brother ___ dinner now.",
-          "answers": [
-            "is cooking",
-            "'s cooking"
-          ],
-          "explanation": "У Present Continuous **to be** обов'язкове: My brother **is cooking** dinner now."
-        },
-        {
           "type": "choice",
-          "question": "Обери правильне речення:",
+          "question": "",
           "options": [
             "He always wears a cap today.",
             "He is wearing a cap today."
@@ -747,8 +781,30 @@
           "explanation": "**always** (Simple) і **today** (Continuous) в одному реченні не поєднуються. Про сьогодні → **is wearing**."
         },
         {
+          "type": "heading",
+          "text": "Correct the mistakes"
+        },
+        {
           "type": "input",
-          "question": "Виправ помилку: I am walking to work every day. → I ___ to work every day.",
+          "question": "I am knowing his name. → I ___ his name.",
+          "answers": [
+            "know",
+            "I know"
+          ],
+          "explanation": "**know** — дієслово стану, у Continuous не вживається → I **know** his name."
+        },
+        {
+          "type": "input",
+          "question": "My brother cooking dinner now. → My brother ___ dinner now.",
+          "answers": [
+            "is cooking",
+            "'s cooking"
+          ],
+          "explanation": "У Present Continuous **to be** обов'язкове: My brother **is cooking** dinner now."
+        },
+        {
+          "type": "input",
+          "question": "I am walking to work every day. → I ___ to work every day.",
           "answers": [
             "walk",
             "I walk"
@@ -757,5 +813,168 @@
         }
       ]
     }
-  }
+  },
+  "homework": [
+    {
+      "type": "heading",
+      "text": "Choose the correct answer"
+    },
+    {
+      "type": "choice",
+      "question": "Dad can't come to the phone. He ___ the car.",
+      "options": [
+        "washes",
+        "is washing"
+      ],
+      "answer": 1,
+      "explanation": "Дія відбувається просто зараз — **Present Continuous**: he **is washing**."
+    },
+    {
+      "type": "choice",
+      "question": "Our school ___ at 8:30 every day.",
+      "options": [
+        "starts",
+        "is starting"
+      ],
+      "answer": 0,
+      "explanation": "Розклад і те, що повторюється щодня, — **Present Simple**: it **starts**."
+    },
+    {
+      "type": "choice",
+      "question": "I ___ this soup. It's delicious!",
+      "options": [
+        "love",
+        "am loving"
+      ],
+      "answer": 0,
+      "explanation": "**love** — дієслово стану, у Continuous його не ставимо: I **love**."
+    },
+    {
+      "type": "choice",
+      "question": "Look! The cat ___ the fish from the table!",
+      "options": [
+        "steals",
+        "is stealing"
+      ],
+      "answer": 1,
+      "explanation": "**Look!** — дія відбувається на наших очах: it **is stealing**."
+    },
+    {
+      "type": "choice",
+      "question": "We ___ to Lviv on Friday — we've already bought the tickets.",
+      "options": [
+        "go",
+        "are going"
+      ],
+      "answer": 1,
+      "explanation": "Домовленість на майбутнє, квитки вже є — **Present Continuous**: we **are going**."
+    },
+    {
+      "type": "choice",
+      "question": "The film ___ at 7:40 tonight.",
+      "options": [
+        "starts",
+        "is starting"
+      ],
+      "answer": 0,
+      "explanation": "Час за розкладом (кіно, потяг, урок) — **Present Simple**: it **starts**."
+    },
+    {
+      "type": "heading",
+      "text": "Put the verb in the correct form"
+    },
+    {
+      "type": "input",
+      "question": "My brother ___ (not like) spicy food.",
+      "answers": [
+        "doesn't like",
+        "does not like",
+        "My brother doesn't like",
+        "My brother does not like"
+      ],
+      "explanation": "Вподобання — **Present Simple**. he/she/it у запереченні: **doesn't like**."
+    },
+    {
+      "type": "input",
+      "question": "Be quiet! The baby ___ (sleep).",
+      "answers": [
+        "is sleeping",
+        "'s sleeping",
+        "The baby is sleeping",
+        "The baby's sleeping"
+      ],
+      "explanation": "**Be quiet!** — дія відбувається зараз: **is sleeping**."
+    },
+    {
+      "type": "input",
+      "question": "How often ___ (you / visit) your grandparents?",
+      "answers": [
+        "do you visit"
+      ],
+      "explanation": "**How often** питає про звичку — **Present Simple**: **do you visit**."
+    },
+    {
+      "type": "input",
+      "question": "These days Anna ___ (look) for a new job.",
+      "answers": [
+        "is looking",
+        "'s looking",
+        "Anna is looking",
+        "Anna's looking"
+      ],
+      "explanation": "**These days** — тимчасова дія «в цей період»: **is looking**."
+    },
+    {
+      "type": "input",
+      "question": "The sun ___ (rise) in the east.",
+      "answers": [
+        "rises",
+        "The sun rises"
+      ],
+      "explanation": "Загальновідомий факт — **Present Simple**, he/she/it + -s: **rises**."
+    },
+    {
+      "type": "input",
+      "question": "What ___ (you / do) right now? — I'm cooking.",
+      "answers": [
+        "are you doing"
+      ],
+      "explanation": "**right now** — **Present Continuous**: What **are you doing**?"
+    },
+    {
+      "type": "heading",
+      "text": "Correct the mistakes"
+    },
+    {
+      "type": "input",
+      "question": "She is wanting a new phone. → She ___ a new phone.",
+      "answers": [
+        "wants",
+        "She wants"
+      ],
+      "explanation": "**want** — дієслово стану, тож **Present Simple**: she **wants**."
+    },
+    {
+      "type": "input",
+      "question": "He don't work on Saturdays. → He ___ on Saturdays.",
+      "answers": [
+        "doesn't work",
+        "does not work",
+        "He doesn't work",
+        "He does not work"
+      ],
+      "explanation": "З he/she/it у запереченні — **doesn't**: he **doesn't work**."
+    },
+    {
+      "type": "input",
+      "question": "Look! It rains. → Look! It ___.",
+      "answers": [
+        "is raining",
+        "'s raining",
+        "It is raining",
+        "It's raining"
+      ],
+      "explanation": "**Look!** — дощ іде саме зараз: it **is raining**."
+    }
+  ]
 }

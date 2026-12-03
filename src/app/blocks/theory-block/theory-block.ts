@@ -17,10 +17,18 @@ import { TheoryBlock as TheoryBlockData } from '../../core/models/lesson.model';
     </article>
   `,
   styles: `
+    .markdown:empty {
+      display: none;
+    }
     .theory-image {
+      /* Ширину задає сам файл (width у SVG); ширші за картку стискаються до її ширини. */
       display: block;
-      max-width: min(100%, 520px);
-      margin-top: 12px;
+      max-width: 100%;
+      height: auto;
+      margin: 12px auto 0;
+    }
+    .markdown:empty + .theory-image {
+      margin-top: 0;
       border-radius: var(--radius);
     }
   `,

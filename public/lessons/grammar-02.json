@@ -33,6 +33,10 @@
         ],
         "practice": [
           {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
             "type": "choice",
             "question": "Oh no! Somebody ___ my sandwich.",
             "options": [
@@ -105,32 +109,6 @@
             "explanation": "**four times** — кількість разів, результат → Simple: **'ve met**."
           },
           {
-            "type": "input",
-            "question": "Mia knows about 500 Japanese words now. → She ___ (learn) about 500 words so far.",
-            "answers": [
-              "has learnt",
-              "has learned",
-              "'s learnt",
-              "'s learned",
-              "She has learnt",
-              "She has learned",
-              "She's learnt",
-              "She's learned"
-            ],
-            "explanation": "Кількість (**500 words**) і маркер **so far** → результат, Simple: **has learnt / has learned**."
-          },
-          {
-            "type": "input",
-            "question": "This season Oscar won a medal three times. → He ___ (win) three medals this season.",
-            "answers": [
-              "has won",
-              "'s won",
-              "He has won",
-              "He's won"
-            ],
-            "explanation": "**three medals** — кількість, результат → Simple. *win* — неправильне дієслово: win – won – **won**."
-          },
-          {
             "type": "choice",
             "question": "We ___ been to Japan.",
             "options": [
@@ -161,8 +139,42 @@
             "explanation": "**My sister** = she → **has** + V3: **has passed**."
           },
           {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
             "type": "input",
-            "question": "Зроби заперечення: Ira has finished her project. → Ira ___ her project.",
+            "question": "Mia knows about 500 Japanese words now. → She ___ (learn) about 500 words so far.",
+            "answers": [
+              "has learnt",
+              "has learned",
+              "'s learnt",
+              "'s learned",
+              "She has learnt",
+              "She has learned",
+              "She's learnt",
+              "She's learned"
+            ],
+            "explanation": "Кількість (**500 words**) і маркер **so far** → результат, Simple: **has learnt / has learned**."
+          },
+          {
+            "type": "input",
+            "question": "This season Oscar won a medal three times. → He ___ (win) three medals this season.",
+            "answers": [
+              "has won",
+              "'s won",
+              "He has won",
+              "He's won"
+            ],
+            "explanation": "**three medals** — кількість, результат → Simple. *win* — неправильне дієслово: win – won – **won**."
+          },
+          {
+            "type": "heading",
+            "text": "Make it negative"
+          },
+          {
+            "type": "input",
+            "question": "Ira has finished her project. → Ira ___ her project.",
             "answers": [
               "hasn't finished",
               "has not finished",
@@ -172,8 +184,12 @@
             "explanation": "Заперечення: **has** + **not** + V3 → **hasn't finished**."
           },
           {
+            "type": "heading",
+            "text": "Make a question"
+          },
+          {
             "type": "input",
-            "question": "Зроби питання: Your brother has fixed the bike. → ___ the bike?",
+            "question": "Your brother has fixed the bike. → ___ the bike?",
             "answers": [
               "has your brother fixed",
               "Has your brother fixed the bike?"
@@ -181,8 +197,12 @@
             "explanation": "У питанні **has** стоїть перед підметом: **Has your brother fixed** the bike?"
           },
           {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
             "type": "choice",
-            "question": "Обери правильне речення:",
+            "question": "",
             "options": [
               "I've finished already my essay.",
               "I've already finished my essay."
@@ -192,7 +212,7 @@
           },
           {
             "type": "choice",
-            "question": "Обери правильне речення:",
+            "question": "",
             "options": [
               "Has ever she been to London?",
               "Has she ever been to London?"
@@ -201,8 +221,12 @@
             "explanation": "**ever** стоїть перед смисловим дієсловом, тобто після підмета: Has she **ever been**…?"
           },
           {
+            "type": "heading",
+            "text": "Add the time word"
+          },
+          {
             "type": "input",
-            "question": "Встав маркер (just / yet): I've ___ finished my homework, so now I can go out.",
+            "question": "(just / yet): I've ___ finished my homework, so now I can go out.",
             "answers": [
               "just"
             ],
@@ -210,11 +234,15 @@
           },
           {
             "type": "input",
-            "question": "Встав маркер (yet / already): Have you finished that book ___?",
+            "question": "(yet / already): Have you finished that book ___?",
             "answers": [
               "yet"
             ],
             "explanation": "У питаннях у кінці речення вживаємо **yet** — «вже?». *already* стоїть перед дієсловом."
+          },
+          {
+            "type": "heading",
+            "text": "for or since?"
           },
           {
             "type": "choice",
@@ -257,8 +285,12 @@
             "explanation": "**ages** — період («цілу вічність») → **for**."
           },
           {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
             "type": "input",
-            "question": "Виправ помилку: I have been knowing Sam for ages. → I ___ Sam for ages.",
+            "question": "I have been knowing Sam for ages. → I ___ Sam for ages.",
             "answers": [
               "have known",
               "'ve known",
@@ -269,7 +301,7 @@
           },
           {
             "type": "input",
-            "question": "Виправ помилку: I have took three tests this week. → I ___ three tests this week.",
+            "question": "I have took three tests this week. → I ___ three tests this week.",
             "answers": [
               "have taken",
               "'ve taken",
@@ -277,6 +309,10 @@
               "I've taken"
             ],
             "explanation": "Після have потрібна **третя** форма: take – took – **taken**."
+          },
+          {
+            "type": "heading",
+            "text": "Make questions"
           },
           {
             "type": "input",
@@ -326,6 +362,10 @@
           }
         ],
         "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
           {
             "type": "choice",
             "question": "Lena ___ the piano for an hour — her fingers hurt.",
@@ -389,6 +429,20 @@
             "explanation": "**live** з **for** вживають і в Simple, і в Continuous — **обидва варіанти** правильні."
           },
           {
+            "type": "choice",
+            "question": "Grandpa ___ been feeling well lately.",
+            "options": [
+              "hasn't",
+              "haven't"
+            ],
+            "answer": 0,
+            "explanation": "**Grandpa** = he → **hasn't**."
+          },
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
             "type": "input",
             "question": "Mia started learning Japanese a year ago and she still learns it. → She ___ (learn) Japanese for a year.",
             "answers": [
@@ -424,6 +478,10 @@
               "I have not been eating"
             ],
             "explanation": "Підходять обидва часи: **haven't eaten** (факт) або **haven't been eating** (акцент на тривалості)."
+          },
+          {
+            "type": "heading",
+            "text": "for or since?"
           },
           {
             "type": "choice",
@@ -466,8 +524,12 @@
             "explanation": "**a couple of days** — період → **for**."
           },
           {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
             "type": "choice",
-            "question": "Обери правильне речення:",
+            "question": "",
             "options": [
               "Recently, we have been training a lot.",
               "Recently we have been training a lot."
@@ -476,18 +538,12 @@
             "explanation": "**Recently** на початку речення завжди відділяємо **комою**."
           },
           {
-            "type": "choice",
-            "question": "Grandpa ___ been feeling well lately.",
-            "options": [
-              "hasn't",
-              "haven't"
-            ],
-            "answer": 0,
-            "explanation": "**Grandpa** = he → **hasn't**."
+            "type": "heading",
+            "text": "Make a question"
           },
           {
             "type": "input",
-            "question": "Зроби питання: They have been waiting long. → ___ waiting long?",
+            "question": "They have been waiting long. → ___ waiting long?",
             "answers": [
               "have they been",
               "Have they been waiting long?"
@@ -495,8 +551,12 @@
             "explanation": "У питанні **have** виходить на перше місце: **Have they been** waiting long?"
           },
           {
+            "type": "heading",
+            "text": "Add -ing"
+          },
+          {
             "type": "input",
-            "question": "-ing: hope →",
+            "question": "hope →",
             "answers": [
               "hoping"
             ],
@@ -504,7 +564,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: shop →",
+            "question": "shop →",
             "answers": [
               "shopping"
             ],
@@ -512,7 +572,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: tie →",
+            "question": "tie →",
             "answers": [
               "tying"
             ],
@@ -520,7 +580,7 @@
           },
           {
             "type": "input",
-            "question": "-ing: mimic →",
+            "question": "mimic →",
             "answers": [
               "mimicking"
             ],
@@ -528,15 +588,19 @@
           },
           {
             "type": "input",
-            "question": "-ing: agree →",
+            "question": "agree →",
             "answers": [
               "agreeing"
             ],
             "explanation": "Після **-ee** літера **e** лишається: **agreeing**."
           },
           {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
             "type": "input",
-            "question": "Виправ помилку: He has cooked all afternoon. → He ___ all afternoon.",
+            "question": "He has cooked all afternoon. → He ___ all afternoon.",
             "answers": [
               "has been cooking",
               "'s been cooking",
@@ -547,11 +611,15 @@
           },
           {
             "type": "input",
-            "question": "Виправ помилку: They have been rideing their bikes since morning. → They have been ___ their bikes since morning.",
+            "question": "They have been rideing their bikes since morning. → They have been ___ their bikes since morning.",
             "answers": [
               "riding"
             ],
             "explanation": "**ride** закінчується на німе **-e** → **e** відпадає: **riding**."
+          },
+          {
+            "type": "heading",
+            "text": "Make questions"
           },
           {
             "type": "input",

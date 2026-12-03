@@ -159,8 +159,12 @@
     ],
     "practice": [
       {
+        "type": "heading",
+        "text": "Find the word"
+      },
+      {
         "type": "input",
-        "question": "The name for a woman on her wedding day → ?",
+        "question": "The name for a woman on her wedding day",
         "answers": [
           "bride",
           "a bride",
@@ -170,7 +174,7 @@
       },
       {
         "type": "input",
-        "question": "The name for a man on his wedding day → ?",
+        "question": "The name for a man on his wedding day",
         "answers": [
           "groom",
           "bridegroom",
@@ -183,7 +187,7 @@
       },
       {
         "type": "input",
-        "question": "What you are if you haven't got a partner → ?",
+        "question": "What you are if you haven't got a partner",
         "answers": [
           "single"
         ],
@@ -191,7 +195,7 @@
       },
       {
         "type": "input",
-        "question": "What you are if your marriage has legally ended → ?",
+        "question": "What you are if your marriage has legally ended",
         "answers": [
           "divorced"
         ],
@@ -199,7 +203,7 @@
       },
       {
         "type": "input",
-        "question": "What you are if your husband or wife has died → ?",
+        "question": "What you are if your husband or wife has died",
         "answers": [
           "widowed"
         ],
@@ -207,7 +211,7 @@
       },
       {
         "type": "input",
-        "question": "A holiday that a couple takes just after their wedding → ?",
+        "question": "A holiday that a couple takes just after their wedding",
         "answers": [
           "honeymoon",
           "a honeymoon",
@@ -217,7 +221,7 @@
       },
       {
         "type": "input",
-        "question": "A ceremony for a person who has died → ?",
+        "question": "A ceremony for a person who has died",
         "answers": [
           "funeral",
           "a funeral",
@@ -232,6 +236,10 @@
           "weighed"
         ],
         "explanation": "Важити — **weigh**, у минулому **weighed**."
+      },
+      {
+        "type": "heading",
+        "text": "Complete with a preposition"
       },
       {
         "type": "choice",
@@ -311,6 +319,10 @@
         "explanation": "Поїхати у весільну подорож — **go on (a / their) honeymoon**."
       },
       {
+        "type": "heading",
+        "text": "Choose the correct answer"
+      },
+      {
         "type": "choice",
         "question": "Sam and Kate ___ in 2015.",
         "options": [
@@ -374,6 +386,10 @@
         "explanation": "Народитися — завжди **was / were born**."
       },
       {
+        "type": "heading",
+        "text": "Complete the sentences"
+      },
+      {
         "type": "input",
         "question": "Lesya Ukrainka (1871–1913). → She was born in 1871 and ___ in 1913.",
         "answers": [
@@ -390,8 +406,12 @@
         "explanation": "Питання в минулому: **Where were you born?** (з you — were)."
       },
       {
+        "type": "heading",
+        "text": "died, dead or death?"
+      },
+      {
         "type": "input",
-        "question": "Her grandmother ___ last year. (died / dead / death)",
+        "question": "Her grandmother ___ last year.",
         "answers": [
           "died"
         ],
@@ -399,7 +419,7 @@
       },
       {
         "type": "input",
-        "question": "His ___ was a shock to everyone. (died / dead / death)",
+        "question": "His ___ was a shock to everyone.",
         "answers": [
           "death"
         ],
@@ -407,7 +427,7 @@
       },
       {
         "type": "input",
-        "question": "Their old cat has been ___ for two years now. (died / dead / death)",
+        "question": "Their old cat has been ___ for two years now.",
         "answers": [
           "dead"
         ],
@@ -415,7 +435,7 @@
       },
       {
         "type": "input",
-        "question": "He ___ of a heart attack. (died / dead / death)",
+        "question": "He ___ of a heart attack.",
         "answers": [
           "died"
         ],
@@ -433,8 +453,12 @@
         "explanation": "Потрібне дієслово в минулому — **died**."
       },
       {
+        "type": "heading",
+        "text": "Correct the mistakes"
+      },
+      {
         "type": "input",
-        "question": "Виправ помилку: I am born in 2009. → I ___ in 2009.",
+        "question": "I am born in 2009. → I ___ in 2009.",
         "answers": [
           "was born",
           "I was born"
@@ -443,7 +467,7 @@
       },
       {
         "type": "input",
-        "question": "Виправ помилку: Kate got married with Sam. → Kate got married ___ Sam.",
+        "question": "Kate got married with Sam. → Kate got married ___ Sam.",
         "answers": [
           "to"
         ],
@@ -451,7 +475,7 @@
       },
       {
         "type": "input",
-        "question": "Виправ помилку: My sister got a baby in May. → My sister ___ a baby in May.",
+        "question": "My sister got a baby in May. → My sister ___ a baby in May.",
         "answers": [
           "had"
         ],
@@ -459,7 +483,7 @@
       },
       {
         "type": "input",
-        "question": "Виправ помилку: She gave a birth to twins. → She ___ to twins.",
+        "question": "She gave a birth to twins. → She ___ to twins.",
         "answers": [
           "gave birth",
           "She gave birth"

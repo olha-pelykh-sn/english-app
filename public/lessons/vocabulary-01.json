@@ -160,9 +160,13 @@
     ],
     "practice": [
       {
+        "type": "heading",
+        "text": "Look at the family tree and complete the sentences"
+      },
+      {
         "type": "theory",
         "image": "images/family-tree.svg",
-        "markdown": "### Сімейне дерево Міллерів\nПерші завдання — за цим деревом."
+        "markdown": ""
       },
       {
         "type": "input",
@@ -281,6 +285,10 @@
         "explanation": "Дитина без братів і сестер — **an only child**."
       },
       {
+        "type": "heading",
+        "text": "Choose the correct answer"
+      },
+      {
         "type": "choice",
         "question": "uncle — aunt, nephew — ?",
         "options": [
@@ -358,8 +366,12 @@
         "explanation": "Питають, чи велика в тебе сім'я. Відповідаємо, скільки в тебе братів і сестер."
       },
       {
+        "type": "heading",
+        "text": "Translate into English"
+      },
+      {
         "type": "input",
-        "question": "дідусь і бабуся → ?",
+        "question": "дідусь і бабуся",
         "answers": [
           "grandparents"
         ],
@@ -367,7 +379,7 @@
       },
       {
         "type": "input",
-        "question": "онук → ?",
+        "question": "онук",
         "answers": [
           "grandson"
         ],
@@ -375,7 +387,7 @@
       },
       {
         "type": "input",
-        "question": "родичі → ?",
+        "question": "родичі",
         "answers": [
           "relatives",
           "relations"
@@ -384,15 +396,19 @@
       },
       {
         "type": "input",
-        "question": "племінниця → ?",
+        "question": "племінниця",
         "answers": [
           "niece"
         ],
         "explanation": "**niece** — племінниця, **nephew** — племінник."
       },
       {
+        "type": "heading",
+        "text": "Correct the mistakes"
+      },
+      {
         "type": "input",
-        "question": "Виправ помилку: They have three childs. → They have three ___.",
+        "question": "They have three childs. → They have three ___.",
         "answers": [
           "children",
           "They have three children"
@@ -401,7 +417,7 @@
       },
       {
         "type": "input",
-        "question": "Виправ помилку: Emma is Robert's grandaughter. → Emma is Robert's ___.",
+        "question": "Emma is Robert's grandaughter. → Emma is Robert's ___.",
         "answers": [
           "granddaughter",
           "Emma is Robert's granddaughter"
@@ -410,7 +426,7 @@
       },
       {
         "type": "input",
-        "question": "Виправ помилку: All my parents came to the wedding: aunts, uncles and cousins. → All my ___ came to the wedding.",
+        "question": "All my parents came to the wedding: aunts, uncles and cousins. → All my ___ came to the wedding.",
         "answers": [
           "relatives",
           "relations"
@@ -418,5 +434,161 @@
         "explanation": "Тітки, дядьки й кузени — це **relatives**. parents — лише мама й тато."
       }
     ]
-  }
+  },
+  "homework": [
+    {
+      "type": "heading",
+      "text": "Complete the sentences"
+    },
+    {
+      "type": "input",
+      "question": "My mother's sister is my ___.",
+      "answers": [
+        "aunt"
+      ],
+      "explanation": "Сестра мами чи тата — **aunt**."
+    },
+    {
+      "type": "input",
+      "question": "My father's father is my ___.",
+      "answers": [
+        "grandfather",
+        "grandad",
+        "granddad"
+      ],
+      "explanation": "Тато тата — **grandfather**."
+    },
+    {
+      "type": "input",
+      "question": "My uncle's daughter is my ___.",
+      "answers": [
+        "cousin"
+      ],
+      "explanation": "Донька дядька — двоюрідна сестра, **cousin**."
+    },
+    {
+      "type": "input",
+      "question": "My sister's son is my ___.",
+      "answers": [
+        "nephew"
+      ],
+      "explanation": "Син сестри чи брата — **nephew**."
+    },
+    {
+      "type": "input",
+      "question": "My brother's daughter is my ___.",
+      "answers": [
+        "niece"
+      ],
+      "explanation": "Донька брата чи сестри — **niece**."
+    },
+    {
+      "type": "input",
+      "question": "My aunt's husband is my ___.",
+      "answers": [
+        "uncle"
+      ],
+      "explanation": "Чоловік тітки — теж **uncle**."
+    },
+    {
+      "type": "heading",
+      "text": "Find the word"
+    },
+    {
+      "type": "input",
+      "question": "Your mother and father together",
+      "answers": [
+        "parents",
+        "my parents"
+      ],
+      "explanation": "Мама й тато разом — **parents**."
+    },
+    {
+      "type": "input",
+      "question": "A person who has no brothers or sisters",
+      "answers": [
+        "only child",
+        "an only child"
+      ],
+      "explanation": "Без братів і сестер — **an only child**."
+    },
+    {
+      "type": "input",
+      "question": "All the people in your family: aunts, uncles, cousins and others",
+      "answers": [
+        "relatives",
+        "relations"
+      ],
+      "explanation": "Усі родичі — **relatives** або **relations**."
+    },
+    {
+      "type": "heading",
+      "text": "Choose the correct answer"
+    },
+    {
+      "type": "choice",
+      "question": "Ann has got two ___.",
+      "options": [
+        "childs",
+        "children",
+        "childrens"
+      ],
+      "answer": 1,
+      "explanation": "Множина від child — **children**, без -s."
+    },
+    {
+      "type": "choice",
+      "question": "Grandma Rose has five grandchildren: three ___ and two granddaughters.",
+      "options": [
+        "grandsons",
+        "nephews",
+        "cousins"
+      ],
+      "answer": 0,
+      "explanation": "Онуки-хлопці — **grandsons**, онуки-дівчата — granddaughters."
+    },
+    {
+      "type": "choice",
+      "question": "«Have you got any cousins?» — «___»",
+      "options": [
+        "Yes, I've got three.",
+        "Yes, I am.",
+        "Yes, I'm an only child."
+      ],
+      "answer": 0,
+      "explanation": "На **Have you got…?** відповідаємо **Yes, I've got…** або No, I haven't."
+    },
+    {
+      "type": "choice",
+      "question": "Both brothers came to the party with their ___.",
+      "options": [
+        "wifes",
+        "wives",
+        "wife"
+      ],
+      "answer": 1,
+      "explanation": "Множина від wife — **wives**."
+    },
+    {
+      "type": "heading",
+      "text": "Correct the mistakes"
+    },
+    {
+      "type": "input",
+      "question": "My grandaughter is six. → My ___ is six.",
+      "answers": [
+        "granddaughter"
+      ],
+      "explanation": "grand + daughter — у слові дві d: **granddaughter**."
+    },
+    {
+      "type": "input",
+      "question": "My parents came to visit: Aunt Olha and Uncle Petro. → My ___ came to visit: Aunt Olha and Uncle Petro.",
+      "answers": [
+        "relatives",
+        "relations"
+      ],
+      "explanation": "Тітка й дядько — **relatives**. parents — лише мама й тато."
+    }
+  ]
 }
