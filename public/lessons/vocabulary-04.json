@@ -1,0 +1,116 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "vocabulary-04",
+  "kind": "vocabulary",
+  "number": 4,
+  "title": "Jobs",
+  "vocabulary": {
+    "words": [
+      { "en": "builder", "uk": "будівельник", "transcription": "/ˈbɪldə/", "example": "The builders are putting a new roof on our house." },
+      { "en": "carpenter", "uk": "тесля, столяр", "transcription": "/ˈkɑːpəntə/", "example": "A carpenter made this table for my grandmother." },
+      { "en": "plumber", "uk": "сантехнік", "transcription": "/ˈplʌmə/", "example": "We called a plumber because the kitchen pipe was leaking." },
+      { "en": "electrician", "uk": "електрик", "transcription": "/ɪˌlekˈtrɪʃn/", "example": "The electrician put two new lights in the hall." },
+      { "en": "mechanic", "uk": "автомеханік", "transcription": "/məˈkænɪk/", "example": "The mechanic says my car needs new brakes." },
+      { "en": "brick", "uk": "цеглина", "transcription": "/brɪk/", "example": "Their house is made of red bricks." },
+      { "en": "wood", "uk": "дерево (матеріал)", "transcription": "/wʊd/", "example": "The door is made of wood." },
+      { "en": "pipe", "uk": "труба", "transcription": "/paɪp/", "example": "Water came out of a broken pipe." },
+      { "en": "socket", "uk": "розетка", "transcription": "/ˈsɒkɪt/", "example": "Is there a socket near the bed for my phone charger?" },
+      { "en": "install", "uk": "встановлювати", "transcription": "/ɪnˈstɔːl/", "example": "They installed a new shower last week." },
+      { "en": "repair / fix", "uk": "ремонтувати, лагодити", "transcription": "/rɪˈpeə/ /fɪks/", "example": "Can you fix my bike before Saturday?" },
+      { "en": "mend", "uk": "лагодити, латати (одяг, дрібні речі)", "transcription": "/mend/", "example": "My grandma mended the hole in my jeans." },
+      { "en": "architect", "uk": "архітектор", "transcription": "/ˈɑːkɪtekt/", "example": "A famous architect designed this museum." },
+      { "en": "lawyer", "uk": "юрист, адвокат", "transcription": "/ˈlɔːjə/", "example": "You should talk to a lawyer before you sign it." },
+      { "en": "engineer", "uk": "інженер", "transcription": "/ˌendʒɪˈnɪə/", "example": "My aunt is an engineer — she plans bridges." },
+      { "en": "accountant", "uk": "бухгалтер", "transcription": "/əˈkaʊntənt/", "example": "Our accountant checks the company's money every month." },
+      { "en": "university lecturer", "uk": "викладач університету", "transcription": "/ˌjuːnɪˈvɜːsəti ˈlektʃərə/", "example": "The lecturer gave a lecture on Ukrainian history." },
+      { "en": "treat", "uk": "лікувати", "transcription": "/triːt/", "example": "The doctor treated him for a bad cough." },
+      { "en": "GP", "uk": "сімейний лікар (general practitioner)", "transcription": "/ˌdʒiː ˈpiː/", "example": "If you feel ill, make an appointment with your GP." },
+      { "en": "dentist", "uk": "стоматолог", "transcription": "/ˈdentɪst/", "example": "I go to the dentist twice a year." },
+      { "en": "vet", "uk": "ветеринар", "transcription": "/vet/", "example": "We took our cat to the vet because she wasn't eating." },
+      { "en": "surgery", "uk": "кабінет лікаря; операція", "transcription": "/ˈsɜːdʒəri/", "example": "The dentist's surgery is on the second floor." },
+      { "en": "nurse", "uk": "медсестра, медбрат", "transcription": "/nɜːs/", "example": "The nurse brought me some water." },
+      { "en": "surgeon", "uk": "хірург", "transcription": "/ˈsɜːdʒən/", "example": "The surgeon operated on her knee." },
+      { "en": "operate on", "uk": "оперувати", "transcription": "/ˈɒpəreɪt ɒn/", "example": "They operated on my dad's heart last year." },
+      { "en": "soldier", "uk": "солдат (in the army)", "transcription": "/ˈsəʊldʒə/", "example": "Her brother is a soldier in the army." },
+      { "en": "sailor", "uk": "моряк (in the navy)", "transcription": "/ˈseɪlə/", "example": "The sailors were on the ship for six months." },
+      { "en": "pilot", "uk": "пілот, льотчик (in the air force)", "transcription": "/ˈpaɪlət/", "example": "The pilot flew the plane over the mountains." },
+      { "en": "police officer", "uk": "поліцейський (in the police force)", "transcription": "/pəˈliːs ˌɒfɪsə/", "example": "A police officer helped us find the station." },
+      { "en": "firefighter / fireman", "uk": "пожежник (in the fire brigade)", "transcription": "/ˈfaɪəfaɪtə/ /ˈfaɪəmən/", "example": "The firefighters got the family out of the burning house." },
+      { "en": "join", "uk": "вступити, приєднатися", "transcription": "/dʒɔɪn/", "example": "She joined the police force when she was twenty." },
+      { "en": "gun", "uk": "зброя, пістолет, рушниця", "transcription": "/ɡʌn/", "example": "Police officers in Britain don't usually carry a gun." }
+    ],
+    "notes": [
+      {
+        "type": "theory",
+        "markdown": "## Робота руками / Working with your hands\n| Хто | Що робить |\n|---|---|\n| <b>builder</b> | <b>builds</b> or <b>repairs</b> houses (працює з <b>bricks</b>) |\n| <b>carpenter</b> | makes things from <b>wood</b> |\n| <b>plumber</b> | <b>installs</b> and <b>repairs</b> water <b>pipes</b> |\n| <b>electrician</b> | <b>installs</b> and <b>repairs</b> lights, <b>sockets</b>, etc. |\n| <b>mechanic</b> | <b>repairs</b> cars |\n\n> 📌 <b>repair</b> і <b>fix</b> — «полагодити» щось зламане: Mum <b>fixed</b> the door. We need someone to <b>repair</b> the washing machine.<br><b>mend</b> — для одягу й дрібних речей: Can you <b>mend</b> my jacket? Can you <b>fix / repair / mend</b> my clock?"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Професії / Professions\nЦі професії потребують довгого навчання.\n\n| Хто | Що робить |\n|---|---|\n| <b>architect</b> | <b>designs</b> buildings |\n| <b>lawyer</b> | <b>represents</b> people with legal problems |\n| <b>engineer</b> | <b>plans</b> the building of roads, bridges, machines |\n| <b>accountant</b> | controls the money of people and companies |\n| <b>university lecturer</b> | teaches at a university, gives <b>lectures</b> |"
+      },
+      {
+        "type": "theory",
+        "markdown": "## Медицина / The medical profession\nЛікарі <b>treat</b> people or animals — дають ліки чи медичну допомогу.\n\n- <b>GP</b> (general practitioner) — сімейний лікар, працює не в лікарні\n- <b>dentist</b> — лікує зуби\n- <b>vet</b> — лікує тварин\n\nGP, dentist і vet приймають у <b>surgery</b> (британське «кабінет лікаря»).\nУ лікарні є <b>nurses</b>, які доглядають хворих, і <b>surgeons</b>, які <b>operate on</b> people.\n\n> 📌 <b>surgeon</b> — хірург (людина), <b>surgery</b> — кабінет лікаря або сама операція."
+      },
+      {
+        "type": "theory",
+        "markdown": "## Армія та служби порятунку / The armed forces and the emergency services\n| Хто | Де служить |\n|---|---|\n| <b>soldier</b> | in the <b>army</b> |\n| <b>sailor</b> | in the <b>navy</b> |\n| <b>pilot</b> | in the <b>air force</b> |\n| <b>police officer</b> | in the <b>police force</b> |\n| <b>firefighter / fireman</b> | in the <b>fire brigade</b> |\n\nMy cousin <b>joined</b> the navy when he was 19.\n\n> 📌 <b>join</b> — без прийменника: <b>join the army</b>, а не ~~join to the army~~."
+      },
+      {
+        "type": "theory",
+        "markdown": "## Типові помилки / Common mistakes\n#### 1. Артикль перед професією\n❌ My mum is doctor.<br>✅ My mum is <b>a</b> doctor. / He is <b>an</b> engineer.\n\n#### 2. join без to\n❌ He joined to the army.<br>✅ He <b>joined the army</b>.\n\n#### 3. operate on, а не operate\n❌ The surgeon operated my leg.<br>✅ The surgeon <b>operated on</b> my leg.\n\n#### 4. mend — не для машин\n❌ The mechanic mended my car.<br>✅ The mechanic <b>repaired / fixed</b> my car.\n\n#### 5. surgeon — людина, surgery — місце чи операція\n❌ She works as a surgery.<br>✅ She works as a <b>surgeon</b>."
+      }
+    ],
+    "practice": [
+      { "type": "heading", "text": "What does this person use?" },
+      { "type": "choice", "question": "plumber", "options": ["pipes", "bricks", "numbers", "a gun"], "answer": 0, "explanation": "Сантехнік встановлює й ремонтує водяні **pipes**." },
+      { "type": "choice", "question": "carpenter", "options": ["books", "wood", "pipes", "sockets"], "answer": 1, "explanation": "Тесля робить речі з **wood**." },
+      { "type": "choice", "question": "builder", "options": ["numbers", "a gun", "bricks", "books"], "answer": 2, "explanation": "Будівельник будує будинки з **bricks**." },
+      { "type": "choice", "question": "accountant", "options": ["wood", "pipes", "a gun", "numbers"], "answer": 3, "explanation": "Бухгалтер працює з грошима, тобто з **numbers**." },
+      { "type": "choice", "question": "soldier", "options": ["a gun", "wood", "books", "bricks"], "answer": 0, "explanation": "Солдат в армії має **a gun**." },
+      { "type": "choice", "question": "university lecturer", "options": ["pipes", "books", "bricks", "a gun"], "answer": 1, "explanation": "Викладач університету працює з **books** і читає лекції." },
+
+      { "type": "heading", "text": "Find the word" },
+      { "type": "input", "question": "A person who repairs cars", "answers": ["mechanic", "a mechanic"], "explanation": "Ремонтує машини **mechanic**." },
+      { "type": "input", "question": "A person who designs buildings", "answers": ["architect", "an architect"], "explanation": "Проєктує будівлі **architect**." },
+      { "type": "input", "question": "A doctor for animals", "answers": ["vet", "a vet", "veterinarian"], "explanation": "Лікар для тварин — **vet**." },
+      { "type": "input", "question": "A person who looks after your teeth", "answers": ["dentist", "a dentist"], "explanation": "Зуби лікує **dentist**." },
+      { "type": "input", "question": "A doctor who operates on people in hospital", "answers": ["surgeon", "a surgeon"], "explanation": "Оперує в лікарні **surgeon**." },
+      { "type": "input", "question": "A person who helps you when you have a legal problem", "answers": ["lawyer", "a lawyer"], "explanation": "З юридичними проблемами допомагає **lawyer**." },
+      { "type": "input", "question": "A person who puts in lights and sockets", "answers": ["electrician", "an electrician"], "explanation": "Світло й розетки встановлює **electrician**." },
+      { "type": "input", "question": "A person who plans roads, bridges and machines", "answers": ["engineer", "an engineer"], "explanation": "Дороги, мости й машини планує **engineer**." },
+      { "type": "input", "question": "A family doctor who doesn't work in a hospital", "answers": ["GP", "a GP", "general practitioner", "a general practitioner"], "explanation": "Сімейний лікар — **GP** (general practitioner)." },
+      { "type": "input", "question": "The place where you see your GP, dentist or vet", "answers": ["surgery", "a surgery", "the surgery"], "explanation": "Кабінет лікаря в британській англійській — **surgery**." },
+      { "type": "input", "question": "A person who looks after patients in hospital", "answers": ["nurse", "a nurse"], "explanation": "Доглядає хворих у лікарні **nurse**." },
+
+      { "type": "heading", "text": "Which job would be difficult for this person?" },
+      { "type": "choice", "question": "Someone who feels ill on ships", "options": ["sailor", "lawyer", "accountant", "GP"], "answer": 0, "explanation": "**Sailor** служить на кораблі, тож морська хвороба тут заважатиме." },
+      { "type": "choice", "question": "Someone who is scared of cats and dogs", "options": ["architect", "vet", "plumber", "pilot"], "answer": 1, "explanation": "**Vet** щодня лікує тварин." },
+      { "type": "choice", "question": "Someone who hates high places", "options": ["dentist", "accountant", "pilot", "lawyer"], "answer": 2, "explanation": "**Pilot** літає високо в небі." },
+      { "type": "choice", "question": "Someone who is bad at maths", "options": ["nurse", "carpenter", "soldier", "accountant"], "answer": 3, "explanation": "**Accountant** весь день працює з цифрами." },
+      { "type": "choice", "question": "Someone who doesn't care about cars", "options": ["mechanic", "surgeon", "lecturer", "sailor"], "answer": 0, "explanation": "**Mechanic** весь час ремонтує машини." },
+      { "type": "choice", "question": "Someone who is afraid of fire", "options": ["engineer", "firefighter", "architect", "vet"], "answer": 1, "explanation": "**Firefighter** гасить пожежі." },
+
+      { "type": "heading", "text": "Choose the correct answer" },
+      { "type": "choice", "question": "Grandma ___ the hole in my sock.", "options": ["mended", "installed", "operated"], "answer": 0, "explanation": "Для одягу кажемо **mend**: mended the hole." },
+      { "type": "choice", "question": "The plumber ___ a new bath in our flat.", "options": ["mended", "installed", "treated"], "answer": 1, "explanation": "Нову ванну **install** — встановлюють." },
+      { "type": "choice", "question": "My laptop is broken. Can you ___ it?", "options": ["fix", "join", "treat"], "answer": 0, "explanation": "Зламану техніку **fix** або **repair**." },
+      { "type": "choice", "question": "The doctor ___ me for a bad cold.", "options": ["repaired", "treated", "fixed"], "answer": 1, "explanation": "Лікар **treats** людину: дає ліки чи медичну допомогу." },
+      { "type": "choice", "question": "The ___ took out my appendix.", "options": ["surgery", "surgeon", "nurse"], "answer": 1, "explanation": "Операцію робить **surgeon**; surgery — це кабінет або сама операція." },
+      { "type": "choice", "question": "Our lecturer gives two ___ a week.", "options": ["lessons", "lectures", "lecturers"], "answer": 1, "explanation": "Викладач університету **gives lectures**." },
+
+      { "type": "heading", "text": "Complete the sentences" },
+      { "type": "input", "question": "A: My cousin is a sailor. B: Really? When did he join the ___?", "answers": ["navy", "the navy"], "explanation": "Моряки служать у **navy**." },
+      { "type": "input", "question": "A: Her son is a soldier. B: When did he join the ___?", "answers": ["army", "the army"], "explanation": "Солдати служать в **army**." },
+      { "type": "input", "question": "A: My uncle is a fighter pilot. B: When did he join the ___?", "answers": ["air force", "the air force"], "explanation": "Військові льотчики служать в **air force**." },
+      { "type": "input", "question": "A: She's a police officer. B: When did she join the ___?", "answers": ["police force", "the police force", "police", "the police"], "explanation": "Поліцейські служать у **police force**." },
+      { "type": "input", "question": "A: He's a firefighter. B: When did he join the ___?", "answers": ["fire brigade", "the fire brigade"], "explanation": "Пожежники працюють у **fire brigade**." },
+
+      { "type": "heading", "text": "Correct the mistakes" },
+      { "type": "input", "question": "My sister is engineer.", "answers": ["My sister is an engineer"], "explanation": "Перед професією потрібен артикль: **an engineer**." },
+      { "type": "input", "question": "He joined to the army last year.", "answers": ["He joined the army last year"], "explanation": "**join** вживаємо без прийменника: joined the army." },
+      { "type": "input", "question": "The surgeon operated my arm.", "answers": ["The surgeon operated on my arm"], "explanation": "Правильно **operate on** something." },
+      { "type": "input", "question": "The mechanic mended my car.", "answers": ["The mechanic repaired my car", "The mechanic fixed my car"], "explanation": "Для машин кажемо **repair** або **fix**; mend — для одягу й дрібних речей." }
+    ]
+  }
+}
