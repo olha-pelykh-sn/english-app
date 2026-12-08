@@ -1,0 +1,173 @@
+{
+  "$schema": "./guide.schema.json",
+  "id": "irregular-verbs",
+  "title": "Irregular Verbs",
+  "subtitle": "Неправильні дієслова: повна таблиця V1, V2, V3 з перекладом",
+  "theory": [
+    {
+      "type": "theory",
+      "markdown": "## Що таке неправильні дієслова\n**Правильні дієслова** утворюють минулий час і третю форму однаково — додаємо **-ed**: *work → worked → worked*.\n\n**Неправильні дієслова** (irregular verbs) мають власні форми, які треба запам'ятати: *go → went → gone*.\n\n| Форма | Назва | Де вживаємо | Приклад |\n|---|---|---|---|\n| V1 | Infinitive — початкова форма | Present Simple, після *did / didn't*, *will*, *can* | I <b>write</b> emails every day. |\n| V2 | Past Simple — минулий час | Past Simple (стверджувальні речення) | I <b>wrote</b> a letter yesterday. |\n| V3 | Past Participle — дієприкметник минулого часу | Present Perfect, Past Perfect, пасивний стан | I <b>have written</b> three emails today. |\n\n> 📌 Після **did / didn't** завжди стоїть **V1**, а не V2: Did you <b>write</b> it? (не ~~Did you wrote it?~~)<br>👉 Як вживати V2 — в уроці [Past Simple vs Past Continuous](/lesson/grammar-03/grammar?topic=past-simple), V3 — в уроці [Present Perfect](/lesson/grammar-02/grammar)."
+    },
+    {
+      "type": "theory",
+      "markdown": "## Як читати таблицю\n- **Два варіанти через /** — обидва правильні: *learnt / learned*. Форми на **-t** частіше в британській англійській, на **-ed** — в американській.\n- **У квадратних дужках** — вимова, якщо слово читається не так, як очікуєш: *read* [red], *said* [sed].\n- **амер.** — форма, яку вживають в американській англійській: *get → got → gotten*."
+    },
+    {
+      "type": "theory",
+      "markdown": "## Таблиця неправильних дієслів\n| # | V1 — Infinitive | V2 — Past Simple | V3 — Past Participle | Переклад |\n|---|---|---|---|---|\n| 1 | <b>abide</b> | abode/abided | abode/abided | залишатися вірним; дотримуватися |\n| 2 | <b>be</b> | was/were [wɜː]¹ | been | бути |\n| 3 | <b>bear [beə]</b> | bore | borne/born² | нести, витримувати; народжувати |\n| 4 | <b>beat</b> | beat | beaten | бити; перемагати |\n| 5 | <b>become</b> | became | become | ставати |\n| 6 | <b>begin</b> | began | begun | починати |\n| 7 | <b>bend</b> | bent | bent | згинати(ся) |\n| 8 | <b>bet</b> | bet | bet | битися об заклад, робити ставку |\n| 9 | <b>bid</b> | bid/bade | bid/bidden | пропонувати ціну |\n| 10 | <b>bind</b> | bound [baʊnd] | bound [baʊnd] | зв'язувати |\n| 11 | <b>bite</b> | bit | bitten | кусати |\n| 12 | <b>bleed</b> | bled | bled | кровоточити |\n| 13 | <b>blow</b> | blew [bluː] | blown | дути, дмухати |\n| 14 | <b>break</b> | broke | broken | ламати |\n| 15 | <b>breed</b> | bred | bred | розводити; розмножуватися |\n| 16 | <b>bring</b> | brought | brought | приносити |\n| 17 | <b>broadcast</b> | broadcast | broadcast | транслювати, передавати |\n| 18 | <b>build</b> | built | built | будувати |\n| 19 | <b>burn</b> | burnt/burned | burnt/burned | горіти, палити |\n| 20 | <b>burst</b> | burst | burst | вибухати; лопатися |\n| 21 | <b>buy</b> | bought | bought | купувати |\n| 22 | <b>catch</b> | caught | caught | ловити |\n| 23 | <b>choose</b> | chose | chosen | обирати |\n| 24 | <b>cleave</b> | cleaved/clove | cleaved/cloven | розколювати(ся) |\n| 25 | <b>cling</b> | clung | clung | чіплятися, прилипати |\n| 26 | <b>come</b> | came | come | приходити, приїжджати |\n| 27 | <b>cost</b> | cost | cost | коштувати |\n| 28 | <b>creep</b> | crept | crept | повзати; підкрадатися |\n| 29 | <b>cut</b> | cut | cut | різати |\n| 30 | <b>deal [diːl]</b> | dealt [delt] | dealt [delt] | мати справу з; займатися, вирішувати |\n| 31 | <b>dig</b> | dug | dug | копати |\n| 32 | <b>do</b> | did | done | робити, виконувати |\n| 33 | <b>draw [drɔː]</b> | drew [druː] | drawn [drɔːn] | малювати (олівцем), креслити |\n| 34 | <b>dream</b> | dreamt [dremt]/dreamed | dreamt [dremt]/dreamed | мріяти; бачити сон |\n| 35 | <b>drink</b> | drank | drunk | пити |\n| 36 | <b>drive</b> | drove | driven [ˈdrɪvn] | водити (машину) |\n| 37 | <b>dwell</b> | dwelt/dwelled | dwelt/dwelled | мешкати |\n| 38 | <b>eat</b> | ate [et, eɪt] | eaten | їсти |\n| 39 | <b>fall</b> | fell | fallen | падати |\n| 40 | <b>feed</b> | fed | fed | годувати |\n| 41 | <b>feel</b> | felt | felt | відчувати |\n| 42 | <b>fight</b> | fought | fought | боротися, битися |\n| 43 | <b>find</b> | found [faʊnd] | found [faʊnd] | знаходити |\n| 44 | <b>flee</b> | fled | fled | тікати |\n| 45 | <b>fling</b> | flung | flung | кидати, шпурляти |\n| 46 | <b>fly</b> | flew [fluː] | flown [fləʊn] | літати |\n| 47 | <b>forbid</b> | forbade | forbidden | забороняти |\n| 48 | <b>forget</b> | forgot | forgotten | забувати |\n| 49 | <b>forgive</b> | forgave | forgiven | пробачати |\n| 50 | <b>forsake</b> | forsook | forsaken | покидати; відмовлятися |\n| 51 | <b>freeze</b> | froze | frozen | замерзати, заморожувати |\n| 52 | <b>get</b> | got | got (амер. gotten) | отримувати; діставатися; ставати |\n| 53 | <b>give</b> | gave | given | давати |\n| 54 | <b>go</b> | went | gone | йти, їхати |\n| 55 | <b>grind [graɪnd]</b> | ground | ground | молоти, розтирати |\n| 56 | <b>grow</b> | grew | grown | рости, вирощувати |\n| 57 | <b>hang</b> | hung³ | hung³ | вішати, висіти |\n| 58 | <b>have</b> | had | had | мати |\n| 59 | <b>hear</b> | heard [hɜːd] | heard [hɜːd] | чути |\n| 60 | <b>hide</b> | hid | hidden | ховати(ся) |\n| 61 | <b>hit</b> | hit | hit | вдарити, влучити |\n| 62 | <b>hold</b> | held | held | тримати |\n| 63 | <b>hurt [hɜːt]</b> | hurt | hurt | боліти, завдати болю |\n| 64 | <b>keep</b> | kept | kept | зберігати, тримати |\n| 65 | <b>kneel</b> | knelt | knelt | ставати на коліна |\n| 66 | <b>knit</b> | knitted/knit | knitted/knit | в'язати |\n| 67 | <b>know</b> | knew | known | знати |\n| 68 | <b>lay</b> | laid | laid | класти |\n| 69 | <b>lead</b> | led | led | вести; керувати, очолювати |\n| 70 | <b>lean</b> | leaned/leant [lent] | leaned/leant [lent] | спиратися, притулятися |\n| 71 | <b>leap</b> | leapt [lept]/leaped | leapt [lept]/leaped | стрибати |\n| 72 | <b>learn</b> | learnt/learned | learnt/learned | вчити(ся), вивчати |\n| 73 | <b>leave</b> | left | left | піти, залишати, покидати |\n| 74 | <b>lend</b> | lent | lent | позичати (комусь) |\n| 75 | <b>let</b> | let | let | дозволяти |\n| 76 | <b>lie</b> | lay | lain⁴ | лежати |\n| 77 | <b>light</b> | lit | lit | запалювати; освітлювати |\n| 78 | <b>lose</b> | lost | lost | губити; програвати |\n| 79 | <b>make</b> | made | made | робити, виготовляти |\n| 80 | <b>mean</b> | meant [ment] | meant [ment] | означати; мати на увазі |\n| 81 | <b>meet</b> | met | met | зустрічати(ся), знайомитися |\n| 82 | <b>mistake</b> | mistook | mistaken | помилятися, сплутати |\n| 83 | <b>pay</b> | paid | paid | платити |\n| 84 | <b>put</b> | put | put | класти, ставити |\n| 85 | <b>quit</b> | quit | quit | кидати (звичку), звільнятися |\n| 86 | <b>read</b> | read [red] | read [red] | читати |\n| 87 | <b>rid</b> | rid | rid | позбавляти, звільняти |\n| 88 | <b>ride</b> | rode | ridden | їхати верхи, їхати (у транспорті) |\n| 89 | <b>ring</b> | rang | rung | дзвонити, телефонувати |\n| 90 | <b>rise</b> | rose | risen | підніматися; зростати |\n| 91 | <b>run</b> | ran | run | бігати |\n| 92 | <b>saw</b> | sawed | sawn/sawed | пиляти |\n| 93 | <b>say</b> | said [sed] | said [sed] | сказати, говорити |\n| 94 | <b>see</b> | saw | seen | бачити |\n| 95 | <b>seek</b> | sought | sought | шукати |\n| 96 | <b>sell</b> | sold | sold | продавати |\n| 97 | <b>send</b> | sent | sent | відправляти, надсилати |\n| 98 | <b>set</b> | set | set | встановлювати |\n| 99 | <b>sew [səʊ]</b> | sewed [səʊd] | sewn [səʊn]/sewed | шити |\n| 100 | <b>shake</b> | shook | shaken | трясти; тиснути (руку) |\n| 101 | <b>shed</b> | shed | shed | проливати (сльози); линяти |\n| 102 | <b>shine</b> | shone | shone | світити, сяяти |\n| 103 | <b>shoot</b> | shot | shot | стріляти |\n| 104 | <b>show</b> | showed | shown | показувати |\n| 105 | <b>shrink</b> | shrank/shrunk | shrunk/shrunken | зменшуватися; сідати (про одяг) |\n| 106 | <b>shut</b> | shut | shut | закривати, зачиняти |\n| 107 | <b>sing</b> | sang | sung | співати |\n| 108 | <b>sink</b> | sank | sunk | тонути, топити (судно) |\n| 109 | <b>sit</b> | sat | sat | сидіти |\n| 110 | <b>slay</b> | slew | slain | вбивати, винищувати |\n| 111 | <b>sleep</b> | slept | slept | спати |\n| 112 | <b>slide</b> | slid | slid | ковзати, прослизнути |\n| 113 | <b>sling</b> | slung | slung | кидати, жбурляти |\n| 114 | <b>smell</b> | smelt/smelled | smelt/smelled | пахнути, нюхати |\n| 115 | <b>smite</b> | smote | smitten | вдарити, вразити |\n| 116 | <b>sow</b> | sowed | sown/sowed | сіяти |\n| 117 | <b>speak</b> | spoke | spoken | говорити |\n| 118 | <b>speed</b> | sped | sped | мчати; перевищувати швидкість |\n| 119 | <b>spell</b> | spelt/spelled | spelt/spelled | називати/писати по літерах |\n| 120 | <b>spend</b> | spent | spent | витрачати, проводити (час) |\n| 121 | <b>spill</b> | spilt/spilled | spilt/spilled | розлити, розсипати |\n| 122 | <b>spin</b> | spun | spun | крутити(ся), кружляти |\n| 123 | <b>spit</b> | spat (амер. spit) | spat (амер. spit) | плювати |\n| 124 | <b>split</b> | split | split | розколювати, ділити |\n| 125 | <b>spoil</b> | spoilt/spoiled | spoilt/spoiled | псувати; балувати |\n| 126 | <b>spread [spred]</b> | spread | spread | поширювати; намащувати |\n| 127 | <b>spring</b> | sprang | sprung | стрибати; виникати |\n| 128 | <b>stand</b> | stood | stood | стояти |\n| 129 | <b>steal</b> | stole | stolen | красти |\n| 130 | <b>stick</b> | stuck | stuck | приклеювати; застрягати |\n| 131 | <b>sting</b> | stung | stung | жалити |\n| 132 | <b>stink</b> | stank | stunk | смердіти |\n| 133 | <b>strike</b> | struck | struck/stricken | вдарити, наносити удар |\n| 134 | <b>swear</b> | swore | sworn | присягатися; лаятися |\n| 135 | <b>sweep</b> | swept | swept | підмітати |\n| 136 | <b>swell</b> | swelled | swollen | набрякати |\n| 137 | <b>swim</b> | swam | swum | плавати |\n| 138 | <b>swing</b> | swung | swung | гойдати(ся); розмахувати |\n| 139 | <b>take</b> | took | taken | брати, забирати |\n| 140 | <b>teach</b> | taught | taught | навчати, викладати |\n| 141 | <b>tear [teə]</b> | tore | torn | рвати, розірвати |\n| 142 | <b>tell</b> | told | told | розповідати, сказати |\n| 143 | <b>think</b> | thought | thought | думати |\n| 144 | <b>throw</b> | threw [θruː] | thrown [θrəʊn] | кидати |\n| 145 | <b>thrust</b> | thrust | thrust | штовхати; нав'язувати |\n| 146 | <b>tread [tred]</b> | trod | trodden | ступати; топтати |\n| 147 | <b>understand</b> | understood | understood | розуміти |\n| 148 | <b>wake</b> | woke | woken | будити, прокидатися |\n| 149 | <b>wear</b> | wore | worn | носити (одяг) |\n| 150 | <b>weave</b> | wove | woven | ткати; плести |\n| 151 | <b>wed</b> | wed/wedded | wed/wedded | одружуватися |\n| 152 | <b>weep</b> | wept | wept | плакати, ридати |\n| 153 | <b>win</b> | won [wʌn] | won [wʌn] | вигравати, перемагати |\n| 154 | <b>wind [waɪnd]</b> | wound [waʊnd] | wound [waʊnd] | намотувати; звиватися |\n| 155 | <b>wring</b> | wrung | wrung | викручувати, віджимати |\n| 156 | <b>write</b> | wrote | written | писати |"
+    },
+    {
+      "type": "theory",
+      "markdown": "## Примітки\n#### ¹ was чи were\nФорма **be** у минулому залежить від особи: з *I, he, she, it* — **was**, з *you, we, they* — **were**.<br>My friend <b>was</b> at home yesterday. We <b>were</b> in Spain last week.\n\n#### ² borne чи born\n**borne** — звичайна третя форма: She has <b>borne</b> the pain for years. **born** — лише в значенні «народжений»: I <b>was born</b> in 2005.\n\n#### ³ hang — hanged\nУ значенні «стратити через повішання» **hang** — правильне дієслово: *hang → hanged → hanged*.<br>The prisoner <b>was hanged</b>.\n\n#### ⁴ lie — lied\nУ значенні «брехати» **lie** — правильне дієслово: *lie → lied → lied*.<br>She <b>lied</b> about her work experience in her CV.<br>Не плутай із **lay** (класти): *lay → laid → laid*. I <b>laid</b> the book on the table."
+    }
+  ],
+  "practice": [
+    {
+      "type": "heading",
+      "text": "Complete the forms"
+    },
+    {
+      "type": "input",
+      "question": "begin — ___ — begun",
+      "answers": [
+        "began"
+      ],
+      "explanation": "**begin → began → begun**: у V2 голосна **a**, у V3 — **u**."
+    },
+    {
+      "type": "input",
+      "question": "choose — chose — ___",
+      "answers": [
+        "chosen"
+      ],
+      "explanation": "**choose → chose → chosen**: третя форма закінчується на **-en**."
+    },
+    {
+      "type": "input",
+      "question": "teach — ___ — taught",
+      "answers": [
+        "taught"
+      ],
+      "explanation": "**teach → taught → taught**: друга й третя форми однакові."
+    },
+    {
+      "type": "input",
+      "question": "fly — flew — ___",
+      "answers": [
+        "flown"
+      ],
+      "explanation": "**fly → flew → flown** [fləʊn]."
+    },
+    {
+      "type": "input",
+      "question": "put — ___ — put",
+      "answers": [
+        "put"
+      ],
+      "explanation": "**put** — усі три форми однакові: **put → put → put**."
+    },
+    {
+      "type": "input",
+      "question": "catch — ___ — caught",
+      "answers": [
+        "caught"
+      ],
+      "explanation": "**catch → caught → caught**, як і *teach → taught*."
+    },
+    {
+      "type": "heading",
+      "text": "Choose the correct answer"
+    },
+    {
+      "type": "choice",
+      "question": "Yesterday we ___ a great film.",
+      "options": [
+        "saw",
+        "seen",
+        "see"
+      ],
+      "answer": 0,
+      "explanation": "**yesterday** — Past Simple, тож потрібна друга форма: **see → saw → seen**."
+    },
+    {
+      "type": "choice",
+      "question": "I have never ___ sushi.",
+      "options": [
+        "ate",
+        "eaten",
+        "eat"
+      ],
+      "answer": 1,
+      "explanation": "Після **have** (Present Perfect) — третя форма: **eat → ate → eaten**."
+    },
+    {
+      "type": "choice",
+      "question": "Did you ___ my message?",
+      "options": [
+        "got",
+        "get",
+        "gotten"
+      ],
+      "answer": 1,
+      "explanation": "Після **did** — завжди перша форма: Did you **get**…?"
+    },
+    {
+      "type": "choice",
+      "question": "She ___ on the sofa and fell asleep.",
+      "options": [
+        "laid",
+        "lay",
+        "lied"
+      ],
+      "answer": 1,
+      "explanation": "«Лягла» — **lie → lay → lain**. *laid* — від **lay** (класти), *lied* — від **lie** у значенні «брехати»."
+    },
+    {
+      "type": "heading",
+      "text": "Put the verb in the correct form"
+    },
+    {
+      "type": "input",
+      "question": "My brother ___ (break) his arm last summer.",
+      "answers": [
+        "broke",
+        "My brother broke"
+      ],
+      "explanation": "**last summer** — Past Simple: **break → broke → broken**."
+    },
+    {
+      "type": "input",
+      "question": "Have you ever ___ (ride) a horse?",
+      "answers": [
+        "ridden"
+      ],
+      "explanation": "Після **have** — V3: **ride → rode → ridden**."
+    },
+    {
+      "type": "input",
+      "question": "We ___ (not / understand) the question, so we asked again.",
+      "answers": [
+        "didn't understand",
+        "did not understand"
+      ],
+      "explanation": "Заперечення в Past Simple: **didn't** + V1, тож **understand**, а не *understood*."
+    },
+    {
+      "type": "input",
+      "question": "Somebody has ___ (steal) my bike!",
+      "answers": [
+        "stolen"
+      ],
+      "explanation": "Present Perfect: has + V3 — **steal → stole → stolen**."
+    },
+    {
+      "type": "input",
+      "question": "I ___ (lend) Max some money, but he hasn't paid it back.",
+      "answers": [
+        "lent",
+        "I lent"
+      ],
+      "explanation": "Дія в минулому — Past Simple: **lend → lent → lent**."
+    }
+  ]
+}
