@@ -12,7 +12,9 @@ export type Block =
   | { type: 'choice'; question: string; options: string[]; answer: number; explanation?: string } // answer = індекс
   | { type: 'input'; question: string; answers: string[]; explanation?: string } // усі прийнятні варіанти
   // explanation — показується після відповіді (і правильної, і ні)
-  | { type: 'listening'; audio: string; questions: Block[] };
+  | { type: 'listening'; audio: string; questions: Block[] }
+  // вільне письмо: текст учня перевіряє бекенд (quick-check); у підсумок «X з Y» не входить
+  | { type: 'writing'; question: string; phrase?: string; explanation?: string };
 
 export type BlockType = Block['type'];
 export type BlockOf<T extends BlockType> = Extract<Block, { type: T }>;
@@ -20,18 +22,23 @@ export type TheoryBlock = BlockOf<'theory'>;
 export type ChoiceBlock = BlockOf<'choice'>;
 export type InputBlock = BlockOf<'input'>;
 export type ListeningBlock = BlockOf<'listening'>;
+export type WritingBlock = BlockOf<'writing'>;
 
-/** Граматичний урок має лише вкладки граматики, словниковий — лише вокабуляр і флешкартки. */
-export type LessonKind = 'grammar' | 'vocabulary';
+/**
+ * Граматичний урок має лише вкладки граматики, словниковий — лише вокабуляр і флешкартки,
+ * урок зі сталими фразами (phrasal) — вкладки «Фрази» і «Фрази: тести».
+ */
+export type LessonKind = 'grammar' | 'vocabulary' | 'phrasal';
 
 export interface Lesson {
   $schema?: string;
-  id: string; // grammar-01, vocabulary-01 …
+  id: string; // grammar-01, vocabulary-01, phrasal-01 …
   kind: LessonKind;
-  number: number; // нумерація окрема для граматики й для вокабуляру
+  number: number; // нумерація окрема для кожного типу
   title: string;
   grammar?: Grammar; // для kind: 'grammar'
   vocabulary?: Vocabulary; // для kind: 'vocabulary'
+  phrases?: Grammar; // для kind: 'phrasal' — той самий формат, що й grammar (теми, shared)
   homework?: Block[]; // вкладка «Homework»: повторення й закріплення всього уроку
 }
 
@@ -74,6 +81,11 @@ export interface SharedGrammar {
 /** id підвкладки зі спільними тестами (?topic=shared) — не використовуйте його для власних тем. */
 export const SHARED_TOPIC_ID = 'shared';
 
+
+/** Теорія й тести з темами: grammar граматичного уроку або phrases уроку з фразами. */
+export function lessonTopics(lesson: Lesson): Grammar | undefined {
+  return lesson.grammar ?? lesson.phrases;
+}
 
 /** Усі теми граматики уроку. Урок без topics → одна тема без назви. */
 export function grammarTopics(grammar: Grammar): GrammarTopic[] {
@@ -132,6 +144,7 @@ export function countGradable(blocks: readonly Block[]): number {
         break;
       case 'heading':
       case 'theory':
+      case 'writing':
         break;
     }
   }

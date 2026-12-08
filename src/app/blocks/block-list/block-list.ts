@@ -13,6 +13,10 @@ import { ChoiceBlock } from '../choice-block/choice-block';
 import { InputBlock } from '../input-block/input-block';
 import { ListeningBlock } from '../listening-block/listening-block';
 import { TheoryBlock } from '../theory-block/theory-block';
+import { WritingBlock } from '../writing-block/writing-block';
+
+/** Завдання під цим заголовком — переклад: неправильну за ключем відповідь ще перевіряє ШІ. */
+const TRANSLATE_HEADING = /translate into english/i;
 
 /**
  * Єдине місце, де тип блоку зіставляється з компонентом.
@@ -20,7 +24,7 @@ import { TheoryBlock } from '../theory-block/theory-block';
  */
 @Component({
   selector: 'app-block-list',
-  imports: [TheoryBlock, ChoiceBlock, InputBlock, ListeningBlock, ScoreSummary],
+  imports: [TheoryBlock, ChoiceBlock, InputBlock, ListeningBlock, WritingBlock, ScoreSummary],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './block-list.html',
   styleUrl: './block-list.css',
@@ -40,7 +44,11 @@ export class BlockList {
    */
   protected readonly items = computed(() => {
     this.attempt();
-    return this.blocks().map((block) => ({ block }));
+    let translate = false;
+    return this.blocks().map((block) => {
+      if (block.type === 'heading') translate = TRANSLATE_HEADING.test(block.text);
+      return { block, translate };
+    });
   });
 
   protected readonly total = computed(() => countGradable(this.blocks()));

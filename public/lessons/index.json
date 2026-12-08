@@ -1,8 +1,10 @@
 [
   {"id": "grammar-01", "kind": "grammar", "number": 1, "title": "Present Simple vs Present Continuous"},
   {"id": "grammar-02", "kind": "grammar", "number": 2, "title": "Present Perfect vs Present Perfect Continuous"},
+  {"id": "grammar-03", "kind": "grammar", "number": 3, "title": "Past Simple vs Past Continuous"},
   {"id": "vocabulary-01", "kind": "vocabulary", "number": 1, "title": "The family"},
   {"id": "vocabulary-02", "kind": "vocabulary", "number": 2, "title": "Birth, marriage and death"},
   {"id": "vocabulary-03", "kind": "vocabulary", "number": 3, "title": "Parts of the body"},
-  {"id": "vocabulary-04", "kind": "vocabulary", "number": 4, "title": "Jobs"}
+  {"id": "vocabulary-04", "kind": "vocabulary", "number": 4, "title": "Jobs"},
+  {"id": "phrasal-01", "kind": "phrasal", "number": 1, "title": "Phrases with Take"}
 ]

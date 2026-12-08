@@ -2,23 +2,34 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "lesson.schema.json",
   "title": "Урок англійської",
-  "description": "Формат файлу уроку (public/lessons/grammar-NN.json або vocabulary-NN.json).",
+  "description": "Формат файлу уроку (public/lessons/grammar-NN.json, vocabulary-NN.json або phrasal-NN.json).",
   "type": "object",
   "required": ["id", "kind", "number", "title"],
   "additionalProperties": false,
-  "if": { "properties": { "kind": { "const": "grammar" } } },
-  "then": { "required": ["grammar"], "not": { "required": ["vocabulary"] } },
-  "else": { "required": ["vocabulary"], "not": { "required": ["grammar"] } },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "grammar" } } },
+      "then": { "required": ["grammar"], "not": { "anyOf": [{ "required": ["vocabulary"] }, { "required": ["phrases"] }] } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "vocabulary" } } },
+      "then": { "required": ["vocabulary"], "not": { "anyOf": [{ "required": ["grammar"] }, { "required": ["phrases"] }] } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "phrasal" } } },
+      "then": { "required": ["phrases"], "not": { "anyOf": [{ "required": ["grammar"] }, { "required": ["vocabulary"] }] } }
+    }
+  ],
   "properties": {
     "$schema": { "type": "string" },
     "id": {
       "type": "string",
-      "description": "Збігається з назвою файлу без .json, напр. \"grammar-01\" або \"vocabulary-01\".",
-      "pattern": "^(grammar|vocabulary)-[0-9]{2,}$"
+      "description": "Збігається з назвою файлу без .json, напр. \"grammar-01\", \"vocabulary-01\" або \"phrasal-01\".",
+      "pattern": "^(grammar|vocabulary|phrasal)-[0-9]{2,}$"
     },
     "kind": {
-      "enum": ["grammar", "vocabulary"],
-      "description": "Тип уроку: граматичний (вкладки граматики) чи словниковий (вокабуляр і флешкартки)."
+      "enum": ["grammar", "vocabulary", "phrasal"],
+      "description": "Тип уроку: граматичний (вкладки граматики), словниковий (вокабуляр і флешкартки) чи сталі фрази (вкладки «Фрази» і «Фрази: тести»)."
     },
     "number": { "type": "integer", "minimum": 1, "description": "Номер уроку серед уроків свого типу." },
     "title": { "type": "string", "minLength": 1, "description": "Назва уроку." },
@@ -51,6 +62,10 @@
         }
       },
       "anyOf": [{ "required": ["topics"] }, { "required": ["theory", "practice"] }]
+    },
+    "phrases": {
+      "description": "Урок kind: \"phrasal\". Формат той самий, що й у grammar: theory + practice або topics (+ shared).",
+      "$ref": "#/properties/grammar"
     },
     "vocabulary": {
       "type": "object",
@@ -103,7 +118,7 @@
       "type": "object",
       "required": ["type"],
       "properties": {
-        "type": { "enum": ["heading", "theory", "choice", "input", "listening"] }
+        "type": { "enum": ["heading", "theory", "choice", "input", "listening", "writing"] }
       },
       "allOf": [
         {
@@ -121,6 +136,10 @@
         {
           "if": { "properties": { "type": { "const": "input" } } },
           "then": { "$ref": "#/definitions/input" }
+        },
+        {
+          "if": { "properties": { "type": { "const": "writing" } } },
+          "then": { "$ref": "#/definitions/writing" }
         },
         {
           "if": { "properties": { "type": { "const": "listening" } } },
@@ -177,6 +196,18 @@
           "description": "Усі прийнятні варіанти. Перший показується як правильна відповідь після помилки."
         },
         "explanation": { "type": "string", "description": "Пояснення, чому відповідь саме така. Показується після відповіді — і правильної, і ні. Можна **жирний** і *курсив*." }
+      }
+    },
+    "writing": {
+      "description": "Вільне письмо: учень пише кілька речень, бекенд (POST /api/grammar/quick-check) показує помилки. У підсумок «X з Y» не входить.",
+      "type": "object",
+      "required": ["type", "question"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "writing" },
+        "question": { "type": "string", "description": "Завдання англійською, напр. \"Write about a time you took the initiative.\"" },
+        "phrase": { "type": "string", "description": "Фраза, яку треба вжити. Показується над полем; якщо її немає в тексті, з'являється підказка." },
+        "explanation": { "type": "string", "description": "Підказка після перевірки (зразок відповіді тощо). Можна **жирний**." }
       }
     },
     "listening": {

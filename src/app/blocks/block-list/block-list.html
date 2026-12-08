@@ -12,7 +12,10 @@
         <app-choice-block [block]="b" (answered)="onAnswered($event)" />
       }
       @case ('input') {
-        <app-input-block [block]="b" (answered)="onAnswered($event)" />
+        <app-input-block [block]="b" [translate]="item.translate" (answered)="onAnswered($event)" />
+      }
+      @case ('writing') {
+        <app-writing-block [block]="b" />
       }
       @case ('listening') {
         <app-listening-block [block]="b">

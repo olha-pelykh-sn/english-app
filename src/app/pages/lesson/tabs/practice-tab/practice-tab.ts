@@ -6,7 +6,7 @@ import { LessonStore } from '../../lesson.store';
 
 export type PracticeSection = 'grammar' | 'vocabulary' | 'homework';
 
-/** Одна вкладка для «Граматика: тести», «Вокабуляр: тести» і «Homework». section приходить з data роуту. */
+/** Одна вкладка для «Граматика: тести», «Фрази: тести», «Вокабуляр: тести» і «Homework». section приходить з data роуту. */
 @Component({
   selector: 'app-practice-tab',
   imports: [BlockList, TopicSwitcher],
@@ -53,7 +53,7 @@ export type PracticeSection = 'grammar' | 'vocabulary' | 'homework';
 })
 export class PracticeTab {
   readonly section = input<PracticeSection>('grammar');
-  /** ?topic=<id> з URL — лише для граматики */
+  /** ?topic=<id> з URL — лише для граматики й фраз */
   readonly topic = input<string>();
 
   private readonly store = inject(LessonStore);

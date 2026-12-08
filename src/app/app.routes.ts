@@ -36,6 +36,20 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./pages/lesson/tabs/practice-tab/practice-tab').then((m) => m.PracticeTab),
       },
+      // Урок з фразами (kind: 'phrasal') — ті самі вкладки з темами, що й граматика.
+      {
+        path: 'phrases',
+        loadComponent: () =>
+          import('./pages/lesson/tabs/grammar-theory-tab/grammar-theory-tab').then(
+            (m) => m.GrammarTheoryTab,
+          ),
+      },
+      {
+        path: 'phrases-practice',
+        data: { section: 'grammar' },
+        loadComponent: () =>
+          import('./pages/lesson/tabs/practice-tab/practice-tab').then((m) => m.PracticeTab),
+      },
       {
         path: 'vocabulary',
         loadComponent: () =>

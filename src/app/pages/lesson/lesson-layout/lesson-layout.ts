@@ -18,14 +18,24 @@ import {
   RouterOutlet,
 } from '@angular/router';
 import { filter, map } from 'rxjs';
-import { allGrammarPractice, countGradable } from '../../../core/models/lesson.model';
+import { allGrammarPractice, countGradable, lessonTopics } from '../../../core/models/lesson.model';
+import { LESSON_PHRASES, lessonPhrases } from '../../../core/lesson/lesson-phrases';
 import { LessonStore } from '../lesson.store';
 import { HOMEWORK_TAB, LESSON_KIND_LABEL, LESSON_TABS } from '../lesson-tabs';
 
 @Component({
   selector: 'app-lesson-layout',
   imports: [RouterLink, RouterLinkActive, RouterOutlet],
-  providers: [LessonStore],
+  providers: [
+    LessonStore,
+    {
+      provide: LESSON_PHRASES,
+      useFactory: () => {
+        const store = inject(LessonStore);
+        return computed(() => lessonPhrases(store.lesson()));
+      },
+    },
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './lesson-layout.html',
   styleUrl: './lesson-layout.css',
@@ -52,7 +62,8 @@ export class LessonLayout {
   protected readonly taskCount = computed(() => {
     const lesson = this.store.lesson();
     if (!lesson) return 0;
-    const grammar = lesson.grammar ? countGradable(allGrammarPractice(lesson.grammar)) : 0;
+    const topics = lessonTopics(lesson);
+    const grammar = topics ? countGradable(allGrammarPractice(topics)) : 0;
     return (
       grammar +
       countGradable(lesson.vocabulary?.practice ?? []) +

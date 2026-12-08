@@ -39,6 +39,8 @@
       <li class="muted">
         @if (activeKind() === 'vocabulary') {
           Уроків з вокабуляру поки немає.
+        } @else if (activeKind() === 'phrasal') {
+          Уроків з фразами поки немає.
         } @else {
           Уроків з граматики поки немає.
         }

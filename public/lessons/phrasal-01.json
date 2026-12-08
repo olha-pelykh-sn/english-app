@@ -1,0 +1,2471 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "phrasal-01",
+  "kind": "phrasal",
+  "number": 1,
+  "title": "Phrases with Take",
+  "phrases": {
+    "topics": [
+      {
+        "id": "work",
+        "title": "Work & leadership",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Work & leadership\nФрази з **take** про роботу, лідерство й відповідальність.\n\n**1\\. <abbr title=\"відійти на другий план\">Take a back seat</abbr>** — to accept a less important role and let others lead.\nAfter twenty years as head coach, he <b>took a back seat</b> and let his assistant run the team.\nDon't <b>take a back seat</b> at the meeting — your ideas are good.\n\n**2\\. <abbr title=\"взяти провід / проявити ініціативу\">Take the lead / Take the initiative</abbr>** — to act first without being told; to be the most active person in a situation.\nWhen the teacher got sick, Maria <b>took the lead</b> and organised the class trip.\nNobody asked him, but he <b>took the initiative</b> and fixed the printer.\n\n> 📌 Значення дуже близькі. **Take the initiative** — частіше про один момент, коли хтось першим береться до справи. **Take the lead** — про довший процес, коли людина веде за собою інших.\n\n**3\\. <abbr title=\"очолити, взяти під свою відповідальність\">Take charge of something</abbr>** — to begin to control or organise something.\nWho will <b>take charge of</b> the school concert this year?\nOur new manager <b>took charge of</b> the sales team in May.\n\n**4\\. <abbr title=\"брати відповідальність за\">Take responsibility for something</abbr>** — to accept that something is your fault or your duty to deal with.\nGood parents <b>take responsibility for</b> their children's safety.\nHe <b>took responsibility for</b> the delay and apologised to the client.\n\n**5\\. <abbr title=\"діяти, вжити заходів\">Take action</abbr>** — to do something to solve a problem instead of just talking about it.\nThe roof has been leaking for weeks — we need to <b>take action</b>.\nThe city <b>took action</b> after people complained about the noise.\n\n**6\\. <abbr title=\"взяти під контроль\">Take control of something</abbr>** — to get power over a person or situation, especially when things are going wrong.\nThe pilot <b>took control of</b> the plane during the storm.\n<b>Take control of</b> your money before your debts control you.\n\n> 📌 Схоже на **take charge of**, але **take control of** частіше кажуть, коли ситуація хаотична або виходить з-під контролю.\n\n**7\\. <abbr title=\"робити кроки, вживати заходів\">Take steps (to do something)</abbr>** — to do specific things in order to reach a goal or solve a problem.\nThe school <b>has taken steps to</b> make the canteen food healthier.\nWhat steps <b>are</b> you <b>taking to</b> learn English faster?\n\n> 📌 Майже завжди далі йде **to + дієслово**: take steps to do something.\n\n**8\\. <abbr title=\"повірити на слово\">Take someone's word for it</abbr>** — to believe what someone says without needing proof.\nI haven't seen the film, but I'll <b>take your word for it</b> that it's brilliant.\nTrust me — just <b>take my word for it</b>.\n\n> 📌 Працює в обидва боки: можна повірити комусь (take **her** word for it) або попросити повірити собі (take **my** word for it).\n\n**9\\. <abbr title=\"зайняти позицію щодо / проти\">Take a position on / against something</abbr>** — to say clearly what you believe or support in a discussion.\nOur school <b>took a clear position against</b> bullying.\nI can't <b>take a position on</b> this question until I read the report.\n\n**10\\. <abbr title=\"взятися за складну справу\">Take on a challenge</abbr>** — to agree to do something difficult.\nMy sister loves to <b>take on</b> new <b>challenges</b> — last year she ran a marathon.\nAre you ready to <b>take on</b> this <b>challenge</b>?\n\n> 📌 **Take on** — гнучка фраза: можна take on a challenge, a project, a role або навіть a new client."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "The old captain decided to ___ and let the new players lead the team.",
+            "options": [
+              "take a back seat",
+              "take charge",
+              "take action"
+            ],
+            "answer": 0,
+            "explanation": "**Take a back seat** — відійти на другий план і дати вести іншим. Саме це й робить капітан."
+          },
+          {
+            "type": "choice",
+            "question": "The problem is getting worse every day. It's time to ___!",
+            "options": [
+              "take my word for it",
+              "take action",
+              "take a back seat"
+            ],
+            "answer": 1,
+            "explanation": "**Take action** — почати діяти, щоб розв'язати проблему, а не лише говорити про неї."
+          },
+          {
+            "type": "choice",
+            "question": "After the manager left, Olena ___ the whole department.",
+            "options": [
+              "took a position",
+              "took steps",
+              "took charge of"
+            ],
+            "answer": 2,
+            "explanation": "**Take charge of something** — очолити, взяти під свою відповідальність. Після charge потрібен прийменник **of**."
+          },
+          {
+            "type": "choice",
+            "question": "I've never been to that café, but I'll take ___ word for it that the cakes are great.",
+            "options": [
+              "your",
+              "you",
+              "yours"
+            ],
+            "answer": 0,
+            "explanation": "У фразі **take someone's word for it** стоїть присвійний займенник перед word: **your** word."
+          },
+          {
+            "type": "choice",
+            "question": "The firefighters arrived and ___ the situation in minutes.",
+            "options": [
+              "took control of",
+              "took a back seat",
+              "took my word for it"
+            ],
+            "answer": 0,
+            "explanation": "**Take control of** — узяти під контроль хаотичну ситуацію."
+          },
+          {
+            "type": "choice",
+            "question": "Nobody wanted to lead the group project, so Max ___.",
+            "options": [
+              "took offence",
+              "took the lead",
+              "took a position"
+            ],
+            "answer": 1,
+            "explanation": "**Take the lead** — узяти провід, вести інших за собою."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "Nobody asked him, but he took the ___ and called the client himself.",
+            "answers": [
+              "initiative",
+              "lead"
+            ],
+            "explanation": "**Take the initiative** — першим узятися за справу без прохання. Підходить і **take the lead**."
+          },
+          {
+            "type": "input",
+            "question": "A good leader takes responsibility ___ the team's mistakes.",
+            "answers": [
+              "for"
+            ],
+            "explanation": "**Take responsibility for something** — після responsibility іде прийменник **for**."
+          },
+          {
+            "type": "input",
+            "question": "The company has taken ___ to reduce plastic waste.",
+            "answers": [
+              "steps",
+              "measures"
+            ],
+            "explanation": "**Take steps to do something** — робити конкретні кроки до мети. Синонім — **take measures**."
+          },
+          {
+            "type": "input",
+            "question": "Before the meeting, the director must take a ___ on the new rules.",
+            "answers": [
+              "position",
+              "view"
+            ],
+            "explanation": "**Take a position on something** — чітко висловити свою позицію щодо питання."
+          },
+          {
+            "type": "input",
+            "question": "She's ready to take ___ a new role in the company.",
+            "answers": [
+              "on"
+            ],
+            "explanation": "**Take on** — узятися за щось нове чи складне: a role, a project, a challenge."
+          },
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
+            "type": "input",
+            "question": "Last year my brother ___ (take on) a very difficult project at work.",
+            "answers": [
+              "took on"
+            ],
+            "explanation": "**Last year** — минулий час, тож **took on**. Take — неправильне дієслово: take – took – taken."
+          },
+          {
+            "type": "input",
+            "question": "When the lights went out, the teacher quickly ___ (take control of) the class.",
+            "answers": [
+              "took control of"
+            ],
+            "explanation": "Дія в минулому (went out), тож Past Simple: **took control of**."
+          },
+          {
+            "type": "input",
+            "question": "We ___ (already/take) steps to fix the problem.",
+            "answers": [
+              "have already taken",
+              "'ve already taken",
+              "We have already taken",
+              "We've already taken"
+            ],
+            "explanation": "**Already** — маркер Present Perfect: have + третя форма **taken**."
+          },
+          {
+            "type": "heading",
+            "text": "Match the halves"
+          },
+          {
+            "type": "choice",
+            "question": "The new coach took charge…",
+            "options": [
+              "…for the team in September.",
+              "…on the team in September.",
+              "…of the team in September."
+            ],
+            "answer": 2,
+            "explanation": "**Take charge of** something — прийменник **of**."
+          },
+          {
+            "type": "choice",
+            "question": "If you see a problem, don't wait — take…",
+            "options": [
+              "…action.",
+              "…a back seat.",
+              "…your word for it."
+            ],
+            "answer": 0,
+            "explanation": "**Take action** — діяти, а не чекати."
+          },
+          {
+            "type": "choice",
+            "question": "I can't prove it, so you'll have to take…",
+            "options": [
+              "…my words for it.",
+              "…my word for it.",
+              "…a word for me."
+            ],
+            "answer": 1,
+            "explanation": "Стала фраза — take **my word for it**, слово word в однині."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "She took responsibility of the mistake.",
+              "She took responsibility for the mistake.",
+              "She took responsibility on the mistake."
+            ],
+            "answer": 1,
+            "explanation": "Правильний прийменник — **for**: take responsibility **for** something."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "He took control on the meeting.",
+              "He took the control the meeting.",
+              "He took control of the meeting."
+            ],
+            "answer": 2,
+            "explanation": "**Take control of** — завжди з прийменником **of** і без артикля перед control."
+          },
+          {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
+            "type": "input",
+            "question": "He took the responsibility of the broken window.",
+            "answers": [
+              "He took responsibility for the broken window",
+              "He took the responsibility for the broken window"
+            ],
+            "explanation": "Правильно — take responsibility **for** something."
+          },
+          {
+            "type": "input",
+            "question": "The city has took steps to reduce traffic.",
+            "answers": [
+              "The city has taken steps to reduce traffic"
+            ],
+            "explanation": "Після has потрібна третя форма — **taken**, а не took."
+          },
+          {
+            "type": "heading",
+            "text": "Translate into English"
+          },
+          {
+            "type": "input",
+            "question": "Повір мені на слово. (фраза з take)",
+            "answers": [
+              "Take my word for it"
+            ],
+            "explanation": "**Take my word for it** — повір мені на слово."
+          },
+          {
+            "type": "input",
+            "question": "Хто візьме на себе відповідальність?",
+            "answers": [
+              "Who will take responsibility",
+              "Who'll take responsibility",
+              "Who is going to take responsibility",
+              "Who's going to take responsibility",
+              "Who will take responsibility for it",
+              "Who will take responsibility for this",
+              "Who takes responsibility"
+            ],
+            "explanation": "**Take responsibility (for something)** — брати на себе відповідальність."
+          },
+          {
+            "type": "input",
+            "question": "Вона завжди проявляє ініціативу.",
+            "answers": [
+              "She always takes the initiative"
+            ],
+            "explanation": "**Take the initiative** — проявляти ініціативу."
+          },
+          {
+            "type": "input",
+            "question": "Я не хочу відходити на другий план.",
+            "answers": [
+              "I don't want to take a back seat",
+              "i do not want to take a back seat"
+            ],
+            "explanation": "**Take a back seat** — відійти на другий план."
+          },
+          {
+            "type": "input",
+            "question": "Наш новий директор очолив проєкт. (фраза з take)",
+            "answers": [
+              "Our new director took charge of the project",
+              "Our new director has taken charge of the project"
+            ],
+            "explanation": "**Take charge of** — очолити, взяти під свою відповідальність."
+          },
+          {
+            "type": "input",
+            "question": "Нам потрібно діяти зараз. (фраза з take)",
+            "answers": [
+              "We need to take action now",
+              "We have to take action now",
+              "We must take action now"
+            ],
+            "explanation": "**Take action** — діяти, вжити заходів."
+          },
+          {
+            "type": "input",
+            "question": "Він узяв ситуацію під контроль.",
+            "answers": [
+              "He took control of the situation",
+              "He has taken control of the situation"
+            ],
+            "explanation": "**Take control of** — узяти під контроль."
+          },
+          {
+            "type": "input",
+            "question": "Ми вжили заходів, щоб заощадити гроші. (take steps)",
+            "answers": [
+              "We took steps to save money",
+              "We have taken steps to save money"
+            ],
+            "explanation": "**Take steps to do something** — вжити заходів, зробити кроки до мети."
+          },
+          {
+            "type": "input",
+            "question": "Я повірю тобі на слово.",
+            "answers": [
+              "I'll take your word for it",
+              "I will take your word for it"
+            ],
+            "explanation": "**Take someone's word for it** — повірити на слово."
+          },
+          {
+            "type": "input",
+            "question": "Хто поведе команду? (take the lead)",
+            "answers": [
+              "Who will take the lead",
+              "Who is going to take the lead",
+              "who'll take the lead",
+              "who's going to take the lead"
+            ],
+            "explanation": "**Take the lead** — узяти провід, вести інших."
+          },
+          {
+            "type": "input",
+            "question": "Я готова взятися за цей виклик.",
+            "answers": [
+              "I'm ready to take on this challenge",
+              "I'm ready to take this challenge on",
+              "i am ready to take on this challenge",
+              "i am ready to take this challenge on"
+            ],
+            "explanation": "**Take on a challenge** — узятися за складну справу."
+          },
+          {
+            "type": "input",
+            "question": "Компанія зайняла позицію проти булінгу.",
+            "answers": [
+              "The company took a position against bullying",
+              "The company has taken a position against bullying"
+            ],
+            "explanation": "**Take a position against** something — чітко виступити проти чогось."
+          },
+          {
+            "type": "input",
+            "question": "Ти маєш узяти відповідальність за свої слова.",
+            "answers": [
+              "You have to take responsibility for your words",
+              "You must take responsibility for your words",
+              "You should take responsibility for your words",
+              "You need to take responsibility for your words"
+            ],
+            "explanation": "**Take responsibility for** — брати відповідальність за щось."
+          },
+          {
+            "type": "input",
+            "question": "Він не любить брати на себе провід. (take the lead)",
+            "answers": [
+              "He doesn't like to take the lead",
+              "He doesn't like taking the lead",
+              "he does not like to take the lead",
+              "he does not like taking the lead"
+            ],
+            "explanation": "**Take the lead** — узяти провід."
+          },
+          {
+            "type": "input",
+            "question": "Вона взялася за новий проєкт. (take on)",
+            "answers": [
+              "She took on a new project",
+              "She has taken on a new project",
+              "she's taken on a new project"
+            ],
+            "explanation": "**Take on** a project — узятися за проєкт."
+          }
+        ]
+      },
+      {
+        "id": "feelings",
+        "title": "Feelings",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Feelings\nФрази з **take** про почуття й емоції.\n\n**1\\. <abbr title=\"сприйняти неправильно\">Take it the wrong way</abbr>** — to misunderstand something, usually thinking someone is being rude when they aren't.\nPlease don't <b>take it the wrong way</b>, but your music is too loud.\nMy boss <b>took my joke the wrong way</b> and got upset.\n\n> 📌 Замість it можна поставити те, що сприйняли неправильно: take **the compliment** the wrong way, take **my words** the wrong way.\n\n**2\\. <abbr title=\"образитися на\">Take offence (at something)</abbr>** — to feel upset or angry because of something someone said or did.\nGrandpa <b>took offence at</b> the waiter's rude comment.\nI was only joking — please don't <b>take offence</b>.\n\n> 📌 Прийменник — **at**, не on: take offence **at** his words.\n\n**3\\. <abbr title=\"розслабитися, не хвилюватися\">Take it easy</abbr>** — to relax and not worry too much.\nYou've had a long week — <b>take it easy</b> this weekend.\n<b>Take it easy</b>! It's just a small mistake.\n\n> 📌 Фраза дуже поширена в розмовній мові: як порада, дружнє нагадування чи навіть прощання.\n\n**4\\. <abbr title=\"пишатися\">Take pride in something</abbr>** — to feel proud of something you did or have.\nThe chef <b>takes pride in</b> using only fresh vegetables.\nMy dad <b>takes</b> great <b>pride in</b> his garden.\n\n**5\\. <abbr title=\"приписувати собі заслугу\">Take credit for something</abbr>** — to claim praise for something, whether you deserve it or not.\nTom wrote the whole report, but his boss <b>took credit for</b> it.\nI can't <b>take credit for</b> this cake — my mum baked it.\n\n**6\\. <abbr title=\"знаходити розраду в\">Take comfort in something</abbr>** — to feel better or calmer because of something.\nWhen I'm sad, I <b>take comfort in</b> long walks with my dog.\nShe failed the test, but she <b>took comfort in</b> knowing she had tried her best.\n\n**7\\. <abbr title=\"отримувати задоволення від\">Take pleasure in something</abbr>** — to enjoy doing something.\nMy grandma <b>takes pleasure in</b> knitting sweaters for the whole family.\nHe <b>takes</b> real <b>pleasure in</b> solving puzzles.\n\n> 📌 Прийменник — **in**, не at: take pleasure **in** something. Дієслово після in — з **-ing**.\n\n**8\\. <abbr title=\"зацікавитися\">Take an interest in something</abbr>** — to become curious about something or start to care about it.\nRecently my son <b>has taken an interest in</b> astronomy.\nOur teacher really <b>takes an interest in</b> every student.\n\n**9\\. <abbr title=\"заскочити зненацька\">Take someone by surprise</abbr>** — to happen unexpectedly; to catch someone off guard.\nThe sudden rain <b>took us by surprise</b>.\nHer question <b>took me by surprise</b>, and I didn't know what to say."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "He spent months building the boat and really ___ the result.",
+            "options": [
+              "took pride in",
+              "took credit for",
+              "took offence at"
+            ],
+            "answer": 0,
+            "explanation": "**Take pride in** — пишатися тим, що зробив сам."
+          },
+          {
+            "type": "choice",
+            "question": "She didn't write a single line of the project, but she ___ it.",
+            "options": [
+              "took pride in",
+              "took credit for",
+              "took comfort in"
+            ],
+            "answer": 1,
+            "explanation": "**Take credit for** — приписати собі заслугу, навіть незаслужену."
+          },
+          {
+            "type": "choice",
+            "question": "The news about the wedding ___. Nobody expected it!",
+            "options": [
+              "took everyone's word",
+              "took everyone easy",
+              "took everyone by surprise"
+            ],
+            "answer": 2,
+            "explanation": "**Take someone by surprise** — статися несподівано для когось."
+          },
+          {
+            "type": "choice",
+            "question": "Don't worry about the exam tonight. Just ___.",
+            "options": [
+              "take it easy",
+              "take it the wrong way",
+              "take offence"
+            ],
+            "answer": 0,
+            "explanation": "**Take it easy** — розслабитися, не хвилюватися."
+          },
+          {
+            "type": "choice",
+            "question": "When my grandma feels lonely, she ___ old family photos.",
+            "options": [
+              "takes credit for",
+              "takes offence at",
+              "takes comfort in"
+            ],
+            "answer": 2,
+            "explanation": "**Take comfort in** — знаходити в чомусь розраду."
+          },
+          {
+            "type": "choice",
+            "question": "I said her new haircut was «different», and she ___.",
+            "options": [
+              "took it the wrong way",
+              "took it easy",
+              "took pride in it"
+            ],
+            "answer": 0,
+            "explanation": "**Take it the wrong way** — сприйняти неправильно, як образу."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "I didn't mean to hurt you — please don't take it the wrong ___.",
+            "answers": [
+              "way"
+            ],
+            "explanation": "**Take it the wrong way** — сприйняти неправильно, образитися без причини."
+          },
+          {
+            "type": "input",
+            "question": "My neighbour took offence ___ my comment about his car.",
+            "answers": [
+              "at"
+            ],
+            "explanation": "**Take offence at something** — образитися на щось. Прийменник **at**."
+          },
+          {
+            "type": "input",
+            "question": "She takes real pleasure ___ cooking for her friends.",
+            "answers": [
+              "in"
+            ],
+            "explanation": "**Take pleasure in** + дієслово з -ing — отримувати задоволення від чогось."
+          },
+          {
+            "type": "input",
+            "question": "Lately my daughter has taken an ___ in chess.",
+            "answers": [
+              "interest"
+            ],
+            "explanation": "**Take an interest in something** — зацікавитися чимось."
+          },
+          {
+            "type": "input",
+            "question": "The question took me ___ surprise.",
+            "answers": [
+              "by"
+            ],
+            "explanation": "Take someone **by** surprise — заскочити зненацька."
+          },
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
+            "type": "input",
+            "question": "When I was a child, I ___ (take comfort in) reading fairy tales.",
+            "answers": [
+              "took comfort in"
+            ],
+            "explanation": "**When I was a child** — минуле, тож Past Simple: **took**."
+          },
+          {
+            "type": "input",
+            "question": "My brother never ___ (take offence) at jokes about his height.",
+            "answers": [
+              "takes offence"
+            ],
+            "explanation": "Never + Present Simple; he → **takes**. З never частку not не ставимо."
+          },
+          {
+            "type": "heading",
+            "text": "Match the halves"
+          },
+          {
+            "type": "choice",
+            "question": "Our café takes pride…",
+            "options": [
+              "…of its friendly service.",
+              "…in its friendly service.",
+              "…on its friendly service."
+            ],
+            "answer": 1,
+            "explanation": "**Take pride in** something — прийменник **in**."
+          },
+          {
+            "type": "choice",
+            "question": "Calm down and take…",
+            "options": [
+              "…it wrong.",
+              "…easy it.",
+              "…it easy."
+            ],
+            "answer": 2,
+            "explanation": "Стала фраза — **take it easy**."
+          },
+          {
+            "type": "choice",
+            "question": "Lately, Maria has taken an interest…",
+            "options": [
+              "…in photography.",
+              "…on photography.",
+              "…at photography."
+            ],
+            "answer": 0,
+            "explanation": "**Take an interest in** something — прийменник **in**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "The end of the film took me a surprise.",
+              "The end of the film took me by surprise.",
+              "The end of the film took me with surprise."
+            ],
+            "answer": 1,
+            "explanation": "Правильна будова — take someone **by** surprise."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "He takes pleasure at painting.",
+              "He takes pleasure to painting.",
+              "He takes pleasure in painting."
+            ],
+            "answer": 2,
+            "explanation": "Після pleasure — прийменник **in**: take pleasure **in** doing something."
+          },
+          {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
+            "type": "input",
+            "question": "She takes pleasure on reading detective stories.",
+            "answers": [
+              "She takes pleasure in reading detective stories"
+            ],
+            "explanation": "Правильно — take pleasure **in** doing something."
+          },
+          {
+            "type": "input",
+            "question": "Please don't take offence on my words.",
+            "answers": [
+              "Please don't take offence at my words",
+              "Please do not take offence at my words"
+            ],
+            "explanation": "Правильно — take offence **at** something."
+          },
+          {
+            "type": "heading",
+            "text": "Translate into English"
+          },
+          {
+            "type": "input",
+            "question": "Не ображайся. (фраза з take)",
+            "answers": [
+              "Don't take offence",
+              "Do not take offence"
+            ],
+            "explanation": "**Take offence** — образитися."
+          },
+          {
+            "type": "input",
+            "question": "Вона пишається своєю роботою. (фраза з take)",
+            "answers": [
+              "She takes pride in her work",
+              "She takes pride in her job"
+            ],
+            "explanation": "**Take pride in** something — пишатися чимось."
+          },
+          {
+            "type": "input",
+            "question": "Не сприймай мої слова неправильно.",
+            "answers": [
+              "Don't take my words the wrong way",
+              "do not take my words the wrong way"
+            ],
+            "explanation": "**Take something the wrong way** — сприйняти неправильно."
+          },
+          {
+            "type": "input",
+            "question": "Він образився на мій жарт.",
+            "answers": [
+              "He took offence at my joke"
+            ],
+            "explanation": "**Take offence at** — образитися на щось."
+          },
+          {
+            "type": "input",
+            "question": "Відпочинь сьогодні ввечері. (take it easy)",
+            "answers": [
+              "Take it easy tonight",
+              "Take it easy this evening"
+            ],
+            "explanation": "**Take it easy** — розслабитися, відпочити."
+          },
+          {
+            "type": "input",
+            "question": "Я пишаюся своїм садом. (фраза з take)",
+            "answers": [
+              "I take pride in my garden"
+            ],
+            "explanation": "**Take pride in** — пишатися чимось."
+          },
+          {
+            "type": "input",
+            "question": "Він приписав собі мою ідею. (take credit for)",
+            "answers": [
+              "He took credit for my idea"
+            ],
+            "explanation": "**Take credit for** — приписати собі заслугу."
+          },
+          {
+            "type": "input",
+            "question": "Вона знаходить розраду в музиці.",
+            "answers": [
+              "She takes comfort in music"
+            ],
+            "explanation": "**Take comfort in** — знаходити розраду в чомусь."
+          },
+          {
+            "type": "input",
+            "question": "Я отримую задоволення від готування. (take pleasure in)",
+            "answers": [
+              "I take pleasure in cooking"
+            ],
+            "explanation": "**Take pleasure in** + -ing — отримувати задоволення від чогось."
+          },
+          {
+            "type": "input",
+            "question": "Мій брат зацікавився історією. (фраза з take)",
+            "answers": [
+              "My brother has taken an interest in history",
+              "My brother took an interest in history"
+            ],
+            "explanation": "**Take an interest in** — зацікавитися."
+          },
+          {
+            "type": "input",
+            "question": "Новина заскочила нас зненацька.",
+            "answers": [
+              "The news took us by surprise"
+            ],
+            "explanation": "**Take someone by surprise** — заскочити зненацька."
+          },
+          {
+            "type": "input",
+            "question": "Не ображайся на нього. (фраза з take)",
+            "answers": [
+              "Don't take offence at him",
+              "do not take offence at him"
+            ],
+            "explanation": "**Take offence at** someone — образитися на когось."
+          },
+          {
+            "type": "input",
+            "question": "Вона отримує задоволення від читання. (take pleasure in)",
+            "answers": [
+              "She takes pleasure in reading"
+            ],
+            "explanation": "**Take pleasure in** reading — після in дієслово з -ing."
+          },
+          {
+            "type": "input",
+            "question": "Це питання мене здивувало. (take by surprise)",
+            "answers": [
+              "This question took me by surprise",
+              "That question took me by surprise",
+              "The question took me by surprise"
+            ],
+            "explanation": "**Take someone by surprise** — здивувати, заскочити."
+          },
+          {
+            "type": "input",
+            "question": "Не приписуй собі чужу роботу. (take credit for)",
+            "answers": [
+              "Don't take credit for someone else's work",
+              "Don't take credit for somebody else's work",
+              "Don't take credit for other people's work",
+              "do not take credit for someone else's work",
+              "do not take credit for somebody else's work",
+              "do not take credit for other people's work"
+            ],
+            "explanation": "**Take credit for** — приписати собі заслугу."
+          }
+        ]
+      },
+      {
+        "id": "learning",
+        "title": "Learning & opinions",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Learning & opinions\nФрази з **take** про навчання, рішення й думки.\n\n**1\\. <abbr title=\"брати участь у\">Take part in something</abbr>** — to join an activity or event; to participate.\nOver two hundred runners <b>took part in</b> the city race.\nWould you like to <b>take part in</b> our survey?\n\n> 📌 Прийменник — **in**: take part **in**, не on.\n\n**2\\. <abbr title=\"уважніше придивитися до\">Take a closer look at something</abbr>** — to examine something carefully.\nLet's <b>take a closer look at</b> this map before we go.\nThe mechanic <b>took a closer look at</b> the brakes.\n\n**3\\. <abbr title=\"робити нотатки\">Take notes</abbr>** — to write down important information.\nStudents should <b>take notes</b> during lectures.\nShe <b>took notes</b> while the doctor was explaining the treatment.\n\n**4\\. <abbr title=\"не поспішати, приділити час\">Take the time to do something</abbr>** — to give yourself enough time to do something carefully; not to rush.\n<b>Take the time to</b> check your answers before you hand in the test.\nHe always <b>takes the time to</b> listen to every customer.\n\n**5\\. <abbr title=\"складати тест\">Take a test</abbr>** — to complete a formal check of knowledge or skills.\nI'm <b>taking</b> my driving <b>test</b> on Friday.\nAll new students <b>take a test</b> to find out their level.\n\n> 📌 Кажемо **take** a test / an exam, а не ~~make~~ a test. **Pass** a test — скласти його успішно.\n\n**6\\. <abbr title=\"серйозно ставитися до\">Take something seriously</abbr>** — to treat something as important; not to ignore it.\nMy brother <b>takes</b> football very <b>seriously</b> — he trains every day.\nDon't <b>take</b> his words too <b>seriously</b>; he was joking.\n\n> 📌 Замість something ставимо те, до чого ставимося серйозно: take **your studies** seriously, take **the deadline** seriously.\n\n**7\\. <abbr title=\"скласти думку щодо\">Take a view on something</abbr>** — to form or express an opinion about something.\nThe council will <b>take a view on</b> the new park next month.\nIt's hard to <b>take a view on</b> this without all the facts.\n\n**8\\. <abbr title=\"брати до уваги, враховувати\">Take something into account</abbr>** — to consider something when you make a decision.\nWhen you plan the trip, <b>take</b> the weather <b>into account</b>.\nThe judges <b>took into account</b> that it was her first competition.\n\n> 📌 Прийменник — **into**: take into account, не ~~at account~~.\n\n**9\\. <abbr title=\"скористатися нагодою\">Take the opportunity (to do something)</abbr>** — to use a chance to do something you want or need to do.\nI <b>took the opportunity to</b> practise my Spanish in Madrid.\nThe sale ends tomorrow — <b>take the opportunity</b> while you can!"
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "I always ___ in class so I can revise later.",
+            "options": [
+              "take notes",
+              "take part",
+              "take a test"
+            ],
+            "answer": 0,
+            "explanation": "**Take notes** — записувати важливу інформацію."
+          },
+          {
+            "type": "choice",
+            "question": "When you choose a flat, you should ___ the distance to work.",
+            "options": [
+              "take part in",
+              "take into account",
+              "take a view"
+            ],
+            "answer": 1,
+            "explanation": "**Take into account** — враховувати щось, коли ухвалюєш рішення."
+          },
+          {
+            "type": "choice",
+            "question": "Over a thousand people ___ the charity run last Sunday.",
+            "options": [
+              "took a closer look at",
+              "took notes",
+              "took part in"
+            ],
+            "answer": 2,
+            "explanation": "**Take part in** — брати участь у події."
+          },
+          {
+            "type": "choice",
+            "question": "Something is wrong with my bike. Can you ___ it?",
+            "options": [
+              "take a closer look at",
+              "take part in",
+              "take the opportunity"
+            ],
+            "answer": 0,
+            "explanation": "**Take a closer look at** — уважно оглянути щось."
+          },
+          {
+            "type": "choice",
+            "question": "You can't ignore your homework. You need to ___.",
+            "options": [
+              "take it into part",
+              "take it seriously",
+              "take it a closer look"
+            ],
+            "answer": 1,
+            "explanation": "**Take something seriously** — серйозно ставитися до чогось."
+          },
+          {
+            "type": "choice",
+            "question": "I'm so nervous — I'm ___ my final English test tomorrow.",
+            "options": [
+              "making",
+              "doing",
+              "taking"
+            ],
+            "answer": 2,
+            "explanation": "Тест англійською «беруть»: **take** a test."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "Please take the ___ to read the instructions carefully.",
+            "answers": [
+              "time"
+            ],
+            "explanation": "**Take the time to do something** — не поспішати, приділити справі достатньо часу."
+          },
+          {
+            "type": "input",
+            "question": "Climate change is a serious problem, and we must take it ___.",
+            "answers": [
+              "seriously"
+            ],
+            "explanation": "**Take something seriously** — серйозно ставитися до чогось."
+          },
+          {
+            "type": "input",
+            "question": "The manager will take a view ___ your idea tomorrow.",
+            "answers": [
+              "on"
+            ],
+            "explanation": "**Take a view on something** — скласти думку щодо чогось. Прийменник **on**."
+          },
+          {
+            "type": "input",
+            "question": "When the famous writer visited our school, I took the ___ to ask him a question.",
+            "answers": [
+              "opportunity",
+              "chance"
+            ],
+            "explanation": "**Take the opportunity to do something** — скористатися нагодою."
+          },
+          {
+            "type": "input",
+            "question": "Our school will take ___ in the city football tournament.",
+            "answers": [
+              "part"
+            ],
+            "explanation": "**Take part in** — брати участь."
+          },
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
+            "type": "input",
+            "question": "Ivan is nervous because he ___ (take) a maths test tomorrow.",
+            "answers": [
+              "is taking",
+              "'s taking",
+              "will take",
+              "is going to take",
+              "'s going to take",
+              "he is taking",
+              "he's taking",
+              "he will take",
+              "he'll take",
+              "he is going to take",
+              "he's going to take"
+            ],
+            "explanation": "Запланована дія на завтра — найкраще Present Continuous **is taking**. Підходить і will take / is going to take."
+          },
+          {
+            "type": "heading",
+            "text": "Match the halves"
+          },
+          {
+            "type": "choice",
+            "question": "Before I decide, I need to take a view…",
+            "options": [
+              "…on all the options.",
+              "…at all the options.",
+              "…in all the options."
+            ],
+            "answer": 0,
+            "explanation": "**Take a view on** something — прийменник **on**."
+          },
+          {
+            "type": "choice",
+            "question": "Next time, take the time…",
+            "options": [
+              "…for check your spelling.",
+              "…to check your spelling.",
+              "…check your spelling."
+            ],
+            "answer": 1,
+            "explanation": "**Take the time to do** something — після time іде **to + дієслово**."
+          },
+          {
+            "type": "choice",
+            "question": "In Paris, I took the opportunity…",
+            "options": [
+              "…for visit the Louvre.",
+              "…visit the Louvre.",
+              "…to visit the Louvre."
+            ],
+            "answer": 2,
+            "explanation": "**Take the opportunity to do** something — після opportunity іде **to + дієслово**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "She didn't want to take part on the concert.",
+              "She didn't want to take part in the concert.",
+              "She didn't want to take part at the concert."
+            ],
+            "answer": 1,
+            "explanation": "Правильний прийменник — **in**: take part **in** something."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "We must take his age at account.",
+              "We must take his age in account.",
+              "We must take his age into account."
+            ],
+            "answer": 2,
+            "explanation": "Правильно — take something **into** account."
+          },
+          {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
+            "type": "input",
+            "question": "We made a test in history yesterday.",
+            "answers": [
+              "We took a test in history yesterday",
+              "We took a history test yesterday"
+            ],
+            "explanation": "Тест англійською **take**: We **took** a test."
+          },
+          {
+            "type": "input",
+            "question": "Please take at account that I'm new here.",
+            "answers": [
+              "Please take into account that I'm new here",
+              "Please take into account that I am new here"
+            ],
+            "explanation": "Правильно — take **into** account."
+          },
+          {
+            "type": "heading",
+            "text": "Translate into English"
+          },
+          {
+            "type": "input",
+            "question": "Я беру участь у конкурсі.",
+            "answers": [
+              "I take part in the competition",
+              "I'm taking part in the competition",
+              "I am taking part in the competition",
+              "I take part in the contest",
+              "I'm taking part in the contest",
+              "I am taking part in the contest"
+            ],
+            "explanation": "**Take part in** — брати участь у чомусь."
+          },
+          {
+            "type": "input",
+            "question": "Не сприймай це надто серйозно.",
+            "answers": [
+              "Don't take it too seriously",
+              "Do not take it too seriously"
+            ],
+            "explanation": "**Take something too seriously** — сприймати надто серйозно."
+          },
+          {
+            "type": "input",
+            "question": "Я завжди роблю нотатки на уроках.",
+            "answers": [
+              "I always take notes in class",
+              "I always take notes in lessons",
+              "I always take notes during lessons",
+              "I always take notes during class",
+              "I always take notes at lessons"
+            ],
+            "explanation": "**Take notes** — робити нотатки."
+          },
+          {
+            "type": "input",
+            "question": "Давай уважніше подивимося на цю карту.",
+            "answers": [
+              "Let's take a closer look at this map",
+              "let us take a closer look at this map"
+            ],
+            "explanation": "**Take a closer look at** — уважніше придивитися."
+          },
+          {
+            "type": "input",
+            "question": "Він складає тест у п'ятницю.",
+            "answers": [
+              "He is taking a test on Friday",
+              "He will take a test on Friday",
+              "He is going to take a test on Friday",
+              "He takes a test on Friday",
+              "he's taking a test on friday",
+              "he's going to take a test on friday"
+            ],
+            "explanation": "Тест англійською «беруть»: **take** a test. Запланована дія — найкраще Present Continuous."
+          },
+          {
+            "type": "input",
+            "question": "Не поспішай і прочитай інструкцію. (take the time to)",
+            "answers": [
+              "Take the time to read the instructions",
+              "Take the time to read the instruction"
+            ],
+            "explanation": "**Take the time to do something** — не поспішати, приділити час."
+          },
+          {
+            "type": "input",
+            "question": "Вона серйозно ставиться до навчання.",
+            "answers": [
+              "She takes her studies seriously",
+              "She takes studying seriously",
+              "She takes her education seriously"
+            ],
+            "explanation": "**Take something seriously** — серйозно ставитися."
+          },
+          {
+            "type": "input",
+            "question": "Ми врахуємо твою думку. (фраза з take)",
+            "answers": [
+              "We will take your opinion into account",
+              "We will take into account your opinion",
+              "we'll take your opinion into account",
+              "we'll take into account your opinion"
+            ],
+            "explanation": "**Take something into account** — урахувати."
+          },
+          {
+            "type": "input",
+            "question": "Я скористався нагодою поговорити з ним. (take the opportunity)",
+            "answers": [
+              "I took the opportunity to talk to him",
+              "I took the opportunity to speak to him",
+              "I took the opportunity to talk with him",
+              "I took the opportunity to speak with him"
+            ],
+            "explanation": "**Take the opportunity to do something** — скористатися нагодою."
+          },
+          {
+            "type": "input",
+            "question": "Наш клас брав участь у концерті.",
+            "answers": [
+              "Our class took part in the concert",
+              "Our class took part in a concert"
+            ],
+            "explanation": "**Take part in** — брати участь."
+          },
+          {
+            "type": "input",
+            "question": "Комітет складе думку щодо цього плану наступного тижня. (take a view on)",
+            "answers": [
+              "The committee will take a view on this plan next week",
+              "Next week the committee will take a view on this plan"
+            ],
+            "explanation": "**Take a view on** — скласти думку щодо чогось."
+          },
+          {
+            "type": "input",
+            "question": "Не сприймай його слова надто серйозно.",
+            "answers": [
+              "Don't take his words too seriously",
+              "do not take his words too seriously"
+            ],
+            "explanation": "**Take something too seriously** — сприймати надто серйозно."
+          },
+          {
+            "type": "input",
+            "question": "Візьми до уваги погоду.",
+            "answers": [
+              "Take the weather into account",
+              "Take into account the weather"
+            ],
+            "explanation": "**Take something into account** — брати до уваги."
+          },
+          {
+            "type": "input",
+            "question": "Ти хочеш взяти участь у конкурсі?",
+            "answers": [
+              "Do you want to take part in the competition",
+              "Do you want to take part in the contest",
+              "Would you like to take part in the competition",
+              "Would you like to take part in the contest"
+            ],
+            "explanation": "**Take part in** — брати участь у чомусь."
+          },
+          {
+            "type": "input",
+            "question": "Студенти складають тест щороку.",
+            "answers": [
+              "Students take a test every year",
+              "The students take a test every year"
+            ],
+            "explanation": "Регулярна дія — Present Simple: students **take** a test."
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "title": "Travel & free time",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Travel & free time\nФрази з **take** про подорожі, відпочинок і плани.\n\n**1\\. <abbr title=\"взяти відпустку, відпочити від роботи\">Take some time off (work)</abbr>** — to stop working for a period of time, usually to rest, travel or recover.\nI'm going to <b>take some time off work</b> in August.\nAfter the busy season, he <b>took some time off</b> to visit his family.\n\n**2\\. <abbr title=\"поїхати в подорож\">Take a trip</abbr>** — to travel somewhere, usually for pleasure or business.\nNext spring we're <b>taking a trip</b> to Lviv.\nMy dad often <b>takes</b> business <b>trips</b> to Warsaw.\n\n**3\\. <abbr title=\"захоплювати подих\">Take someone's breath away</abbr>** — to be so beautiful or impressive that it makes you gasp.\nThe view from the mountain <b>took my breath away</b>.\nHer dance <b>took everyone's breath away</b>.\n\n**4\\. <abbr title=\"прогулятися\">Take a walk</abbr>** — to go for a short walk, especially to relax or explore a place.\nLet's <b>take a walk</b> around the lake after lunch.\nEvery evening my grandparents <b>take a walk</b> in the park.\n\n**5\\. <abbr title=\"приділити хвилинку\">Take a moment (to do something)</abbr>** — to spend a short time doing something meaningful or necessary.\nPlease <b>take a moment to</b> fill in this form.\nShe <b>took a moment to</b> thank everyone who had helped her.\n\n**6\\. <abbr title=\"сфотографувати\">Take a picture (of something / someone)</abbr>** — to capture an image with a camera or phone.\nCould you <b>take a picture of</b> us next to the castle?\nHe <b>takes pictures of</b> every sunset.\n\n> 📌 Кажемо **take** a picture / a photo, а не ~~make~~ a picture.\n\n**7\\. <abbr title=\"зробити перерву\">Take a break</abbr>** — to stop working or doing something for a short time to rest.\nWe've been studying for two hours — let's <b>take a break</b>.\nThe driver <b>took a break</b> at a petrol station.\n\n**8\\. <abbr title=\"зробити крок назад, подивитися збоку\">Take a step back</abbr>** — to stop and think calmly about a situation before you decide or act emotionally.\nWhen you argue with someone, <b>take a step back</b> and breathe.\nThe team <b>took a step back</b> to look at the problem again.\n\n**9\\. <abbr title=\"оцінити ситуацію, підбити підсумки\">Take stock of something</abbr>** — to think carefully about what you have done and what to do next.\nAt the end of the term, <b>take stock of</b> what you've learned.\nAfter the move, we <b>took stock of</b> our money and made a new budget.\n\n**10\\. <abbr title=\"рухатися крок за кроком\">Take things one step at a time</abbr>** — to deal with something slowly and carefully, without rushing.\nMoving to a new country is hard — <b>take things one step at a time</b>.\nAfter the operation, the doctor told him to <b>take things one step at a time</b>."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "Can you ___ of me in front of the fountain?",
+            "options": [
+              "take a picture",
+              "make a picture",
+              "do a picture"
+            ],
+            "answer": 0,
+            "explanation": "Фотографуємо англійською з **take**: take a picture / a photo."
+          },
+          {
+            "type": "choice",
+            "question": "The sunset over the sea ___. It was amazing!",
+            "options": [
+              "took a step back",
+              "took my breath away",
+              "took a moment"
+            ],
+            "answer": 1,
+            "explanation": "**Take someone's breath away** — так вразити, що аж перехоплює подих."
+          },
+          {
+            "type": "choice",
+            "question": "You've been working on your laptop for five hours. You should ___.",
+            "options": [
+              "take a trip",
+              "take stock",
+              "take a break"
+            ],
+            "answer": 2,
+            "explanation": "**Take a break** — зробити коротку перерву, щоб відпочити."
+          },
+          {
+            "type": "choice",
+            "question": "Your friend is panicking because she has too many tasks. You say: «Don't panic. ___»",
+            "options": [
+              "Take things one step at a time.",
+              "Take a picture.",
+              "Take some time off work."
+            ],
+            "answer": 0,
+            "explanation": "**Take things one step at a time** — робити все поступово, не поспішаючи."
+          },
+          {
+            "type": "choice",
+            "question": "The music at the concert was so beautiful that it ___.",
+            "options": [
+              "took my breath away",
+              "took a break",
+              "took stock"
+            ],
+            "answer": 0,
+            "explanation": "**Take someone's breath away** — дуже вразити."
+          },
+          {
+            "type": "choice",
+            "question": "I haven't had a holiday for a year. I really need to ___.",
+            "options": [
+              "take a picture",
+              "take some time off work",
+              "take stock of"
+            ],
+            "answer": 1,
+            "explanation": "**Take some time off work** — взяти відпустку."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "We decided to take a ___ to the Carpathians last weekend.",
+            "answers": [
+              "trip"
+            ],
+            "explanation": "**Take a trip** — поїхати кудись у подорож."
+          },
+          {
+            "type": "input",
+            "question": "Before you answer, take a ___ to think.",
+            "answers": [
+              "moment",
+              "minute",
+              "second"
+            ],
+            "explanation": "**Take a moment to do something** — приділити хвилинку чомусь."
+          },
+          {
+            "type": "input",
+            "question": "At the end of the year, it's useful to take ___ of what you've achieved.",
+            "answers": [
+              "stock"
+            ],
+            "explanation": "**Take stock of something** — оцінити, що вже зроблено і що робити далі."
+          },
+          {
+            "type": "input",
+            "question": "You look exhausted. Why don't you take some time ___ work?",
+            "answers": [
+              "off"
+            ],
+            "explanation": "**Take some time off work** — узяти відпустку чи відгул."
+          },
+          {
+            "type": "input",
+            "question": "Could you take a ___ of us with the lake behind?",
+            "answers": [
+              "picture",
+              "photo"
+            ],
+            "explanation": "**Take a picture / a photo of** someone — сфотографувати."
+          },
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
+            "type": "input",
+            "question": "Yesterday we ___ (take) a walk along the river.",
+            "answers": [
+              "took",
+              "We took"
+            ],
+            "explanation": "**Yesterday** — маркер Past Simple: **took**."
+          },
+          {
+            "type": "input",
+            "question": "Look at these photos! I ___ (take) more than a hundred pictures this week.",
+            "answers": [
+              "have taken",
+              "'ve taken",
+              "I have taken",
+              "I've taken"
+            ],
+            "explanation": "**This week** ще не закінчився, і є результат (фото), тож Present Perfect: **have taken**."
+          },
+          {
+            "type": "heading",
+            "text": "Match the halves"
+          },
+          {
+            "type": "choice",
+            "question": "Every Sunday we take…",
+            "options": [
+              "…a step back in the park.",
+              "…stock in the park.",
+              "…a walk in the park."
+            ],
+            "answer": 2,
+            "explanation": "**Take a walk** — прогулятися."
+          },
+          {
+            "type": "choice",
+            "question": "This decision is important, so take a moment…",
+            "options": [
+              "…to think about it.",
+              "…for think about it.",
+              "…thinking about it."
+            ],
+            "answer": 0,
+            "explanation": "**Take a moment to do** something — після moment іде **to + дієслово**."
+          },
+          {
+            "type": "choice",
+            "question": "You've done a lot this year. Now take stock…",
+            "options": [
+              "…on your achievements.",
+              "…of your achievements.",
+              "…in your achievements."
+            ],
+            "answer": 1,
+            "explanation": "**Take stock of** something — прийменник **of**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "When we argue, I try to take a back step and calm down.",
+              "When we argue, I try to take a step back and calm down.",
+              "When we argue, I try to take step back and calm down."
+            ],
+            "answer": 1,
+            "explanation": "Стала фраза — take **a step back**: з артиклем a і саме в такому порядку слів."
+          },
+          {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
+            "type": "input",
+            "question": "I made a lot of pictures on holiday.",
+            "answers": [
+              "I took a lot of pictures on holiday",
+              "I took a lot of photos on holiday"
+            ],
+            "explanation": "Фотографуємо з **take**: I **took** a lot of pictures."
+          },
+          {
+            "type": "input",
+            "question": "Let's make a break and have some tea.",
+            "answers": [
+              "Let's take a break and have some tea",
+              "Let us take a break and have some tea"
+            ],
+            "explanation": "Перерву «беруть»: **take** a break."
+          },
+          {
+            "type": "heading",
+            "text": "Translate into English"
+          },
+          {
+            "type": "input",
+            "question": "Зробімо перерву.",
+            "answers": [
+              "Let's take a break",
+              "Let us take a break"
+            ],
+            "explanation": "**Take a break** — зробити перерву."
+          },
+          {
+            "type": "input",
+            "question": "Ходімо прогуляємося. (фраза з take)",
+            "answers": [
+              "Let's take a walk",
+              "Let us take a walk"
+            ],
+            "explanation": "**Take a walk** — прогулятися."
+          },
+          {
+            "type": "input",
+            "question": "Наступного літа ми поїдемо в подорож до Італії.",
+            "answers": [
+              "Next summer we will take a trip to Italy",
+              "We will take a trip to Italy next summer",
+              "Next summer we are going to take a trip to Italy",
+              "We are going to take a trip to Italy next summer",
+              "Next summer we are taking a trip to Italy",
+              "We are taking a trip to Italy next summer",
+              "next summer we'll take a trip to italy",
+              "we'll take a trip to italy next summer",
+              "next summer we're going to take a trip to italy",
+              "we're going to take a trip to italy next summer",
+              "next summer we're taking a trip to italy",
+              "we're taking a trip to italy next summer"
+            ],
+            "explanation": "**Take a trip** — поїхати в подорож."
+          },
+          {
+            "type": "input",
+            "question": "Цей краєвид захоплює подих. (фраза з take)",
+            "answers": [
+              "This view takes my breath away",
+              "This view takes your breath away",
+              "This landscape takes my breath away",
+              "This landscape takes your breath away"
+            ],
+            "explanation": "**Take someone's breath away** — захоплювати подих."
+          },
+          {
+            "type": "input",
+            "question": "Сфотографуй нас, будь ласка.",
+            "answers": [
+              "Please take a picture of us",
+              "Take a picture of us please",
+              "Take a picture of us, please",
+              "Please take a photo of us",
+              "Take a photo of us please",
+              "Take a photo of us, please"
+            ],
+            "explanation": "**Take a picture of** someone — сфотографувати."
+          },
+          {
+            "type": "input",
+            "question": "Я беру відпустку в серпні. (take some time off work)",
+            "answers": [
+              "I'm taking some time off work in August",
+              "I will take some time off work in August",
+              "I'm going to take some time off work in August",
+              "I take some time off work in August",
+              "i am taking some time off work in august",
+              "i'll take some time off work in august",
+              "i am going to take some time off work in august"
+            ],
+            "explanation": "**Take some time off work** — узяти відпустку."
+          },
+          {
+            "type": "input",
+            "question": "Приділи хвилинку, щоб подумати.",
+            "answers": [
+              "Take a moment to think"
+            ],
+            "explanation": "**Take a moment to do something** — приділити хвилинку."
+          },
+          {
+            "type": "input",
+            "question": "Давай зробимо крок назад і подумаємо.",
+            "answers": [
+              "Let's take a step back and think",
+              "let us take a step back and think"
+            ],
+            "explanation": "**Take a step back** — зупинитися й подумати спокійно."
+          },
+          {
+            "type": "input",
+            "question": "Наприкінці року я підбиваю підсумки. (take stock)",
+            "answers": [
+              "At the end of the year I take stock",
+              "At the end of the year, I take stock",
+              "I take stock at the end of the year"
+            ],
+            "explanation": "**Take stock (of something)** — оцінити, підбити підсумки."
+          },
+          {
+            "type": "input",
+            "question": "Рухайся крок за кроком. (фраза з take)",
+            "answers": [
+              "Take things one step at a time",
+              "Take it one step at a time"
+            ],
+            "explanation": "**Take things one step at a time** — робити все поступово."
+          },
+          {
+            "type": "input",
+            "question": "Ми прогулялися вздовж річки. (фраза з take)",
+            "answers": [
+              "We took a walk along the river"
+            ],
+            "explanation": "**Take a walk** — прогулятися."
+          },
+          {
+            "type": "input",
+            "question": "Тобі варто зробити перерву.",
+            "answers": [
+              "You should take a break",
+              "You need to take a break",
+              "You ought to take a break"
+            ],
+            "explanation": "**Take a break** — зробити перерву."
+          },
+          {
+            "type": "input",
+            "question": "Вона сфотографувала захід сонця.",
+            "answers": [
+              "She took a picture of the sunset",
+              "She took a photo of the sunset"
+            ],
+            "explanation": "**Take a picture of** something — сфотографувати."
+          },
+          {
+            "type": "input",
+            "question": "Мій тато часто їздить у відрядження. (take a business trip)",
+            "answers": [
+              "My dad often takes business trips",
+              "My father often takes business trips",
+              "My dad often takes a business trip",
+              "My father often takes a business trip"
+            ],
+            "explanation": "**Take a (business) trip** — поїхати в подорож чи відрядження."
+          },
+          {
+            "type": "input",
+            "question": "Після обіду ми зробили перерву.",
+            "answers": [
+              "After lunch we took a break",
+              "After lunch, we took a break",
+              "We took a break after lunch"
+            ],
+            "explanation": "**Take a break** — зробити перерву; минулий час — **took**."
+          }
+        ]
+      },
+      {
+        "id": "health",
+        "title": "Health",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Health\nФрази з **take** про здоров'я й турботу про себе.\n\n**1\\. <abbr title=\"піклуватися, доглядати\">Take care of someone / something</abbr>** — to look after someone or something.\nWho <b>takes care of</b> your cat when you travel?\nYou should <b>take</b> better <b>care of</b> your teeth.\n\n> 📌 «**Take care!**» — дружнє «Бережи себе!» на прощання.\n\n**2\\. <abbr title=\"сприймати як належне\">Take something for granted</abbr>** — not to value something because you think it will always be there.\nWe often <b>take</b> clean water <b>for granted</b>.\nAs a teenager, I <b>took</b> my mum's cooking <b>for granted</b>.\n\n**3\\. <abbr title=\"негативно позначатися на\">Take a toll on something</abbr>** — to have a bad effect on something over time.\nNight shifts <b>took a toll on</b> his sleep.\nToo much screen time can <b>take a toll on</b> your eyes.\n\n**4\\. <abbr title=\"приймати вітаміни\">Take a vitamin</abbr>** — to swallow vitamins or supplements to stay healthy.\nShe <b>takes a vitamin</b> with her breakfast.\nIn winter I <b>take vitamin D</b> every morning.\n\n> 📌 З назвою вітаміну артикль не потрібен: take **vitamin D**, take **vitamin C**.\n\n**5\\. <abbr title=\"випити таблетку\">Take a pill</abbr>** — to swallow medicine for health reasons.\n<b>Take</b> one <b>pill</b> after each meal.\nHe forgot to <b>take</b> his <b>pill</b> this morning.\n\n> 📌 Українською таблетку «п'ємо», а англійською — **take** a pill, не ~~drink~~ a pill.\n\n**6\\. <abbr title=\"подрімати\">Take a nap</abbr>** — to sleep for a short time during the day.\nMy grandpa <b>takes a nap</b> after lunch every day.\nShh! The baby <b>is taking a nap</b>.\n\n**7\\. <abbr title=\"взяти день відпочинку\">Take a rest day</abbr>** — to have a day off from work or exercise to rest.\nRunners usually <b>take a rest day</b> after a long race.\nI'm so tired — I'll <b>take a rest day</b> tomorrow.\n\n**8\\. <abbr title=\"виміряти температуру\">Take someone's temperature</abbr>** — to measure someone's body temperature with a thermometer.\nYou look ill. Let me <b>take your temperature</b>.\nThe nurse <b>took the girl's temperature</b>.\n\n**9\\. <abbr title=\"вжити заходів\">Take measures (to do something)</abbr>** — to do things to protect or improve a situation.\nThe town <b>took measures to</b> protect the houses from floods.\nWe need to <b>take measures</b> before the problem gets worse.\n\n**10\\. <abbr title=\"скористатися\">Take advantage of something</abbr>** — to use an opportunity or resource for your benefit.\n<b>Take advantage of</b> the sunny weather and go outside.\nStudents can <b>take advantage of</b> the free library."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "If you have a headache, ___ and drink some water.",
+            "options": [
+              "take a toll",
+              "take a nap on",
+              "take a pill"
+            ],
+            "answer": 2,
+            "explanation": "**Take a pill** — випити таблетку."
+          },
+          {
+            "type": "choice",
+            "question": "Working twelve hours a day will ___ your health.",
+            "options": [
+              "take a toll on",
+              "take care of",
+              "take advantage of"
+            ],
+            "answer": 0,
+            "explanation": "**Take a toll on something** — з часом шкодити чомусь."
+          },
+          {
+            "type": "choice",
+            "question": "The hotel had a free gym, and we ___ it every day.",
+            "options": [
+              "took care of",
+              "took advantage of",
+              "took for granted"
+            ],
+            "answer": 1,
+            "explanation": "**Take advantage of** — скористатися нагодою чи ресурсом собі на користь."
+          },
+          {
+            "type": "choice",
+            "question": "My son feels hot. I'm going to ___.",
+            "options": [
+              "take his breath away",
+              "take a rest day",
+              "take his temperature"
+            ],
+            "answer": 2,
+            "explanation": "**Take someone's temperature** — виміряти комусь температуру."
+          },
+          {
+            "type": "choice",
+            "question": "Many people only understand how important their health is when they lose it. Before that, they ___.",
+            "options": [
+              "take care of it",
+              "take a toll on it",
+              "take it for granted"
+            ],
+            "answer": 2,
+            "explanation": "**Take something for granted** — не цінувати, бо здається, що так буде завжди."
+          },
+          {
+            "type": "choice",
+            "question": "Our coach says we should ___ once a week so our muscles can recover.",
+            "options": [
+              "take a rest day",
+              "take a pill",
+              "take our temperature"
+            ],
+            "answer": 0,
+            "explanation": "**Take a rest day** — день без тренувань, щоб відновитися."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "Don't take your health for ___ — exercise and eat well.",
+            "answers": [
+              "granted"
+            ],
+            "explanation": "**Take something for granted** — не цінувати, бо здається, що воно буде завжди."
+          },
+          {
+            "type": "input",
+            "question": "Who will take ___ of your plants while you're on holiday?",
+            "answers": [
+              "care"
+            ],
+            "explanation": "**Take care of** — доглядати, піклуватися."
+          },
+          {
+            "type": "input",
+            "question": "I didn't sleep well last night, so I'll take a ___ after lunch.",
+            "answers": [
+              "nap"
+            ],
+            "explanation": "**Take a nap** — коротко поспати вдень."
+          },
+          {
+            "type": "input",
+            "question": "The government must take ___ to stop the flu from spreading.",
+            "answers": [
+              "measures",
+              "steps"
+            ],
+            "explanation": "**Take measures to do something** — вжити заходів. Синонім — **take steps**."
+          },
+          {
+            "type": "input",
+            "question": "The bad news took a ___ on her mood.",
+            "answers": [
+              "toll"
+            ],
+            "explanation": "**Take a toll on** something — погано вплинути."
+          },
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
+            "type": "input",
+            "question": "My grandma ___ (take) vitamin D every morning.",
+            "answers": [
+              "takes",
+              "My grandma takes"
+            ],
+            "explanation": "**Every morning** — звичка, Present Simple; she → **takes**."
+          },
+          {
+            "type": "input",
+            "question": "Stress ___ (already/take) a toll on her sleep.",
+            "answers": [
+              "has already taken",
+              "'s already taken",
+              "Stress has already taken"
+            ],
+            "explanation": "**Already** — маркер Present Perfect: has + **taken**."
+          },
+          {
+            "type": "heading",
+            "text": "Match the halves"
+          },
+          {
+            "type": "choice",
+            "question": "The nurse took…",
+            "options": [
+              "…the patient's toll.",
+              "…the patient's temperature.",
+              "…the patient for advantage."
+            ],
+            "answer": 1,
+            "explanation": "**Take someone's temperature** — виміряти температуру."
+          },
+          {
+            "type": "choice",
+            "question": "We must take measures…",
+            "options": [
+              "…for protect the forest.",
+              "…protecting the forest.",
+              "…to protect the forest."
+            ],
+            "answer": 2,
+            "explanation": "**Take measures to do** something — після measures іде **to + дієслово**."
+          },
+          {
+            "type": "choice",
+            "question": "You should take advantage…",
+            "options": [
+              "…of the free swimming pool.",
+              "…on the free swimming pool.",
+              "…from the free swimming pool."
+            ],
+            "answer": 0,
+            "explanation": "**Take advantage of** something — прийменник **of**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "You should take this pill after dinner.",
+              "You should drink this pill after dinner.",
+              "You should eat this pill after dinner."
+            ],
+            "answer": 0,
+            "explanation": "Ліки англійською «беремо»: **take** a pill."
+          },
+          {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
+            "type": "input",
+            "question": "I drink a pill when I have a headache.",
+            "answers": [
+              "I take a pill when I have a headache"
+            ],
+            "explanation": "Таблетки англійською **take**, а не drink."
+          },
+          {
+            "type": "input",
+            "question": "Stress took a toll at his health.",
+            "answers": [
+              "Stress took a toll on his health"
+            ],
+            "explanation": "Правильно — take a toll **on** something."
+          },
+          {
+            "type": "heading",
+            "text": "Translate into English"
+          },
+          {
+            "type": "input",
+            "question": "Я подрімаю після обіду.",
+            "answers": [
+              "I'll take a nap after lunch",
+              "I will take a nap after lunch",
+              "I'm going to take a nap after lunch",
+              "I am going to take a nap after lunch"
+            ],
+            "explanation": "**Take a nap** — подрімати."
+          },
+          {
+            "type": "input",
+            "question": "Дозволь мені виміряти тобі температуру.",
+            "answers": [
+              "Let me take your temperature"
+            ],
+            "explanation": "**Take someone's temperature** — виміряти комусь температуру."
+          },
+          {
+            "type": "input",
+            "question": "Хто доглядає за твоїм собакою?",
+            "answers": [
+              "Who takes care of your dog",
+              "Who is taking care of your dog",
+              "who's taking care of your dog"
+            ],
+            "explanation": "**Take care of** — доглядати, піклуватися."
+          },
+          {
+            "type": "input",
+            "question": "Ми часто сприймаємо родину як належне.",
+            "answers": [
+              "We often take our family for granted",
+              "We often take family for granted"
+            ],
+            "explanation": "**Take something for granted** — сприймати як належне."
+          },
+          {
+            "type": "input",
+            "question": "Стрес шкодить моєму сну. (take a toll on)",
+            "answers": [
+              "Stress takes a toll on my sleep",
+              "Stress is taking a toll on my sleep",
+              "Stress has taken a toll on my sleep"
+            ],
+            "explanation": "**Take a toll on** — негативно позначатися."
+          },
+          {
+            "type": "input",
+            "question": "Я щоранку приймаю вітамін D.",
+            "answers": [
+              "I take vitamin D every morning",
+              "Every morning I take vitamin D"
+            ],
+            "explanation": "З назвою вітаміну артикль не потрібен: take **vitamin D**."
+          },
+          {
+            "type": "input",
+            "question": "Випий таблетку перед сном.",
+            "answers": [
+              "Take a pill before bed",
+              "Take a pill before going to bed",
+              "Take a pill before you go to bed",
+              "Take a pill before sleep",
+              "Take a pill before bedtime"
+            ],
+            "explanation": "Таблетку англійською «беруть»: **take** a pill."
+          },
+          {
+            "type": "input",
+            "question": "Дитина зараз спить. (take a nap)",
+            "answers": [
+              "The baby is taking a nap now",
+              "The baby is taking a nap right now",
+              "The child is taking a nap now",
+              "The child is taking a nap right now"
+            ],
+            "explanation": "**Take a nap** — подрімати вдень. Зараз — Present Continuous."
+          },
+          {
+            "type": "input",
+            "question": "Завтра я візьму день відпочинку.",
+            "answers": [
+              "Tomorrow I will take a rest day",
+              "I will take a rest day tomorrow",
+              "Tomorrow I'm going to take a rest day",
+              "I'm going to take a rest day tomorrow",
+              "Tomorrow I'm taking a rest day",
+              "I'm taking a rest day tomorrow",
+              "tomorrow i'll take a rest day",
+              "i'll take a rest day tomorrow",
+              "tomorrow i am going to take a rest day",
+              "i am going to take a rest day tomorrow",
+              "tomorrow i am taking a rest day",
+              "i am taking a rest day tomorrow"
+            ],
+            "explanation": "**Take a rest day** — узяти день відпочинку."
+          },
+          {
+            "type": "input",
+            "question": "Медсестра виміряла йому температуру.",
+            "answers": [
+              "The nurse took his temperature"
+            ],
+            "explanation": "**Take someone's temperature** — виміряти температуру."
+          },
+          {
+            "type": "input",
+            "question": "Місто вжило заходів проти повеней. (take measures)",
+            "answers": [
+              "The city took measures against floods",
+              "The town took measures against floods",
+              "The city took measures against flooding",
+              "The town took measures against flooding",
+              "The city has taken measures against floods",
+              "The town has taken measures against floods"
+            ],
+            "explanation": "**Take measures** — вжити заходів."
+          },
+          {
+            "type": "input",
+            "question": "Скористайся гарною погодою. (фраза з take)",
+            "answers": [
+              "Take advantage of the good weather",
+              "Take advantage of the nice weather",
+              "Take advantage of the fine weather"
+            ],
+            "explanation": "**Take advantage of** — скористатися чимось."
+          },
+          {
+            "type": "input",
+            "question": "Бережи своє здоров'я. (take care of)",
+            "answers": [
+              "Take care of your health"
+            ],
+            "explanation": "**Take care of** — піклуватися."
+          },
+          {
+            "type": "input",
+            "question": "Не сприймай друзів як належне.",
+            "answers": [
+              "Don't take your friends for granted",
+              "Don't take friends for granted",
+              "do not take your friends for granted",
+              "do not take friends for granted"
+            ],
+            "explanation": "**Take someone for granted** — не цінувати когось."
+          },
+          {
+            "type": "input",
+            "question": "Нічні зміни шкодять його здоров'ю. (take a toll on)",
+            "answers": [
+              "Night shifts take a toll on his health",
+              "Night shifts are taking a toll on his health",
+              "Night shifts have taken a toll on his health"
+            ],
+            "explanation": "**Take a toll on** — з часом шкодити."
+          }
+        ]
+      }
+    ],
+    "shared": {
+      "title": "Усі фрази разом",
+      "theory": [
+        {
+          "type": "theory",
+          "markdown": "## Take: форми дієслова\nTake — неправильне дієслово: <b>take – took – taken</b>.\nI usually <b>take</b> notes in class.\nYesterday I <b>took</b> a lot of notes.\nI <b>have taken</b> notes all day.\n\n> 📌 Форми ~~taked~~ не існує: минулий час — **took**, третя форма — **taken**."
+        },
+        {
+          "type": "theory",
+          "markdown": "## Фрази з прийменниками\n| Прийменник | Фрази |\n|---|---|\n| **of** | take charge of, take control of, take care of, take advantage of, take stock of, take a picture of |\n| **for** | take responsibility for, take credit for, take something for granted |\n| **in** | take part in, take pride in, take pleasure in, take comfort in, take an interest in |\n| **at** | take offence at, take a closer look at |\n| **on** | take a position on, take a view on, take a toll on |\n| **into** | take something into account |\n| **by** | take someone by surprise |"
+        },
+        {
+          "type": "theory",
+          "markdown": "## Типові помилки\n#### 1. Make замість take\nФотографуємо, складаємо тест і робимо перерву з **take**.<br>❌ Can you make a picture of us?<br>✅ Can you <b>take a picture</b> of us?\n\n#### 2. Не той прийменник\n❌ She took offence on my words.<br>✅ She <b>took offence at</b> my words.<br>❌ He took part on the game.<br>✅ He <b>took part in</b> the game.\n\n#### 3. Taked замість took / taken\n❌ We've taked steps to fix it.<br>✅ We've <b>taken</b> steps to fix it.\n\n#### 4. Артикль перед назвою вітаміну\n❌ I take a vitamin D every day.<br>✅ I <b>take vitamin D</b> every day."
+        }
+      ],
+      "practice": [
+        {
+          "type": "heading",
+          "text": "Choose the correct answer"
+        },
+        {
+          "type": "choice",
+          "question": "The joke was harmless, but he ___ and left the room.",
+          "options": [
+            "took pride",
+            "took offence",
+            "took charge"
+          ],
+          "answer": 1,
+          "explanation": "**Take offence** — образитися."
+        },
+        {
+          "type": "choice",
+          "question": "We need someone active to ___ the school fair.",
+          "options": [
+            "take a back seat",
+            "take for granted",
+            "take charge of"
+          ],
+          "answer": 2,
+          "explanation": "**Take charge of** — очолити, організувати."
+        },
+        {
+          "type": "choice",
+          "question": "When you plan a picnic, always ___ the weather forecast.",
+          "options": [
+            "take into account",
+            "take part in",
+            "take a toll on"
+          ],
+          "answer": 0,
+          "explanation": "**Take into account** — враховувати."
+        },
+        {
+          "type": "choice",
+          "question": "The test results ___. I thought I had failed!",
+          "options": [
+            "took my word for it",
+            "took me by surprise",
+            "took me a break"
+          ],
+          "answer": 1,
+          "explanation": "**Take someone by surprise** — бути несподіванкою для когось."
+        },
+        {
+          "type": "choice",
+          "question": "She ___ helping homeless animals — it makes her happy.",
+          "options": [
+            "takes a toll on",
+            "takes pleasure in",
+            "takes part on"
+          ],
+          "answer": 1,
+          "explanation": "**Take pleasure in** — отримувати задоволення від чогось."
+        },
+        {
+          "type": "choice",
+          "question": "Before the exam, I ___ everything I had learned.",
+          "options": [
+            "took a back seat",
+            "took offence at",
+            "took stock of"
+          ],
+          "answer": 2,
+          "explanation": "**Take stock of** — оцінити, що вже зроблено."
+        },
+        {
+          "type": "heading",
+          "text": "Match the halves"
+        },
+        {
+          "type": "choice",
+          "question": "I trust you, so I'll take…",
+          "options": [
+            "…a closer look.",
+            "…for granted.",
+            "…your word for it."
+          ],
+          "answer": 2,
+          "explanation": "**Take someone's word for it** — повірити на слово."
+        },
+        {
+          "type": "choice",
+          "question": "My dad takes real pleasure…",
+          "options": [
+            "…in fishing.",
+            "…at fishing.",
+            "…on fishing."
+          ],
+          "answer": 0,
+          "explanation": "**Take pleasure in** doing something — прийменник **in**."
+        },
+        {
+          "type": "choice",
+          "question": "Before you buy a used bike, take a closer look…",
+          "options": [
+            "…in the brakes.",
+            "…at the brakes.",
+            "…of the brakes."
+          ],
+          "answer": 1,
+          "explanation": "**Take a closer look at** something — прийменник **at**."
+        },
+        {
+          "type": "choice",
+          "question": "The long flight took a toll…",
+          "options": [
+            "…on my back.",
+            "…at my back.",
+            "…for my back."
+          ],
+          "answer": 0,
+          "explanation": "**Take a toll on** something — прийменник **on**."
+        },
+        {
+          "type": "heading",
+          "text": "Choose the correct sentence"
+        },
+        {
+          "type": "choice",
+          "question": "",
+          "options": [
+            "She took part on the race and made a picture at the finish.",
+            "She took part in the race and took a picture at the finish.",
+            "She made part in the race and took a picture at the finish."
+          ],
+          "answer": 1,
+          "explanation": "Take part **in**, і фотографуємо з **take**: take a picture."
+        },
+        {
+          "type": "choice",
+          "question": "",
+          "options": [
+            "I take my studies serious and always take notes.",
+            "I take my studies seriously and always take a notes.",
+            "I take my studies seriously and always take notes."
+          ],
+          "answer": 2,
+          "explanation": "Потрібен прислівник **seriously**, а notes — множина, тож без артикля a."
+        },
+        {
+          "type": "heading",
+          "text": "Correct the mistakes"
+        },
+        {
+          "type": "input",
+          "question": "She made a picture of the sea.",
+          "answers": [
+            "She took a picture of the sea",
+            "She took a photo of the sea"
+          ],
+          "explanation": "Фотографуємо з **take**: She **took** a picture of the sea."
+        },
+        {
+          "type": "input",
+          "question": "He didn't want to take part on the competition.",
+          "answers": [
+            "He didn't want to take part in the competition",
+            "He did not want to take part in the competition"
+          ],
+          "explanation": "Правильно — take part **in** something."
+        },
+        {
+          "type": "input",
+          "question": "We have taked steps to solve the problem.",
+          "answers": [
+            "We have taken steps to solve the problem",
+            "We've taken steps to solve the problem"
+          ],
+          "explanation": "Третя форма take — **taken**: We have **taken** steps."
+        },
+        {
+          "type": "input",
+          "question": "He took credit of my idea.",
+          "answers": [
+            "He took credit for my idea"
+          ],
+          "explanation": "Правильно — take credit **for** something."
+        },
+        {
+          "type": "heading",
+          "text": "Translate into English"
+        },
+        {
+          "type": "input",
+          "question": "Не сприймай це неправильно.",
+          "answers": [
+            "Don't take it the wrong way",
+            "Do not take it the wrong way"
+          ],
+          "explanation": "**Take it the wrong way** — сприйняти неправильно."
+        },
+        {
+          "type": "input",
+          "question": "Бережи себе! (фраза з take)",
+          "answers": [
+            "Take care"
+          ],
+          "explanation": "«**Take care!**» — дружнє прощання, «Бережи себе!»."
+        },
+        {
+          "type": "input",
+          "question": "Не сприймай своє здоров'я як належне.",
+          "answers": [
+            "Don't take your health for granted",
+            "Do not take your health for granted"
+          ],
+          "explanation": "**Take something for granted** — сприймати як належне, не цінувати."
+        },
+        {
+          "type": "input",
+          "question": "Скористайся цією нагодою. (фраза з take)",
+          "answers": [
+            "Take this opportunity",
+            "Take the opportunity",
+            "Take advantage of this opportunity"
+          ],
+          "explanation": "**Take the opportunity** або **take advantage of** — скористатися нагодою."
+        },
+        {
+          "type": "input",
+          "question": "Ми зробили перерву й прогулялися. (дві фрази з take)",
+          "answers": [
+            "We took a break and took a walk"
+          ],
+          "explanation": "**Take a break** і **take a walk**; минулий час — **took**."
+        },
+        {
+          "type": "input",
+          "question": "Вона взяла участь у марафоні й пишається цим. (дві фрази з take)",
+          "answers": [
+            "She took part in the marathon and takes pride in it",
+            "She took part in a marathon and takes pride in it"
+          ],
+          "explanation": "**Take part in** — брати участь, **take pride in** — пишатися."
+        },
+        {
+          "type": "input",
+          "question": "Я скористаюся цією нагодою.",
+          "answers": [
+            "I will take this opportunity",
+            "I will take advantage of this opportunity",
+            "i'll take this opportunity",
+            "i'll take advantage of this opportunity"
+          ],
+          "explanation": "**Take the opportunity** або **take advantage of** — скористатися нагодою."
+        },
+        {
+          "type": "input",
+          "question": "Він узяв на себе відповідальність і почав діяти. (дві фрази з take)",
+          "answers": [
+            "He took responsibility and took action"
+          ],
+          "explanation": "**Take responsibility** і **take action**."
+        },
+        {
+          "type": "input",
+          "question": "Ти колись складав тест з англійської?",
+          "answers": [
+            "Have you ever taken an English test",
+            "Have you ever taken a test in English"
+          ],
+          "explanation": "Ever — маркер Present Perfect: have + **taken**."
+        },
+        {
+          "type": "input",
+          "question": "Я ніколи не брав участі в конкурсі.",
+          "answers": [
+            "I have never taken part in a competition",
+            "I have never taken part in a contest",
+            "i've never taken part in a competition",
+            "i've never taken part in a contest"
+          ],
+          "explanation": "Never — Present Perfect: have never **taken** part in."
+        },
+        {
+          "type": "input",
+          "question": "Вона вже вжила заходів, щоб змінити своє життя. (take steps)",
+          "answers": [
+            "She has already taken steps to change her life",
+            "She's already taken steps to change her life",
+            "She has already taken some steps to change her life",
+            "she's already taken some steps to change her life"
+          ],
+          "explanation": "**Take steps to do something**; already — Present Perfect: has already **taken**."
+        },
+        {
+          "type": "input",
+          "question": "Учора я випив таблетку й подрімав. (дві фрази з take)",
+          "answers": [
+            "Yesterday I took a pill and took a nap",
+            "I took a pill and took a nap yesterday",
+            "Yesterday, I took a pill and took a nap"
+          ],
+          "explanation": "**Take a pill** і **take a nap**; учора — Past Simple **took**."
+        },
+        {
+          "type": "input",
+          "question": "Піклуйся про себе й не хвилюйся. (дві фрази з take)",
+          "answers": [
+            "Take care of yourself and take it easy"
+          ],
+          "explanation": "**Take care of yourself** — піклуйся про себе, **take it easy** — не хвилюйся."
+        },
+        {
+          "type": "input",
+          "question": "Ця новина заскочила всіх.",
+          "answers": [
+            "This news took everyone by surprise",
+            "The news took everyone by surprise",
+            "This news took everybody by surprise",
+            "The news took everybody by surprise"
+          ],
+          "explanation": "**Take someone by surprise** — заскочити зненацька."
+        },
+        {
+          "type": "input",
+          "question": "Він приписав собі заслугу за нашу роботу.",
+          "answers": [
+            "He took credit for our work"
+          ],
+          "explanation": "**Take credit for** — приписати собі заслугу."
+        },
+        {
+          "type": "heading",
+          "text": "Write your own sentences"
+        },
+        {
+          "type": "writing",
+          "question": "Write about a time when you took responsibility for something important.",
+          "phrase": "take responsibility for",
+          "explanation": "Наприклад: *Last year I <b>took responsibility for</b> our class trip, and I booked the bus myself.*"
+        },
+        {
+          "type": "writing",
+          "question": "Describe something you have achieved and take pride in.",
+          "phrase": "take pride in",
+          "explanation": "Наприклад: *I <b>take pride in</b> my garden because I grew everything from seeds.*"
+        },
+        {
+          "type": "writing",
+          "question": "Tell about an event or competition you took part in. How did it go?",
+          "phrase": "take part in",
+          "explanation": "Наприклад: *Two years ago I <b>took part in</b> a city marathon and finished in four hours.*"
+        },
+        {
+          "type": "writing",
+          "question": "What do you usually do when you need to take a break from work or study?",
+          "phrase": "take a break",
+          "explanation": "Наприклад: *When I'm tired, I <b>take a break</b> and go for a short walk.*"
+        },
+        {
+          "type": "writing",
+          "question": "Write about something people often take for granted.",
+          "phrase": "take something for granted",
+          "explanation": "Наприклад: *We often <b>take</b> clean water <b>for granted</b> until it's gone.*"
+        },
+        {
+          "type": "writing",
+          "question": "Describe a moment when good or bad news took you by surprise.",
+          "phrase": "take someone by surprise",
+          "explanation": "Наприклад: *The phone call from my old friend <b>took me by surprise</b>.*"
+        }
+      ]
+    }
+  },
+  "homework": [
+    {
+      "type": "heading",
+      "text": "Choose the correct answer"
+    },
+    {
+      "type": "choice",
+      "question": "Nobody wanted to organise the party, so Anna ___ and booked a café.",
+      "options": [
+        "took a back seat",
+        "took offence",
+        "took the initiative"
+      ],
+      "answer": 2,
+      "explanation": "**Take the initiative** — першою взятися за справу, поки інші чекають."
+    },
+    {
+      "type": "choice",
+      "question": "My little brother ___ dinosaurs — he reads about them all day.",
+      "options": [
+        "has taken an interest in",
+        "has taken credit for",
+        "has taken a toll on"
+      ],
+      "answer": 0,
+      "explanation": "**Take an interest in** — зацікавитися чимось."
+    },
+    {
+      "type": "choice",
+      "question": "During the lecture, I ___ so I wouldn't forget anything.",
+      "options": [
+        "took part",
+        "took notes",
+        "took a nap"
+      ],
+      "answer": 1,
+      "explanation": "**Take notes** — записувати важливе."
+    },
+    {
+      "type": "choice",
+      "question": "Shopping online lets you ___ special discounts.",
+      "options": [
+        "take care of",
+        "take stock of",
+        "take advantage of"
+      ],
+      "answer": 2,
+      "explanation": "**Take advantage of** — скористатися чимось собі на користь."
+    },
+    {
+      "type": "choice",
+      "question": "He ___ the team's success, though he did almost nothing.",
+      "options": [
+        "took credit for",
+        "took pride in",
+        "took comfort in"
+      ],
+      "answer": 0,
+      "explanation": "**Take credit for** — приписати собі заслугу, навіть незаслужену."
+    },
+    {
+      "type": "heading",
+      "text": "Complete the sentences"
+    },
+    {
+      "type": "input",
+      "question": "You can't do everything at once — take things one step at a ___.",
+      "answers": [
+        "time"
+      ],
+      "explanation": "**Take things one step at a time** — робити все поступово."
+    },
+    {
+      "type": "input",
+      "question": "After the argument, I took a step ___ and tried to understand her.",
+      "answers": [
+        "back"
+      ],
+      "explanation": "**Take a step back** — зупинитися й спокійно подумати."
+    },
+    {
+      "type": "input",
+      "question": "She took ___ in knowing her family would support her.",
+      "answers": [
+        "comfort"
+      ],
+      "explanation": "**Take comfort in something** — знаходити в чомусь розраду."
+    },
+    {
+      "type": "input",
+      "question": "The school took a strong position ___ smoking.",
+      "answers": [
+        "against"
+      ],
+      "explanation": "**Take a position against something** — чітко виступити проти чогось."
+    },
+    {
+      "type": "heading",
+      "text": "Put the verb in the correct form"
+    },
+    {
+      "type": "input",
+      "question": "Last summer my family ___ (take) a trip to Odesa.",
+      "answers": [
+        "took"
+      ],
+      "explanation": "**Last summer** — маркер Past Simple: **took**."
+    },
+    {
+      "type": "input",
+      "question": "Our class ___ (never/take part in) a science fair before.",
+      "answers": [
+        "has never taken part in",
+        "'s never taken part in",
+        "Our class has never taken part in"
+      ],
+      "explanation": "**Never … before** — досвід до цього моменту, Present Perfect: has never **taken** part in."
+    },
+    {
+      "type": "heading",
+      "text": "Choose the correct sentence"
+    },
+    {
+      "type": "choice",
+      "question": "",
+      "options": [
+        "Long journeys take a toll at your back.",
+        "Long journeys take a toll on your back.",
+        "Long journeys take a toll for your back."
+      ],
+      "answer": 1,
+      "explanation": "Правильно — take a toll **on** something."
+    },
+    {
+      "type": "choice",
+      "question": "",
+      "options": [
+        "My aunt takes care for my grandma.",
+        "My aunt takes care about my grandma.",
+        "My aunt takes care of my grandma."
+      ],
+      "answer": 2,
+      "explanation": "Правильно — take care **of** someone."
+    }
+  ]
+}

@@ -1,8 +1,18 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, SecurityContext, computed, inject, input } from '@angular/core';
 import { Location } from '@angular/common';
+import { DomSanitizer } from '@angular/platform-browser';
 import { Router } from '@angular/router';
 import { marked } from 'marked';
 import { TheoryBlock as TheoryBlockData } from '../../core/models/lesson.model';
+
+/**
+ * <abbr title="переклад">фраза</abbr> у markdown → підказка, що з'являється при наведенні (або тапі).
+ * title міняємо на data-tip, щоб не вилазила ще й стандартна підказка браузера;
+ * tabindex — щоб підказку можна було відкрити з клавіатури й дотиком на телефоні.
+ */
+function withTooltips(html: string): string {
+  return html.replace(/<abbr title="([^"]*)">/g, '<abbr class="tip" tabindex="0" data-tip="$1">');
+}
 
 @Component({
   selector: 'app-theory-block',
@@ -38,6 +48,7 @@ export class TheoryBlock {
 
   private readonly router = inject(Router);
   private readonly location = inject(Location);
+  private readonly sanitizer = inject(DomSanitizer);
 
   /**
    * Посилання на сторінки сайту в markdown пишуться від кореня: [текст](/guide/stative-verbs).
@@ -45,8 +56,11 @@ export class TheoryBlock {
    * інакше «відкрити в новій вкладці» вело б на корінь домену.
    */
   protected readonly html = computed(() => {
-    const html = marked.parse(this.block().markdown, { async: false, gfm: true, breaks: true }) as string;
-    return html.replace(/href="(\/(?!\/)[^"]*)"/g, (_, path: string) => `href="${this.location.prepareExternalUrl(path)}"`);
+    const raw = marked.parse(this.block().markdown, { async: false, gfm: true, breaks: true }) as string;
+    const html = raw.replace(/href="(\/(?!\/)[^"]*)"/g, (_, path: string) => `href="${this.location.prepareExternalUrl(path)}"`);
+    // Спершу звичайна санітизація, потім лише одна відома заміна, тож довіряти результату безпечно.
+    const safe = this.sanitizer.sanitize(SecurityContext.HTML, html) ?? '';
+    return this.sanitizer.bypassSecurityTrustHtml(withTooltips(safe));
   });
 
   /** Посилання з markdown на сторінки сайту ([текст](/guide/stative-verbs)) — через роутер, без перезавантаження. */

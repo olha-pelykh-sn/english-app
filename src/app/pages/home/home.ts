@@ -16,14 +16,15 @@ type HomeState = { status: 'loading' } | { status: 'error' } | { status: 'ok'; l
   styleUrl: './home.css',
 })
 export class Home {
-  /** ?kind=vocabulary з URL; будь-що інше → граматика */
+  /** ?kind=vocabulary / ?kind=phrasal з URL; будь-що інше → граматика */
   readonly kind = input<string>();
 
-  protected readonly kinds: readonly LessonKind[] = ['grammar', 'vocabulary'];
+  protected readonly kinds: readonly LessonKind[] = ['grammar', 'vocabulary', 'phrasal'];
   protected readonly kindLabel = LESSON_KIND_LABEL;
-  protected readonly activeKind = computed<LessonKind>(() =>
-    this.kind() === 'vocabulary' ? 'vocabulary' : 'grammar',
-  );
+  protected readonly activeKind = computed<LessonKind>(() => {
+    const kind = this.kind();
+    return kind === 'vocabulary' || kind === 'phrasal' ? kind : 'grammar';
+  });
 
   private readonly lessonService = inject(LessonService);
 

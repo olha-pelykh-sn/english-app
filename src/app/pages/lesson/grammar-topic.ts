@@ -1,5 +1,5 @@
 import { Signal, computed } from '@angular/core';
-import { GrammarTopic, grammarPracticeTopics, grammarTopics } from '../../core/models/lesson.model';
+import { GrammarTopic, grammarPracticeTopics, grammarTopics, lessonTopics } from '../../core/models/lesson.model';
 import { LessonStore } from './lesson.store';
 
 /**
@@ -14,8 +14,9 @@ export function selectGrammarTopic(
 ) {
   const topics = computed<GrammarTopic[]>(() => {
     const lesson = store.lesson();
-    if (!lesson?.grammar) return [];
-    return forPractice ? grammarPracticeTopics(lesson.grammar) : grammarTopics(lesson.grammar);
+    const grammar = lesson && lessonTopics(lesson);
+    if (!grammar) return [];
+    return forPractice ? grammarPracticeTopics(grammar) : grammarTopics(grammar);
   });
   const active = computed<GrammarTopic | undefined>(() => {
     const list = topics();

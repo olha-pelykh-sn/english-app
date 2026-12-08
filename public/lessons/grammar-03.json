@@ -1,0 +1,177 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "grammar-03",
+  "kind": "grammar",
+  "number": 3,
+  "title": "Past Simple vs Past Continuous",
+  "grammar": {
+    "topics": [
+      {
+        "id": "past-simple",
+        "title": "Past Simple",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Past Simple — коли вживаємо\nPast Simple — простий минулий час: розповідає про **завершені** дії та події в минулому.\n\n**1\\. Завершена дія або подія в минулому**\nMy grandparents <b>moved</b> to Odesa in 1985.\nWe <b>visited</b> Lviv two weeks ago.\nCharles Dickens <b>lived</b> from 1812 to 1870 and <b>wrote</b> fifteen novels.\n\n**2\\. Кілька дій, що сталися одна за одною**\nI <b>opened</b> the door, <b>turned</b> on the light and <b>saw</b> a mouse.\nAnna <b>got</b> off the bus and <b>walked</b> to the station.\n\n**3\\. Повторювані дії або стан у минулому**\nMy sister <b>read</b> a lot when she was on holiday.\nI <b>was</b> very shy at school.\n\n> 📌 Past Simple показує, що дія **завершена** — вона почалася й закінчилася в минулому: We <b>walked</b> home after the concert. *(пройшли весь шлях)*"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\nУ Past Simple форма дієслова **однакова для всіх осіб**: I / you / he / she / it / we / they.\n\n| + | − | ? |\n|---|---|---|\n| Subject + V2 (-ed або неправильна форма)<br>She <b>called</b> me. / We <b>went</b> home. | Subject + didn't + V<br>She <b>didn't call</b> me. / We <b>didn't go</b> home. | Did + subject + V?<br><b>Did</b> she <b>call</b> you? / <b>Did</b> you <b>go</b> home? |\n\n- У запереченнях і питаннях **did / didn't** «забирає» минулу форму на себе, тож смислове дієслово стоїть у початковій формі: She <b>went</b> → She <b>didn't go</b> → <b>Did</b> she <b>go</b>?\n- Коротка відповідь: <b>Did</b> you <b>enjoy</b> the film? — Yes, I <b>did</b>. / No, I <b>didn't</b>.\n- **Спеціальне питання**: Wh-word + did + subject + V?<br>How many guests <b>did</b> they <b>invite</b>?\n- Якщо смислове дієслово — **do**, воно все одно потрібне:<br>What <b>did</b> you <b>do</b> on Sunday? *(не What did you on Sunday?)*<br>I <b>didn't do</b> anything. *(не I didn't anything)*\n\n### Правильні дієслова: + -ed\n- ✅ Зазвичай просто **+ed**: *work → worked, play → played, open → opened*\n- ✂️ Закінчується на **-e** → додаємо лише **-d**: *like → liked, decide → decided, invite → invited*\n- ✏️ **Приголосна + y** → y змінюємо на **i** і додаємо -ed: *study → studied, try → tried, carry → carried*\n- ❗ **Голосна + y** → просто **-ed**: *stay → stayed, enjoy → enjoyed*\n- 🔁 Коротке дієслово (1 склад, голосна + приголосна) → останню приголосну **подвоюємо**: *stop → stopped, plan → planned, drop → dropped*\n\n### Неправильні дієслова\nБагато дієслів мають власну форму минулого часу — її треба запам'ятати:\n\n| Дієслово | Past Simple | Приклад |\n|---|---|---|\n| write | wrote | She <b>wrote</b> a letter to her friend. |\n| see | saw | We <b>saw</b> Max at the market. |\n| go | went | I <b>went</b> to the gym twice last week. |\n| buy | bought | Dad <b>bought</b> a new car. |\n| shut | shut | It was noisy, so I <b>shut</b> the door. |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n📍 **Коли саме**\n- <b>yesterday</b> — I <b>called</b> my aunt yesterday.\n- <b>last night / week / month / year</b> — We <b>watched</b> a horror film last night.\n- <b>… ago</b> — They <b>moved</b> here three years ago.\n- <b>in 2010 / in May</b> — My parents <b>got</b> married in 2010.\n- <b>on Monday / at 5 o'clock</b> — The train <b>left</b> at 5 o'clock.\n\n📍 **Період у минулому**\n- <b>when I was a child / at school</b> — When I was a child, I <b>played</b> the piano.\n- <b>the other day</b> — I <b>met</b> Olia the other day.\n\n📍 **Послідовність дій**\n- <b>first, then, after that, finally</b> — First I <b>had</b> a shower, then I <b>made</b> coffee."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Дієслово to be: was / were\nУ минулому **am / is** → **was**, **are** → **were**.\n\n|  | + | − | ? |\n|---|---|---|---|\n| **I / He / She / It** | was<br>It <b>was</b> cold. | wasn't<br>It <b>wasn't</b> cold. | Was + subject?<br><b>Was</b> it cold? |\n| **You / We / They** | were<br>They <b>were</b> late. | weren't<br>They <b>weren't</b> late. | Were + subject?<br><b>Were</b> they late? |\n\nI <b>was</b> angry because the shop <b>was</b> closed.\n<b>Were</b> you at home when the parcel came?\nWe <b>weren't</b> hungry, so we didn't have lunch.\n\n> 📌 З **was / were** допоміжне **did** не потрібне:<br>❌ Did you be tired?<br>✅ <b>Were</b> you tired?"
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Put the verb in the correct form" },
+          { "type": "input", "question": "The soup was too salty, so I ___ it. (not/finish)", "answers": ["didn't finish", "did not finish"], "explanation": "Заперечення в Past Simple: **didn't** + дієслово в початковій формі: **didn't finish**." },
+          { "type": "input", "question": "We ___ (miss) the bus, so we took a taxi.", "answers": ["missed", "We missed"], "explanation": "**miss** — правильне дієслово, просто додаємо **-ed**: **missed**." },
+          { "type": "input", "question": "The museum was closed, so we ___ inside. (not/go)", "answers": ["didn't go", "did not go"], "explanation": "Після **didn't** дієслово стоїть у початковій формі: **didn't go**, а не *didn't went*." },
+          { "type": "input", "question": "My sister ___ (buy) a new bike last week.", "answers": ["bought", "My sister bought"], "explanation": "**last week** → Past Simple. **buy** — неправильне дієслово: **bought**." },
+          { "type": "input", "question": "The shop ___ (be) very busy yesterday.", "answers": ["was", "The shop was"], "explanation": "**The shop** = it → минула форма **to be**: **was**." },
+          { "type": "input", "question": "The tickets were cheap. They ___ much. (not/cost)", "answers": ["didn't cost", "did not cost"], "explanation": "Заперечення: **didn't** + **cost** (початкова форма). Квитки були дешеві — отже, коштували небагато." },
+          { "type": "input", "question": "Max ___ (study) all weekend and passed the test.", "answers": ["studied", "Max studied"], "explanation": "**study**: приголосна + **y** → **y** змінюємо на **i** + -ed: **studied**." },
+          { "type": "input", "question": "I ___ (stop) the car because a dog ran into the road.", "answers": ["stopped", "I stopped"], "explanation": "**stop** — один склад, голосна + приголосна → **p** подвоюємо: **stopped**." },
+          { "type": "heading", "text": "Write the past simple form" },
+          { "type": "input", "question": "plan →", "answers": ["planned"], "explanation": "Один склад, голосна + приголосна → останню приголосну **подвоюємо**: **planned**." },
+          { "type": "input", "question": "try →", "answers": ["tried"], "explanation": "Приголосна + **y** → **y** змінюємо на **i** + -ed: **tried**." },
+          { "type": "input", "question": "enjoy →", "answers": ["enjoyed"], "explanation": "Голосна + **y** → просто додаємо **-ed**: **enjoyed**." },
+          { "type": "input", "question": "decide →", "answers": ["decided"], "explanation": "Дієслово закінчується на **-e** → додаємо лише **-d**: **decided**." },
+          { "type": "input", "question": "take →", "answers": ["took"], "explanation": "**take** — неправильне дієслово: **took**." },
+          { "type": "input", "question": "think →", "answers": ["thought"], "explanation": "**think** — неправильне дієслово: **thought**." },
+          { "type": "input", "question": "put →", "answers": ["put"], "explanation": "**put** — неправильне дієслово, форма не змінюється: **put** (як *shut → shut*)." },
+          { "type": "heading", "text": "Make questions" },
+          { "type": "input", "question": "where / you / spend / your holiday?", "answers": ["Where did you spend your holiday?"], "explanation": "Спеціальне питання: **Where** + **did** + you + **spend** (початкова форма)?" },
+          { "type": "input", "question": "what time / the film / start?", "answers": ["What time did the film start?"], "explanation": "**did** стоїть перед підметом, а дієслово — у початковій формі: What time **did** the film **start**?" },
+          { "type": "input", "question": "you / enjoy / the concert?", "answers": ["Did you enjoy the concert?"], "explanation": "Загальне питання починається з **Did**: **Did** you **enjoy** the concert?" },
+          { "type": "input", "question": "how / they / get / to the airport?", "answers": ["How did they get to the airport?"], "explanation": "**How** + **did** + they + **get**? Після did — без минулої форми, тож не *got*." },
+          { "type": "input", "question": "what / you / do / last night?", "answers": ["What did you do last night?"], "explanation": "Смислове дієслово **do** не можна пропустити: What **did** you **do** last night?" },
+          { "type": "input", "question": "the weather / good? (to be)", "answers": ["Was the weather good?"], "explanation": "З **to be** питання будуємо без did: **Was** the weather good? (**the weather** = it → was)." },
+          { "type": "heading", "text": "Choose the correct answer" },
+          { "type": "choice", "question": "___ you at home yesterday evening?", "options": ["Was", "Were", "Did"], "answer": 1, "explanation": "Питання з **to be**: з **you** вживаємо **were**. *Did* з to be не поєднується." },
+          { "type": "choice", "question": "I ___ hungry, so I skipped lunch.", "options": ["didn't", "wasn't", "weren't"], "answer": 1, "explanation": "**hungry** — це стан, тож потрібне **to be**. З **I** — **wasn't**." },
+          { "type": "choice", "question": "She ___ her keys at the office.", "options": ["leaved", "left", "did leave"], "answer": 1, "explanation": "**leave** — неправильне дієслово: **left**. Форми *leaved* немає." },
+          { "type": "choice", "question": "___ they invite you to the party?", "options": ["Were", "Do", "Did"], "answer": 2, "explanation": "Питання в Past Simple із смисловим дієсловом (**invite**) починається з **Did**." },
+          { "type": "choice", "question": "I didn't ___ anything at the weekend.", "options": ["do", "did", "done"], "answer": 0, "explanation": "Після **didn't** — початкова форма: **didn't do**." },
+          { "type": "choice", "question": "We ___ very tired after the trip.", "options": ["was", "were", "did"], "answer": 1, "explanation": "З **we** минула форма **to be** — **were**." },
+          { "type": "heading", "text": "Correct the mistakes" },
+          { "type": "input", "question": "Did you saw my message? → Did you ___ my message?", "answers": ["see"], "explanation": "Після **did** дієслово стоїть у початковій формі: Did you **see**…?" },
+          { "type": "input", "question": "She didn't went to school yesterday. → She ___ to school yesterday.", "answers": ["didn't go", "did not go", "She didn't go", "She did not go"], "explanation": "**didn't** уже показує минулий час, тож **go**, а не *went*." },
+          { "type": "input", "question": "What did you yesterday? → What ___ yesterday?", "answers": ["did you do"], "explanation": "Пропущено смислове дієслово **do**: What **did you do** yesterday?" },
+          { "type": "input", "question": "They was late for the meeting. → They ___ late for the meeting.", "answers": ["were", "They were"], "explanation": "З **they** вживаємо **were**, а не *was*." },
+          { "type": "input", "question": "I stoped the car. → I ___ the car.", "answers": ["stopped", "I stopped"], "explanation": "Коротке дієслово (голосна + приголосна) → приголосну подвоюємо: **stopped**." }
+        ]
+      },
+      {
+        "id": "past-continuous",
+        "title": "Past Continuous",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Past Continuous — коли вживаємо\nPast Continuous — минулий тривалий час: показує дію **в процесі**, коли вона ще не закінчилася.\n\n**1\\. Дія тривала в певний момент у минулому**\nДія почалася **до** цього моменту і ще **не закінчилася**.\nYesterday Tom and Lisa played chess from 6 to 8 pm. At 7 pm they <b>were playing</b> chess.\nThis time last year I <b>was working</b> in a hotel.\nWhat <b>were</b> you <b>doing</b> at midnight?\nI smiled at Olia, but she <b>wasn't looking</b>.\n\n**2\\. Тривала дія, посеред якої сталося щось інше**\nТривала дія — Past Continuous, коротка подія — Past Simple.\nThe phone rang while I <b>was taking</b> a shower.\nIt <b>was snowing</b> when we left the house.\nI cut my finger while I <b>was making</b> a salad.\n\n> 📌 **Дієслова стану** (know, want, like, believe…) у Continuous зазвичай не вживаємо:<br>❌ I was wanting a coffee.<br>✅ I <b>wanted</b> a coffee.<br>👉 Повний список і пояснення — у довіднику [Stative Verbs](/guide/stative-verbs)."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\nPast Continuous = **was / were + V-ing**\n\n|  | + | − | ? |\n|---|---|---|---|\n| **I / He / She / It** | S + was + Ving<br>She <b>was sleeping</b>. | S + wasn't + Ving<br>She <b>wasn't sleeping</b>. | Was + S + Ving?<br><b>Was</b> she <b>sleeping</b>? |\n| **You / We / They** | S + were + Ving<br>We <b>were sleeping</b>. | S + weren't + Ving<br>We <b>weren't sleeping</b>. | Were + S + Ving?<br><b>Were</b> you <b>sleeping</b>? |\n\n- **Спеціальне питання**: Wh-word + was/were + subject + Ving?<br>Where <b>were</b> you <b>going</b> so early?\n- Коротка відповідь: <b>Was</b> it <b>raining</b>? — Yes, it <b>was</b>. / No, it <b>wasn't</b>.\n\n### Як додати -ing\n- ✅ Зазвичай просто **+ing**: *read → reading, play → playing*\n- ✂️ Закінчується на німе **-e** → **e** прибираємо: *write → writing, make → making*\n- 🔁 Коротке дієслово (1 склад, голосна + приголосна) → останню приголосну **подвоюємо**: *run → running, sit → sitting*\n- ✏️ Закінчується на **-ie** → **ie** змінюємо на **y** + -ing: *lie → lying, die → dying*"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n📍 **Конкретний момент у минулому**\n- <b>at 8 o'clock yesterday</b> — At 8 o'clock yesterday I <b>was driving</b> to work.\n- <b>at that moment / at that time</b> — At that moment we <b>were having</b> lunch.\n- <b>this time last week / year</b> — This time last week they <b>were skiing</b> in the mountains.\n- <b>at midnight / at noon</b> — What <b>were</b> you <b>doing</b> at midnight?\n\n📍 **Перервана дія**\n- <b>while</b> + тривала дія — The lights went out while we <b>were watching</b> TV.\n- <b>when</b> + коротка дія — We <b>were watching</b> TV when the lights went out."
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Put the verb in the correct form" },
+          { "type": "input", "question": "At 7 o'clock this morning I ___ (have) breakfast.", "answers": ["was having", "I was having"], "explanation": "Конкретний момент у минулому (**at 7 o'clock**), дія в процесі → Past Continuous: **was having**." },
+          { "type": "input", "question": "The children ___ (play) in the garden when it started to rain.", "answers": ["were playing", "The children were playing"], "explanation": "Діти вже гралися, коли почався дощ → тривала дія: **The children** = they → **were playing**." },
+          { "type": "input", "question": "Sorry, what did you say? I ___ (not/listen).", "answers": ["wasn't listening", "was not listening", "I wasn't listening", "I was not listening"], "explanation": "У момент, коли ви говорили, я не слухав → заперечення Past Continuous: **wasn't listening**." },
+          { "type": "input", "question": "This time last month we ___ (travel) around Italy.", "answers": ["were travelling", "were traveling", "We were travelling", "We were traveling"], "explanation": "**This time last month** — дія в процесі в певний момент минулого → **were travelling**." },
+          { "type": "input", "question": "Why ___ (you / laugh) when I came in?", "answers": ["were you laughing"], "explanation": "Ти вже сміявся, коли я зайшов → питання Past Continuous: **were you laughing**." },
+          { "type": "input", "question": "Ben ___ (not/wear) a jacket, so he got cold.", "answers": ["wasn't wearing", "was not wearing", "Ben wasn't wearing", "Ben was not wearing"], "explanation": "Опис ситуації в минулому (у що був одягнений) → **wasn't wearing**." },
+          { "type": "input", "question": "What ___ (she / do) at midnight?", "answers": ["was she doing"], "explanation": "**at midnight** — конкретний момент → What **was she doing**?" },
+          { "type": "heading", "text": "Make sentences" },
+          { "type": "input", "question": "I / read / a book / at 10 pm yesterday", "answers": ["I was reading a book at 10 pm yesterday.", "At 10 pm yesterday I was reading a book."], "explanation": "Конкретний момент у минулому → I **was reading** a book." },
+          { "type": "input", "question": "they / not / work / at that moment", "answers": ["They weren't working at that moment.", "They were not working at that moment.", "At that moment they weren't working.", "At that moment they were not working."], "explanation": "**They** → **weren't** + V-ing: They **weren't working**." },
+          { "type": "input", "question": "my dad / cook / dinner / when I got home", "answers": ["My dad was cooking dinner when I got home.", "When I got home, my dad was cooking dinner."], "explanation": "Тато вже готував, коли я прийшов → **was cooking**; коротка дія — Past Simple **got**." },
+          { "type": "heading", "text": "Make questions" },
+          { "type": "input", "question": "you / sleep / when I called?", "answers": ["Were you sleeping when I called?"], "explanation": "**Were** + you + sleep**ing**? — питання про дію в процесі." },
+          { "type": "input", "question": "what / he / wear / at the party?", "answers": ["What was he wearing at the party?"], "explanation": "Спеціальне питання: **What** + **was** + he + wear**ing**?" },
+          { "type": "input", "question": "it / rain / when you left?", "answers": ["Was it raining when you left?"], "explanation": "**it** → **was**: **Was** it **raining** when you left?" },
+          { "type": "heading", "text": "Which rule is it?" },
+          { "type": "choice", "question": "«At 6 pm yesterday we were driving home.»", "options": ["Дія тривала в певний момент у минулому", "Тривала дія, посеред якої сталося щось інше"], "answer": 0, "explanation": "**At 6 pm yesterday** — конкретний момент, у який ми були в дорозі." },
+          { "type": "choice", "question": "«I was washing my hair when the doorbell rang.»", "options": ["Дія тривала в певний момент у минулому", "Тривала дія, посеред якої сталося щось інше"], "answer": 1, "explanation": "Я мила голову (тривала дія), і **посеред цього** задзвонили у двері (коротка подія)." },
+          { "type": "choice", "question": "«This time last year she was living in Canada.»", "options": ["Дія тривала в певний момент у минулому", "Тривала дія, посеред якої сталося щось інше"], "answer": 0, "explanation": "**This time last year** — певний момент у минулому, коли ситуація тривала." },
+          { "type": "choice", "question": "«Tom cut his finger while he was chopping onions.»", "options": ["Дія тривала в певний момент у минулому", "Тривала дія, посеред якої сталося щось інше"], "answer": 1, "explanation": "Том різав цибулю (тривала дія), і **посеред цього** порізав палець." },
+          { "type": "heading", "text": "Add -ing" },
+          { "type": "input", "question": "write →", "answers": ["writing"], "explanation": "Закінчується на німе **-e** → **e** прибираємо: **writing**." },
+          { "type": "input", "question": "run →", "answers": ["running"], "explanation": "Один склад, голосна + приголосна → приголосну **подвоюємо**: **running**." },
+          { "type": "input", "question": "die →", "answers": ["dying"], "explanation": "Закінчується на **-ie** → **ie** змінюємо на **y** + -ing: **dying**." },
+          { "type": "input", "question": "wait →", "answers": ["waiting"], "explanation": "Перед приголосною дві голосні (**ai**) → не подвоюємо: **waiting**." },
+          { "type": "input", "question": "study →", "answers": ["studying"], "explanation": "Просто додаємо **-ing**, **y** лишається: **studying**." }
+        ]
+      }
+    ],
+    "shared": {
+      "title": "Simple чи Continuous",
+      "theory": [
+        {
+          "type": "theory",
+          "markdown": "## Past Simple чи Past Continuous?\n|  | Past Simple | Past Continuous |\n|---|---|---|\n| **Що показує** | 🔸 завершену дію<br>🔸 дії одна за одною<br>🔸 коротку подію, яка «перервала» іншу | 🔹 дію в процесі в певний момент<br>🔹 тривалу дію, на тлі якої щось сталося |\n| **Будова** | V2 / did + V | was / were + V-ing |\n| **Маркери** | yesterday, last week, … ago, in 2010, then | at 8 pm yesterday, at that moment, this time last year, while |\n| **Дієслова стану** | так: I <b>knew</b> him. | ні: ~~I was knowing him.~~ |\n\n### Процес чи завершена дія\n| Past Continuous — у процесі | Past Simple — завершено |\n|---|---|\n| We <b>were walking</b> to the station when I met Ira. *(ще йшли)* | We <b>walked</b> to the station after the lesson. *(пройшли весь шлях)* |\n| Ivan <b>was reading</b> a book when we came in. | Ivan <b>read</b> a lot when he was in hospital. |\n\n### When чи while\n- Коротка подія — **Past Simple**, тривала дія — **Past Continuous**: Max <b>called</b> while we <b>were having</b> dinner.\n- Дії одна за одною — усі в **Past Simple**: I <b>was walking</b> in the park when I <b>saw</b> Ira. So I <b>stopped</b>, and we <b>chatted</b> for a bit.\n\nПорівняй:\n- When Olia arrived, we <b>were having</b> lunch. *(ми почали їсти ще до її приходу)*\n- When Olia arrived, we <b>had</b> lunch. *(спочатку вона прийшла, потім ми пообідали)*"
+        },
+        {
+          "type": "theory",
+          "markdown": "## Типові помилки\n#### 1. Минула форма після did\n❌ Did you went to the party?<br>✅ <b>Did</b> you <b>go</b> to the party?<br>❌ I didn't saw him.<br>✅ I <b>didn't see</b> him.\n\n#### 2. Пропущене смислове do\n❌ What did you at the weekend?<br>✅ What <b>did</b> you <b>do</b> at the weekend?\n\n#### 3. Пропущене was / were у Past Continuous\n❌ I reading when you called.<br>✅ I <b>was reading</b> when you called.\n\n#### 4. Плутанина was / were\n❌ They was at home.<br>✅ They <b>were</b> at home.\n\n#### 5. Дієслово стану в Continuous\n❌ We were knowing each other well.<br>✅ We <b>knew</b> each other well.\n\n#### 6. Continuous для дій одна за одною\n❌ He was getting up, was having a shower and was going out.<br>✅ He <b>got</b> up, <b>had</b> a shower and <b>went</b> out."
+        }
+      ],
+      "practice": [
+        { "type": "heading", "text": "Choose the correct answer" },
+        { "type": "choice", "question": "When I looked out of the window, it ___.", "options": ["snowed", "was snowing"], "answer": 1, "explanation": "Сніг уже йшов, коли я виглянув → тривала дія: **was snowing**." },
+        { "type": "choice", "question": "We ___ home, had a shower and went to bed.", "options": ["got", "were getting"], "answer": 0, "explanation": "Дії відбувалися **одна за одною** → усі в Past Simple: **got**, had, went." },
+        { "type": "choice", "question": "I ___ my phone while I was running for the bus.", "options": ["dropped", "was dropping"], "answer": 0, "explanation": "Впустити телефон — коротка подія посеред тривалої дії → Past Simple: **dropped**." },
+        { "type": "choice", "question": "Lisa ___ her ankle while she was skiing.", "options": ["was hurting", "hurt"], "answer": 1, "explanation": "Травма — коротка подія на тлі тривалої дії (катання) → Past Simple: **hurt**." },
+        { "type": "choice", "question": "We were neighbours for years, so I ___ him well.", "options": ["was knowing", "knew"], "answer": 1, "explanation": "**know** — дієслово стану, у Continuous не вживається: **knew**." },
+        { "type": "choice", "question": "When Mum came home, we ___ dinner, so she joined us at the table.", "options": ["were having", "had"], "answer": 0, "explanation": "Ми вже вечеряли, коли мама прийшла, тож вона приєдналася → **were having**." },
+        { "type": "choice", "question": "When Dad lived in Kyiv, he ___ to work every day.", "options": ["was cycling", "cycled"], "answer": 1, "explanation": "Повторювана дія за весь той період, а не дія в певний момент → Past Simple: **cycled**." },
+        { "type": "heading", "text": "Put the verb in the correct form" },
+        { "type": "input", "question": "While we ___ (walk) in the forest, we saw a deer.", "answers": ["were walking"], "explanation": "Після **while** — тривала дія → Past Continuous: **were walking**." },
+        { "type": "input", "question": "The lights went out while I ___ (watch) a film.", "answers": ["was watching"], "explanation": "Я дивився фільм (процес), і світло зникло → **was watching**." },
+        { "type": "input", "question": "When the alarm rang, I ___ (jump) out of bed.", "answers": ["jumped", "I jumped"], "explanation": "Спочатку задзвонив будильник, **потім** я схопився → дії одна за одною: **jumped**." },
+        { "type": "input", "question": "Somebody ___ (knock) at the door while we were eating.", "answers": ["knocked", "Somebody knocked"], "explanation": "Стук — коротка подія посеред тривалої дії → Past Simple: **knocked**." },
+        { "type": "input", "question": "How fast ___ (you / go) when the police stopped you?", "answers": ["were you going"], "explanation": "Питаємо про дію в процесі в момент, коли зупинила поліція → **were you going**." },
+        { "type": "input", "question": "When I was a child, I ___ (want) to be a vet.", "answers": ["wanted", "I wanted"], "explanation": "**want** — дієслово стану → лише Past Simple: **wanted**." },
+        { "type": "heading", "text": "Correct the mistakes" },
+        { "type": "input", "question": "I was knowing the answer. → I ___ the answer.", "answers": ["knew", "I knew"], "explanation": "**know** — дієслово стану, Continuous не вживаємо: I **knew**." },
+        { "type": "input", "question": "When I came in, she was talk on the phone. → she ___ on the phone.", "answers": ["was talking", "she was talking"], "explanation": "Past Continuous = **was** + V-**ing**: **was talking**." },
+        { "type": "input", "question": "While I walked home, I saw an accident. → While I ___ home, I saw an accident.", "answers": ["was walking"], "explanation": "Після **while** — тривала дія, на тлі якої щось сталося → **was walking**." },
+        { "type": "input", "question": "Did you sleeping when I called? → ___ sleeping when I called?", "answers": ["Were you"], "explanation": "Питання Past Continuous будуємо з **was / were**, а не з did: **Were you** sleeping?" },
+        { "type": "heading", "text": "Translate into English" },
+        { "type": "input", "question": "Коли я прокинулася, йшов дощ.", "answers": ["When I woke up, it was raining.", "It was raining when I woke up."], "explanation": "Дощ ішов до того, як я прокинулася → **was raining**; прокинулася — коротка подія → **woke up**." },
+        { "type": "input", "question": "Що ти робив учора о восьмій вечора?", "answers": ["What were you doing at eight yesterday evening?", "What were you doing at 8 pm yesterday?", "What were you doing yesterday at 8 pm?", "What were you doing at eight o'clock yesterday evening?"], "explanation": "Конкретний момент у минулому → Past Continuous: What **were you doing**…?" },
+        { "type": "input", "question": "Я впустила телефон, коли виходила з автобуса. (get off)", "answers": ["I dropped my phone when I was getting off the bus.", "I dropped my phone while I was getting off the bus."], "explanation": "Впустила — коротка подія (**dropped**), виходила — тривала дія (**was getting off**)." }
+      ]
+    }
+  },
+  "homework": [
+    { "type": "heading", "text": "Choose the correct answer" },
+    { "type": "choice", "question": "My grandma ___ in a bakery for twenty years.", "options": ["was working", "worked"], "answer": 1, "explanation": "Завершений період у минулому, а не дія в певний момент → Past Simple: **worked**." },
+    { "type": "choice", "question": "At 9 pm last Friday we ___ a board game.", "options": ["played", "were playing"], "answer": 1, "explanation": "**At 9 pm last Friday** — конкретний момент, гра тривала → **were playing**." },
+    { "type": "choice", "question": "___ the hotel room clean?", "options": ["Did", "Was", "Were"], "answer": 1, "explanation": "Питання з **to be**; **the hotel room** = it → **Was**." },
+    { "type": "choice", "question": "I ___ my keys while I was jogging in the park.", "options": ["lost", "was losing"], "answer": 0, "explanation": "Загубити ключі — коротка подія на тлі тривалої дії → **lost**." },
+    { "type": "choice", "question": "Ira ___ the letter, put it in an envelope and posted it.", "options": ["was signing", "signed"], "answer": 1, "explanation": "Дії відбувалися одна за одною → Past Simple: **signed**." },
+    { "type": "heading", "text": "Put the verb in the correct form" },
+    { "type": "input", "question": "We ___ (not/enjoy) the trip because it rained every day.", "answers": ["didn't enjoy", "did not enjoy", "We didn't enjoy", "We did not enjoy"], "explanation": "Заперечення в Past Simple: **didn't** + початкова форма: **didn't enjoy**." },
+    { "type": "input", "question": "The baby ___ (sleep) when the neighbours started drilling.", "answers": ["was sleeping", "The baby was sleeping"], "explanation": "Малюк уже спав, коли почався шум → тривала дія: **was sleeping**." },
+    { "type": "input", "question": "Where ___ (you / buy) these shoes?", "answers": ["did you buy"], "explanation": "Питання про завершену дію → **did** + you + **buy** (початкова форма)." },
+    { "type": "input", "question": "I saw Max at the station. He ___ (wait) for a train.", "answers": ["was waiting", "He was waiting"], "explanation": "Коли я його побачив, він уже чекав → Past Continuous: **was waiting**." },
+    { "type": "input", "question": "My cousin ___ (fly) to Warsaw two days ago.", "answers": ["flew", "My cousin flew"], "explanation": "**two days ago** → Past Simple. **fly** — неправильне дієслово: **flew**." },
+    { "type": "input", "question": "What ___ (they / talk) about when you joined them?", "answers": ["were they talking"], "explanation": "Розмова вже тривала, коли ти приєднався → **were they talking**." },
+    { "type": "heading", "text": "Correct the mistakes" },
+    { "type": "input", "question": "We was at the cinema last night. → We ___ at the cinema last night.", "answers": ["were", "We were"], "explanation": "З **we** вживаємо **were**." },
+    { "type": "input", "question": "She didn't knew the answer. → She ___ the answer.", "answers": ["didn't know", "did not know", "She didn't know", "She did not know"], "explanation": "Після **didn't** — початкова форма: **didn't know**." },
+    { "type": "input", "question": "I was wanting to call you. → I ___ to call you.", "answers": ["wanted", "I wanted"], "explanation": "**want** — дієслово стану, Continuous не вживаємо: **wanted**." }
+  ]
+}

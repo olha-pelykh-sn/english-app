@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { lessonTopics } from '../../../../core/models/lesson.model';
 import { BlockList } from '../../../../blocks/block-list/block-list';
 import { TopicSwitcher } from '../../../../shared/topic-switcher/topic-switcher';
 import { selectGrammarTopic } from '../../grammar-topic';
@@ -41,7 +42,7 @@ import { LessonStore } from '../../lesson.store';
         </section>
       }
     } @else {
-      <p class="muted">У цьому уроці немає пояснень з граматики.</p>
+      <p class="muted">У цьому уроці немає пояснень.</p>
     }
   `,
   styles: `
@@ -64,5 +65,8 @@ export class GrammarTheoryTab {
   private readonly selection = selectGrammarTopic(this.store, this.topic);
   protected readonly topics = this.selection.topics;
   protected readonly active = this.selection.active;
-  protected readonly shared = computed(() => this.store.lesson()?.grammar?.shared?.theory ?? []);
+  protected readonly shared = computed(() => {
+    const lesson = this.store.lesson();
+    return (lesson && lessonTopics(lesson)?.shared?.theory) || [];
+  });
 }

@@ -29,6 +29,8 @@
   --ok-soft: #e4f5ec;
   --bad: #d64545;
   --bad-soft: #fde8e8;
+  --partly: #8a5a00;
+  --partly-soft: #fff4d6;
 
   --radius: 20px;
   --radius-sm: 12px;
@@ -315,6 +317,12 @@ button {
   border-color: var(--bad);
   color: var(--bad);
 }
+.is-partly,
+.is-partly:disabled {
+  background: var(--partly-soft);
+  border-color: var(--partly);
+  color: var(--partly);
+}
 
 :focus-visible {
   outline: 3px solid var(--venice);
@@ -347,6 +355,42 @@ button {
   font-weight: 800;
   background: linear-gradient(transparent 58%, var(--shine-soft) 58%);
   padding: 0 2px;
+}
+/* <abbr title="переклад">фраза</abbr> — переклад з'являється при наведенні */
+.markdown abbr.tip {
+  position: relative;
+  text-decoration: none;
+  cursor: help;
+  outline: none;
+}
+.markdown abbr.tip::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 8px);
+  z-index: 10;
+  width: max-content;
+  max-width: 260px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--accent-soft-2);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: normal;
+  box-shadow: 0 4px 18px rgba(31, 99, 214, 0.22);
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+  transition: opacity 0.15s, transform 0.15s;
+}
+.markdown abbr.tip:hover::after,
+.markdown abbr.tip:focus-visible::after,
+.markdown abbr.tip:focus::after {
+  opacity: 1;
+  transform: translateY(0);
 }
 .markdown a {
   color: var(--primary);
