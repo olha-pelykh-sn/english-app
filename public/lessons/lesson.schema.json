@@ -165,6 +165,7 @@
       "properties": {
         "type": { "const": "theory" },
         "markdown": { "type": "string", "description": "Текст у Markdown (\\n — новий рядок)." },
+        "en": { "type": "string", "description": "Той самий текст англійською (Markdown). Якщо є хоч в одному блоці уроку, на вкладці теорії з'являється перемикач УКР / ENG." },
         "image": { "type": "string", "description": "Шлях відносно public/." }
       }
     },

@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
-import { lessonTopics } from '../../../../core/models/lesson.model';
+import { hasEnglishTheory, lessonTopics } from '../../../../core/models/lesson.model';
+import { LangSwitch } from '../../../../shared/lang-switch/lang-switch';
 import { BlockList } from '../../../../blocks/block-list/block-list';
 import { TopicSwitcher } from '../../../../shared/topic-switcher/topic-switcher';
 import { selectGrammarTopic } from '../../grammar-topic';
@@ -7,10 +8,15 @@ import { LessonStore } from '../../lesson.store';
 
 @Component({
   selector: 'app-grammar-theory-tab',
-  imports: [BlockList, TopicSwitcher],
+  imports: [BlockList, TopicSwitcher, LangSwitch],
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @if (active(); as current) {
+      @if (hasEnglish()) {
+        <div class="lang-row">
+          <app-lang-switch />
+        </div>
+      }
       <!-- Обгортка обмежує sticky-перемикач: під спільним блоком він уже не їде за екраном. -->
       <div class="topics-area">
         @if (topics().length > 1) {
@@ -49,6 +55,11 @@ import { LessonStore } from '../../lesson.store';
     :host {
       display: block;
     }
+    .lang-row {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 12px;
+    }
     .shared {
       margin-top: 32px;
       padding-top: 32px;
@@ -65,6 +76,11 @@ export class GrammarTheoryTab {
   private readonly selection = selectGrammarTopic(this.store, this.topic);
   protected readonly topics = this.selection.topics;
   protected readonly active = this.selection.active;
+  protected readonly hasEnglish = computed(() => {
+    const lesson = this.store.lesson();
+    const grammar = lesson && lessonTopics(lesson);
+    return !!grammar && hasEnglishTheory(grammar);
+  });
   protected readonly shared = computed(() => {
     const lesson = this.store.lesson();
     return (lesson && lessonTopics(lesson)?.shared?.theory) || [];

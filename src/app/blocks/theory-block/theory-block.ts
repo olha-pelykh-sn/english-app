@@ -4,6 +4,7 @@ import { DomSanitizer } from '@angular/platform-browser';
 import { Router } from '@angular/router';
 import { marked } from 'marked';
 import { TheoryBlock as TheoryBlockData } from '../../core/models/lesson.model';
+import { TheoryLanguageService } from '../../core/services/theory-language.service';
 
 /**
  * <abbr title="переклад">фраза</abbr> у markdown → підказка, що з'являється при наведенні (або тапі).
@@ -20,7 +21,7 @@ function withTooltips(html: string): string {
   host: { '(click)': 'onClick($event)' },
   template: `
     <article class="card theory">
-      <div class="markdown" [innerHTML]="html()"></div>
+      <div class="markdown" [attr.lang]="isEnglish() ? 'en' : null" [innerHTML]="html()"></div>
       @if (block().image; as image) {
         <img class="theory-image" [src]="image" alt="" loading="lazy" />
       }
@@ -49,6 +50,10 @@ export class TheoryBlock {
   private readonly router = inject(Router);
   private readonly location = inject(Location);
   private readonly sanitizer = inject(DomSanitizer);
+  private readonly language = inject(TheoryLanguageService);
+
+  /** Англійська версія, якщо її обрано й вона є; інакше — основний текст. */
+  protected readonly isEnglish = computed(() => this.language.lang() === 'en' && !!this.block().en);
 
   /**
    * Посилання на сторінки сайту в markdown пишуться від кореня: [текст](/guide/stative-verbs).
@@ -56,7 +61,7 @@ export class TheoryBlock {
    * інакше «відкрити в новій вкладці» вело б на корінь домену.
    */
   protected readonly html = computed(() => {
-    const raw = marked.parse(this.block().markdown, { async: false, gfm: true, breaks: true }) as string;
+    const raw = marked.parse(this.isEnglish() ? this.block().en! : this.block().markdown, { async: false, gfm: true, breaks: true }) as string;
     const html = raw.replace(/href="(\/(?!\/)[^"]*)"/g, (_, path: string) => `href="${this.location.prepareExternalUrl(path)}"`);
     // Спершу звичайна санітизація, потім лише одна відома заміна, тож довіряти результату безпечно.
     const safe = this.sanitizer.sanitize(SecurityContext.HTML, html) ?? '';

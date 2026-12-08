@@ -8,7 +8,7 @@ export interface Word {
 
 export type Block =
   | { type: 'heading'; text: string } // заголовок групи завдань, напр. «Розстав літери»
-  | { type: 'theory'; markdown: string; image?: string }
+  | { type: 'theory'; markdown: string; en?: string; image?: string } // en — той самий текст англійською (перемикач УКР / ENG)
   | { type: 'choice'; question: string; options: string[]; answer: number; explanation?: string } // answer = індекс
   | { type: 'input'; question: string; answers: string[]; explanation?: string } // усі прийнятні варіанти
   // explanation — показується після відповіді (і правильної, і ні)
@@ -128,6 +128,12 @@ export interface LessonMeta {
   kind: LessonKind;
   number: number;
   title: string;
+}
+
+/** Чи є в уроці теорія з англійською версією — тоді на вкладці теорії з'являється перемикач мови. */
+export function hasEnglishTheory(grammar: Grammar): boolean {
+  const blocks = [...grammarTopics(grammar).flatMap((t) => t.theory), ...(grammar.shared?.theory ?? [])];
+  return blocks.some((b) => b.type === 'theory' && !!b.en);
 }
 
 /** Кількість блоків, які перевіряються (choice / input), включно з вкладеними в listening. */
