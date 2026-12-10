@@ -1,0 +1,951 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "phrasal-02",
+  "kind": "phrasal",
+  "number": 2,
+  "title": "Introducing phrasal verbs",
+  "phrases": {
+    "topics": [
+      {
+        "id": "what-is",
+        "title": "Що це таке",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Phrasal verbs — що це таке\n**Phrasal verb** (фразове дієслово) — це дієслово + одна або дві **частки** (particles). Частки — це короткі прийменники чи прислівники: up, down, out, off, on, in, away, back, over. Разом дієслово й частка працюють як **одне слово з одним значенням**.\n\n| Дієслово | Частка | Phrasal verb |\n|---|---|---|\n| get | up | <b>get up</b> — вставати з ліжка<br>I <b>get up</b> at 7 every morning. |\n| give | up | <b>give up</b> — кинути, здатися<br>Dad <b>gave up</b> coffee last year. |\n| find | out | <b>find out</b> — дізнатися<br>How did you <b>find out</b> about the party? |\n\nЧастка часто **змінює звичайне значення** дієслова. **Give** — «давати», а **give up** — «кинути, перестати»: нічого нікому не дають. Тому phrasal verb вчимо як нове слово, а не перекладаємо по частинах.\n\n> 📌 I <b>ran into</b> Kate yesterday — це не «я вбіг у Кейт», а «я випадково зустрів Кейт». Переклад по словах тут не допоможе.\n\n### Навіщо вони потрібні\n- Phrasal verbs дуже поширені: їх постійно чути в розмові, фільмах, піснях, листуванні.\n- З ними мова звучить природно й невимушено, як у носіїв: <b>find out</b> замість discover, <b>put off</b> замість postpone.\n- Якщо їх не знати, легко не зрозуміти співрозмовника, навіть коли знаєш кожне слово окремо.\n\n### Phrasal verbs із трьох слів\nДеякі phrasal verbs складаються з **дієслова + частки + прийменника**. Прийменник стоїть у кінці й приєднує об'єкт. Частка й прийменник разом теж змінюють значення дієслова.\n\n| Дієслово | Частка | Прийменник | Приклад |\n|---|---|---|---|\n| look | up | to | My little brother <b>looks up to</b> me. |\n| run | out | of | We've <b>run out of</b> milk. |\n| come | up | with | Ira <b>came up with</b> a great idea. |\n| get | on | with | Do you <b>get on with</b> your neighbours? |\n\n- <b>look up to</b> — поважати, брати приклад з когось\n- <b>run out of</b> — закінчитися (про запаси)\n- <b>come up with</b> — придумати\n- <b>get on with</b> — ладнати з кимось\n\n### Ще приклади\n- After work I usually <b><abbr title=\"відпочиваю, розслабляюся\">chill out</abbr></b> on the sofa.\n- Lena and Mark <b><abbr title=\"знову зійшлися\">got back together</abbr></b> after a month apart.\n- You can <b><abbr title=\"заселитися в готель\">check into</abbr></b> the hotel after 2 pm.",
+            "en": "## Phrasal verbs — what are they?\nA **phrasal verb** is a verb + one or two **particles**. Particles are short prepositions or adverbs: up, down, out, off, on, in, away, back, over. Together the verb and the particle work as **one word with one meaning**.\n\n| Verb | Particle | Phrasal verb |\n|---|---|---|\n| get | up | <b>get up</b> — to leave your bed<br>I <b>get up</b> at 7 every morning. |\n| give | up | <b>give up</b> — to stop doing something; to stop trying<br>Dad <b>gave up</b> coffee last year. |\n| find | out | <b>find out</b> — to learn a fact<br>How did you <b>find out</b> about the party? |\n\nThe particle often **changes the usual meaning** of the verb. **Give** means to hand something to someone, but **give up** means to stop: nobody gives anything to anyone. That's why we learn a phrasal verb as a new word instead of translating it part by part.\n\n> 📌 I <b>ran into</b> Kate yesterday doesn't mean I ran and hit Kate. It means I met Kate by chance. Translating word by word won't help here.\n\n### Why we need them\n- Phrasal verbs are very common: you hear them all the time in conversations, films, songs and messages.\n- They make your English sound natural and relaxed, like a native speaker's: <b>find out</b> instead of discover, <b>put off</b> instead of postpone.\n- If you don't know them, it's easy to misunderstand someone, even when you know every word on its own.\n\n### Three-word phrasal verbs\nSome phrasal verbs are made of a **verb + particle + preposition**. The preposition comes at the end and connects the object. Together the particle and the preposition also change the meaning of the verb.\n\n| Verb | Particle | Preposition | Example |\n|---|---|---|---|\n| look | up | to | My little brother <b>looks up to</b> me. |\n| run | out | of | We've <b>run out of</b> milk. |\n| come | up | with | Ira <b>came up with</b> a great idea. |\n| get | on | with | Do you <b>get on with</b> your neighbours? |\n\n- <b>look up to</b> — to respect and admire someone\n- <b>run out of</b> — to have no more of something\n- <b>come up with</b> — to think of an idea or a plan\n- <b>get on with</b> — to have a friendly relationship with someone\n\n### More examples\n- After work I usually <b><abbr title=\"відпочиваю, розслабляюся\">chill out</abbr></b> on the sofa.\n- Lena and Mark <b><abbr title=\"знову зійшлися\">got back together</abbr></b> after a month apart.\n- You can <b><abbr title=\"заселитися в готель\">check into</abbr></b> the hotel after 2 pm."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Find the phrasal verb"
+          },
+          {
+            "type": "input",
+            "question": "Please calm down, everything is fine.",
+            "answers": [
+              "calm down"
+            ],
+            "explanation": "**Calm down** — заспокоїтися: дієслово **calm** + частка **down**."
+          },
+          {
+            "type": "input",
+            "question": "We ran out of coffee this morning.",
+            "answers": [
+              "ran out of",
+              "run out of"
+            ],
+            "explanation": "**Run out of** — phrasal verb із трьох слів: дієслово + частка **out** + прийменник **of**."
+          },
+          {
+            "type": "input",
+            "question": "My son really looks up to his football coach.",
+            "answers": [
+              "looks up to",
+              "look up to"
+            ],
+            "explanation": "**Look up to** — поважати, брати приклад. Тут три слова: **look** + **up** + **to**."
+          },
+          {
+            "type": "input",
+            "question": "She came up with a brilliant plan for the weekend.",
+            "answers": [
+              "came up with",
+              "come up with"
+            ],
+            "explanation": "**Come up with** — придумати. Дієслово **came** (минула форма come) + **up** + **with**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "A phrasal verb is…",
+            "options": [
+              "a verb + a particle (up, out, off…)",
+              "a verb + a noun",
+              "two verbs together"
+            ],
+            "answer": 0,
+            "explanation": "Phrasal verb = дієслово + частка (а іноді ще й прийменник): **get up**, **find out**."
+          },
+          {
+            "type": "choice",
+            "question": "How many words are there in the phrasal verb in «We've run out of sugar»?",
+            "options": [
+              "two",
+              "three",
+              "four"
+            ],
+            "answer": 1,
+            "explanation": "**Run out of** — три слова: дієслово **run**, частка **out** і прийменник **of**."
+          },
+          {
+            "type": "choice",
+            "question": "«Give» means «давати». What does «give up» mean in «I gave up chocolate»?",
+            "options": [
+              "віддав комусь шоколад",
+              "перестав їсти шоколад",
+              "подарував шоколад"
+            ],
+            "answer": 1,
+            "explanation": "Частка змінює значення: **give up** — кинути, перестати щось робити. Нічого нікому не віддають."
+          },
+          {
+            "type": "choice",
+            "question": "Which sentence has a phrasal verb?",
+            "options": [
+              "She sat on the chair.",
+              "She sat down.",
+              "She sat near the window."
+            ],
+            "answer": 1,
+            "explanation": "**Sit down** — сісти, це phrasal verb. В інших реченнях **on** і **near** — звичайні прийменники місця: вони кажуть, де сиділа, а значення дієслова не змінюють."
+          },
+          {
+            "type": "choice",
+            "question": "«I ran into my teacher at the cinema.» What does it mean?",
+            "options": [
+              "Я вбіг у вчителя в кінотеатрі.",
+              "Я випадково зустрів вчителя в кінотеатрі.",
+              "Я втік від вчителя в кінотеатрі."
+            ],
+            "answer": 1,
+            "explanation": "**Run into somebody** — випадково зустріти когось. Phrasal verb не перекладаємо по словах."
+          }
+        ]
+      },
+      {
+        "id": "how-they-work",
+        "title": "Як змінюються",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Як працюють phrasal verbs\nГоловне правило: **дієслово змінюється, частка — ніколи.**\n\n- Частка завжди стоїть **після** дієслова.\n- Дієслово змінюється як звичайно: -s для he/she/it, минула форма, -ing.\n- Частка лишається незмінною: до неї не додаємо -s, -ed чи -ing.\n\n✅ She <b>gets up</b> at 7.<br>❌ She get ups at 7. — закінчення додаємо до дієслова, а не до частки.<br>❌ She up gets at 7. — частка не стоїть перед дієсловом.",
+            "en": "## How phrasal verbs work\nThe main rule: **the verb changes, the particle never does.**\n\n- The particle always comes **after** the verb.\n- The verb changes as usual: -s for he/she/it, the past form, -ing.\n- The particle stays the same: we never add -s, -ed or -ing to it.\n\n✅ She <b>gets up</b> at 7.<br>❌ She get ups at 7. — the ending goes on the verb, not on the particle.<br>❌ She up gets at 7. — the particle doesn't go before the verb."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\nЗаперечення й питання будуються так само, як зі звичайним дієсловом: допоміжне дієслово стоїть перед усім phrasal verb, а частка лишається на своєму місці.\n\n|  | + | − | ? |\n|---|---|---|---|\n| Present Simple | Subject + V(-s) + particle<br>He <b>gets up</b> early. | Subject + don't / doesn't + V + particle<br>He <b>doesn't get up</b> early. | Do / Does + subject + V + particle?<br><b>Does</b> he <b>get up</b> early? |\n| Past Simple | Subject + V2 + particle<br>They <b>went out</b> last night. | Subject + didn't + V + particle<br>They <b>didn't go out</b> last night. | Did + subject + V + particle?<br><b>Did</b> they <b>go out</b> last night? |\n\n- She <b>doesn't go out</b> when she's tired.\n- <b>Do</b> you always <b>turn up</b> late? (turn up — з'являтися, приходити)\n- <b>Did</b> the director <b>sign off on</b> the plan? (sign off on — офіційно схвалити)",
+            "en": "## How to build sentences\nNegatives and questions are formed in the usual way, just like with an ordinary verb: the auxiliary verb comes before the whole phrasal verb, and the particle stays in its place.\n\n|  | + | − | ? |\n|---|---|---|---|\n| Present Simple | Subject + V(-s) + particle<br>He <b>gets up</b> early. | Subject + don't / doesn't + V + particle<br>He <b>doesn't get up</b> early. | Do / Does + subject + V + particle?<br><b>Does</b> he <b>get up</b> early? |\n| Past Simple | Subject + V2 + particle<br>They <b>went out</b> last night. | Subject + didn't + V + particle<br>They <b>didn't go out</b> last night. | Did + subject + V + particle?<br><b>Did</b> they <b>go out</b> last night? |\n\n- She <b>doesn't go out</b> when she's tired.\n- <b>Do</b> you always <b>turn up</b> late? (turn up — to arrive, to appear)\n- <b>Did</b> the director <b>sign off on</b> the plan? (sign off on — to officially approve)"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Phrasal verbs у різних часах\nЧас показує дієслово. Частка в усіх часах однакова.\n\n| Час | Приклад |\n|---|---|\n| Present Simple | We <b>eat out</b> once a week. |\n| Past Simple | We <b>ate out</b> on Saturday. |\n| Present Continuous | We <b>are eating out</b> tonight. |\n| Present Perfect | We <b>have</b> never <b>eaten out</b> here. |\n| Future with will | We <b>will eat out</b> next Friday. |\n\n> 📌 Неправильне дієслово лишається неправильним і в phrasal verb: get up → <b>got up</b>, eat out → <b>ate out</b>, take off → <b>took off</b>. Форми — у довіднику [Irregular Verbs](/guide/irregular-verbs).\n\n### Ще приклади\n- Cheese and grapes <b><abbr title=\"пасують одне до одного\">go together</abbr></b> really well.\n- My cousin <b><abbr title=\"шукає\">is looking for</abbr></b> a new flat.\n- Dad <b><abbr title=\"запанікував, розлютився\">freaked out</abbr></b> when he saw the bill.\n- After lunch, I'll <b><abbr title=\"продовжу займатися\">get on with</abbr></b> my essay.",
+            "en": "## Phrasal verbs in different tenses\nThe verb shows the tense. The particle is the same in every tense.\n\n| Tense | Example |\n|---|---|\n| Present Simple | We <b>eat out</b> once a week. |\n| Past Simple | We <b>ate out</b> on Saturday. |\n| Present Continuous | We <b>are eating out</b> tonight. |\n| Present Perfect | We <b>have</b> never <b>eaten out</b> here. |\n| Future with will | We <b>will eat out</b> next Friday. |\n\n> 📌 An irregular verb stays irregular in a phrasal verb too: get up → <b>got up</b>, eat out → <b>ate out</b>, take off → <b>took off</b>. You can find the forms in the [Irregular Verbs](/guide/irregular-verbs) guide.\n\n### More examples\n- Cheese and grapes <b><abbr title=\"пасують одне до одного\">go together</abbr></b> really well.\n- My cousin <b><abbr title=\"шукає\">is looking for</abbr></b> a new flat.\n- Dad <b><abbr title=\"запанікував, розлютився\">freaked out</abbr></b> when he saw the bill.\n- After lunch, I'll <b><abbr title=\"продовжу займатися\">get on with</abbr></b> my essay."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Put the verb in the correct form"
+          },
+          {
+            "type": "input",
+            "question": "Every morning she ___ (get up) at 6:30.",
+            "answers": [
+              "gets up",
+              "she gets up"
+            ],
+            "explanation": "Present Simple, **she** → -s додаємо до дієслова: **gets up**. Частка **up** не змінюється."
+          },
+          {
+            "type": "input",
+            "question": "Yesterday we ___ (eat out) at a new Italian place.",
+            "answers": [
+              "ate out"
+            ],
+            "explanation": "**Yesterday** → Past Simple. **Eat** неправильне: **ate**. Частка лишається **out**."
+          },
+          {
+            "type": "input",
+            "question": "Look! The plane ___ (take off) right now.",
+            "answers": [
+              "is taking off",
+              "'s taking off",
+              "The plane is taking off",
+              "The plane's taking off"
+            ],
+            "explanation": "**Right now** → Present Continuous: **is taking off**. -ing отримує дієслово, а не частка."
+          },
+          {
+            "type": "input",
+            "question": "Don't worry, I ___ (not / give up). I'll try again tomorrow.",
+            "answers": [
+              "won't give up",
+              "will not give up",
+              "I won't give up",
+              "I will not give up"
+            ],
+            "explanation": "Рішення про майбутнє → **won't** + дієслово + частка: **won't give up**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "He get ups early.",
+              "He gets up early.",
+              "He up gets early."
+            ],
+            "answer": 1,
+            "explanation": "Закінчення -s отримує дієслово (**gets**), а частка **up** стоїть після нього й не змінюється."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "They didn't went out.",
+              "They didn't go out.",
+              "They didn't go outed."
+            ],
+            "answer": 1,
+            "explanation": "Після **didn't** дієслово в початковій формі (**go**), а частка **out** без змін."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "Does she looks after her sister?",
+              "Does she look afters her sister?",
+              "Does she look after her sister?"
+            ],
+            "answer": 2,
+            "explanation": "У питанні з **does** дієслово без -s (**look**), частка **after** теж без змін."
+          },
+          {
+            "type": "heading",
+            "text": "Make questions"
+          },
+          {
+            "type": "input",
+            "question": "you / find out / the truth / yesterday",
+            "answers": [
+              "Did you find out the truth yesterday?"
+            ],
+            "explanation": "Past Simple: **Did** + you + **find out** + об'єкт. Частка стоїть одразу після дієслова."
+          },
+          {
+            "type": "input",
+            "question": "she / usually / eat out / at weekends",
+            "answers": [
+              "Does she usually eat out at weekends?"
+            ],
+            "explanation": "Present Simple, she → **Does** she ... **eat out**. **Usually** стоїть перед дієсловом."
+          }
+        ]
+      },
+      {
+        "id": "transitive",
+        "title": "З об'єктом і без",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Transitive та intransitive\n**Об'єкт** (object) — це те, на що спрямована дія: кого? що? Від того, чи потрібен phrasal verb об'єкт, залежить, як будувати речення.\n\n### Transitive — з об'єктом\n**Transitive** (перехідні) phrasal verbs потребують об'єкта.\n\n| Підмет | Phrasal verb | Об'єкт |\n|---|---|---|\n| Olha | <b>filled in</b> | the form. |\n| The chef | <b>measured out</b> | the flour. |\n\n### Intransitive — без об'єкта\n**Intransitive** (неперехідні) phrasal verbs об'єкта не мають: речення вже закінчене.\n\n| Підмет | Phrasal verb |\n|---|---|\n| I | <b>woke up</b>. |\n| The plane | <b>took off</b>. |\n\n### І так, і так\nДеякі phrasal verbs бувають і з об'єктом, і без нього:\n- Let's <b>clean up</b>. — Let's <b>clean up</b> the kitchen.\n- Don't <b>give up</b>! — He <b>gave up</b> smoking.",
+            "en": "## Transitive and intransitive\nAn **object** is the person or thing that receives the action: who? what? Whether a phrasal verb needs an object affects how we build the sentence.\n\n### Transitive — with an object\n**Transitive** phrasal verbs need an object.\n\n| Subject | Phrasal verb | Object |\n|---|---|---|\n| Olha | <b>filled in</b> | the form. |\n| The chef | <b>measured out</b> | the flour. |\n\n### Intransitive — without an object\n**Intransitive** phrasal verbs don't take an object: the sentence is already complete.\n\n| Subject | Phrasal verb |\n|---|---|\n| I | <b>woke up</b>. |\n| The plane | <b>took off</b>. |\n\n### Both\nSome phrasal verbs can be used both with and without an object:\n- Let's <b>clean up</b>. — Let's <b>clean up</b> the kitchen.\n- Don't <b>give up</b>! — He <b>gave up</b> smoking."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як додати об'єкт до intransitive\nДеяким intransitive phrasal verbs потрібен **прийменник**, щоб приєднати об'єкт.\n\n| Без об'єкта | З об'єктом |\n|---|---|\n| We <b>checked out</b> at 11. | We <b>checked out of</b> the hotel at 11. |\n| Anna and Max <b>made up</b> after the fight. | Anna <b>made up with</b> Max after the fight. |\n| I usually <b>set off</b> at 8. | I usually <b>set off for</b> work at 8. |\n| Slow down, I can't <b>keep up</b>! | Slow down, I can't <b>keep up with</b> you! |\n\n> 📌 Без прийменника об'єкт не приєднаєш: ❌ I can't keep up you. → ✅ I can't <b>keep up with</b> you.",
+            "en": "## Adding an object to an intransitive verb\nSome intransitive phrasal verbs need a **preposition** to connect an object.\n\n| Without an object | With an object |\n|---|---|\n| We <b>checked out</b> at 11. | We <b>checked out of</b> the hotel at 11. |\n| Anna and Max <b>made up</b> after the fight. | Anna <b>made up with</b> Max after the fight. |\n| I usually <b>set off</b> at 8. | I usually <b>set off for</b> work at 8. |\n| Slow down, I can't <b>keep up</b>! | Slow down, I can't <b>keep up with</b> you! |\n\n> 📌 Without the preposition you can't add the object: ❌ I can't keep up you. → ✅ I can't <b>keep up with</b> you."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "«The plane took off.» The phrasal verb is…",
+            "options": [
+              "transitive (з об'єктом)",
+              "intransitive (без об'єкта)"
+            ],
+            "answer": 1,
+            "explanation": "Після **took off** немає об'єкта, речення закінчене → **intransitive**."
+          },
+          {
+            "type": "choice",
+            "question": "«Please fill in this form.» The phrasal verb is…",
+            "options": [
+              "transitive (з об'єктом)",
+              "intransitive (без об'єкта)"
+            ],
+            "answer": 0,
+            "explanation": "**Fill in** що? — **this form**. Є об'єкт → **transitive**."
+          },
+          {
+            "type": "choice",
+            "question": "«I woke up at 5 am.» The phrasal verb is…",
+            "options": [
+              "transitive (з об'єктом)",
+              "intransitive (без об'єкта)"
+            ],
+            "answer": 1,
+            "explanation": "**At 5 am** — це час, а не об'єкт. На питання «кого? що?» нічого не відповідає → **intransitive**."
+          },
+          {
+            "type": "choice",
+            "question": "Which phrasal verb can be used both with and without an object?",
+            "options": [
+              "clean up",
+              "wake up",
+              "take off (злітати)"
+            ],
+            "answer": 0,
+            "explanation": "Можна сказати і **Let's clean up**, і **Let's clean up the room**. Тож **clean up** буває і з об'єктом, і без."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "We checked out ___ the hotel at noon.",
+            "answers": [
+              "of"
+            ],
+            "explanation": "Щоб додати об'єкт до **check out**, потрібен прийменник **of**: check out **of** the hotel."
+          },
+          {
+            "type": "input",
+            "question": "Ira finally made up ___ her sister.",
+            "answers": [
+              "with"
+            ],
+            "explanation": "**Make up with somebody** — помиритися з кимось. Об'єкт приєднує **with**."
+          },
+          {
+            "type": "input",
+            "question": "We set off ___ the airport at 4 am.",
+            "answers": [
+              "for"
+            ],
+            "explanation": "**Set off for** + місце — вирушити кудись. Без об'єкта просто **set off**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "I can't keep up you.",
+              "I can't keep up with you."
+            ],
+            "answer": 1,
+            "explanation": "**Keep up** — intransitive. Щоб додати об'єкт **you**, потрібен прийменник: **keep up with** you."
+          }
+        ]
+      },
+      {
+        "id": "separable",
+        "title": "Separable чи inseparable",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Separable phrasal verbs\nУ **separable** (роздільних) phrasal verbs об'єкт може стояти **після частки** або **між дієсловом і часткою**. Значення від цього не змінюється.\n\n| Об'єкт після частки | Об'єкт посередині |\n|---|---|\n| She <b>turned off</b> the TV. | She <b>turned</b> the TV <b>off</b>. |\n| Can you <b>pick up</b> the kids? | Can you <b>pick</b> the kids <b>up</b>? |\n| Please <b>put away</b> your phones. | Please <b>put</b> your phones <b>away</b>. |\n| I <b>wrote down</b> her number. | I <b>wrote</b> her number <b>down</b>. |\n\n### Займенник — тільки посередині\nЯкщо об'єкт — займенник (it, them, him, her, me, us, you), він **обов'язково** стоїть між дієсловом і часткою.\n\n✅ She <b>turned it off</b>.<br>❌ She turned off it.\n\n✅ Can you <b>pick them up</b>?<br>❌ Can you pick up them?\n\n✅ I <b>wrote it down</b>.<br>❌ I wrote down it.",
+            "en": "## Separable phrasal verbs\nWith **separable** phrasal verbs, the object can go **after the particle** or **between the verb and the particle**. This doesn't change the meaning.\n\n| Object after the particle | Object in the middle |\n|---|---|\n| She <b>turned off</b> the TV. | She <b>turned</b> the TV <b>off</b>. |\n| Can you <b>pick up</b> the kids? | Can you <b>pick</b> the kids <b>up</b>? |\n| Please <b>put away</b> your phones. | Please <b>put</b> your phones <b>away</b>. |\n| I <b>wrote down</b> her number. | I <b>wrote</b> her number <b>down</b>. |\n\n### Pronouns go only in the middle\nIf the object is a pronoun (it, them, him, her, me, us, you), it **must** go between the verb and the particle.\n\n✅ She <b>turned it off</b>.<br>❌ She turned off it.\n\n✅ Can you <b>pick them up</b>?<br>❌ Can you pick up them?\n\n✅ I <b>wrote it down</b>.<br>❌ I wrote down it."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Inseparable phrasal verbs\nВ **inseparable** (нероздільних) phrasal verbs дієслово й частка **завжди разом**. Об'єкт стоїть після частки, хоч іменник, хоч займенник.\n\n✅ I <b>came across</b> an old photo. → I <b>came across</b> it.<br>❌ I came an old photo across. / ❌ I came it across.\n\n- She <b><abbr title=\"доглядає за\">looks after</abbr></b> her grandma. → She <b>looks after</b> her.\n- I need to <b><abbr title=\"переглянути, повторити\">go over</abbr></b> the rules again.\n- Tom <b><abbr title=\"схожий на (когось зі старших родичів)\">takes after</abbr></b> his mum — they have the same smile.\n- I <b><abbr title=\"випадково зустріла\">bumped into</abbr></b> my teacher at the cinema.\n\nIntransitive phrasal verbs теж не розділяються — об'єкта в них немає:\n- He <b><abbr title=\"довго спить, прокидається пізно\">sleeps in</abbr></b> on Sundays.\n- <b><abbr title=\"заходь, навідайся\">Drop by</abbr></b> any time you like.",
+            "en": "## Inseparable phrasal verbs\nWith **inseparable** phrasal verbs, the verb and the particle **always stay together**. The object goes after the particle, whether it's a noun or a pronoun.\n\n✅ I <b>came across</b> an old photo. → I <b>came across</b> it.<br>❌ I came an old photo across. / ❌ I came it across.\n\n- She <b><abbr title=\"доглядає за\">looks after</abbr></b> her grandma. → She <b>looks after</b> her.\n- I need to <b><abbr title=\"переглянути, повторити\">go over</abbr></b> the rules again.\n- Tom <b><abbr title=\"схожий на (когось зі старших родичів)\">takes after</abbr></b> his mum — they have the same smile.\n- I <b><abbr title=\"випадково зустріла\">bumped into</abbr></b> my teacher at the cinema.\n\nIntransitive phrasal verbs don't separate either — they have no object:\n- He <b><abbr title=\"довго спить, прокидається пізно\">sleeps in</abbr></b> on Sundays.\n- <b><abbr title=\"заходь, навідайся\">Drop by</abbr></b> any time you like."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Одне дієслово — обидва варіанти\nДеякі phrasal verbs бувають і separable, і inseparable, залежно від значення. Наприклад, **get back**:\n\n| Значення | Приклад |\n|---|---|\n| повернути собі річ — **separable**, об'єкт між get і back | I finally <b>got</b> my book <b>back</b> from Ira. |\n| повернутися звідкись — **inseparable** | We <b>got back from</b> Spain on Sunday. |\n\n> 📌 Словники показують, чи можна розділити phrasal verb: **turn something off** — об'єкт можна поставити посередині; **look after somebody** — об'єкт тільки після частки.",
+            "en": "## One verb — both types\nSome phrasal verbs can be separable or inseparable, depending on the meaning. For example, **get back**:\n\n| Meaning | Example |\n|---|---|\n| to get something back — **separable**, the object goes between get and back | I finally <b>got</b> my book <b>back</b> from Ira. |\n| to return from a place — **inseparable** | We <b>got back from</b> Spain on Sunday. |\n\n> 📌 Dictionaries show whether a phrasal verb can be separated: **turn something off** — the object can go in the middle; **look after somebody** — the object goes only after the particle."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct sentence"
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "Turn off it, please.",
+              "Turn it off, please."
+            ],
+            "answer": 1,
+            "explanation": "**Turn off** — separable. Займенник **it** стоїть тільки між дієсловом і часткою: **turn it off**."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "She looks her little brother after.",
+              "She looks after her little brother."
+            ],
+            "answer": 1,
+            "explanation": "**Look after** — inseparable: дієслово й частка завжди разом, об'єкт після них."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "Can you pick up the kids at 3?",
+              "Can you pick the kids up at 3?",
+              "Обидва речення правильні"
+            ],
+            "answer": 2,
+            "explanation": "**Pick up** — separable, а об'єкт **the kids** — іменник. Він може стояти і після частки, і посередині."
+          },
+          {
+            "type": "choice",
+            "question": "",
+            "options": [
+              "I came across it in an old box.",
+              "I came it across in an old box."
+            ],
+            "answer": 0,
+            "explanation": "**Come across** — inseparable. Навіть займенник **it** стоїть після частки."
+          },
+          {
+            "type": "heading",
+            "text": "Make sentences"
+          },
+          {
+            "type": "input",
+            "question": "it / turn / off / please",
+            "answers": [
+              "Turn it off, please",
+              "Turn it off please",
+              "Please turn it off"
+            ],
+            "explanation": "Займенник **it** з separable phrasal verb — посередині: **turn it off**."
+          },
+          {
+            "type": "input",
+            "question": "them / I / threw / away",
+            "answers": [
+              "I threw them away"
+            ],
+            "explanation": "**Throw away** — separable, тож займенник **them** між дієсловом і часткою: **threw them away**."
+          },
+          {
+            "type": "input",
+            "question": "after / she / him / looks",
+            "answers": [
+              "She looks after him"
+            ],
+            "explanation": "**Look after** — inseparable: **looks after** разом, займенник **him** після частки."
+          },
+          {
+            "type": "heading",
+            "text": "Correct the mistakes"
+          },
+          {
+            "type": "input",
+            "question": "I found your keys and picked up them.",
+            "answers": [
+              "I found your keys and picked them up"
+            ],
+            "explanation": "**Pick up** — separable. Займенник **them** не може стояти в кінці: **picked them up**."
+          },
+          {
+            "type": "input",
+            "question": "My grandma looks my cat after when I'm away.",
+            "answers": [
+              "My grandma looks after my cat when I'm away",
+              "My grandma looks after my cat when I am away"
+            ],
+            "explanation": "**Look after** — inseparable: не розділяємо, об'єкт **my cat** після частки."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "«We got back from Rome on Monday.» Here «get back from» means…",
+            "options": [
+              "повернутися звідкись",
+              "отримати щось назад"
+            ],
+            "answer": 0,
+            "explanation": "**Get back from** + місце — повернутися. У цьому значенні phrasal verb inseparable."
+          }
+        ]
+      },
+      {
+        "id": "meanings",
+        "title": "Значення й регістр",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Кілька значень\nБагато phrasal verbs мають **кілька значень**, які можуть бути зовсім не пов'язані між собою. Яке значення мається на увазі, підказує контекст.\n\n| Phrasal verb | Значення | Приклад |\n|---|---|---|\n| do up | застебнути (одяг) | <b>Do up</b> your jacket, it's cold. |\n| do up | відремонтувати, оновити | They <b>did up</b> an old house in the village. |\n| take off | зняти (одяг, взуття) | Please <b>take off</b> your shoes. |\n| take off | злетіти (про літак) | Our plane <b>took off</b> an hour late. |",
+            "en": "## Several meanings\nMany phrasal verbs have **more than one meaning**, and these meanings can be completely unrelated. The context tells you which one is meant.\n\n| Phrasal verb | Meaning | Example |\n|---|---|---|\n| do up | to fasten (clothes) | <b>Do up</b> your jacket, it's cold. |\n| do up | to repair and improve | They <b>did up</b> an old house in the village. |\n| take off | to remove (clothes, shoes) | Please <b>take off</b> your shoes. |\n| take off | to leave the ground (a plane) | Our plane <b>took off</b> an hour late. |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Буквальне й переносне значення\nЧасто phrasal verb має **буквальне** значення (дію, яку можна побачити) і **переносне**, складніше.\n\n| | Буквальне | Переносне |\n|---|---|---|\n| break up | She <b>broke up</b> the chocolate bar and shared it.<br>(розламала на шматки) | Kate and Sam <b>broke up</b> last year.<br>(розійшлися: буквально нічого не зламалося) |\n| pick up | Can you <b>pick up</b> that pen from the floor?<br>(підняти) | I <b>picked up</b> some Spanish on holiday.<br>(вивчив мимохідь) |",
+            "en": "## Literal and metaphorical meanings\nA phrasal verb often has a **literal** meaning (an action you can see) and a **metaphorical** one, which is more complicated.\n\n| | Literal | Metaphorical |\n|---|---|---|\n| break up | She <b>broke up</b> the chocolate bar and shared it.<br>(separated it into pieces) | Kate and Sam <b>broke up</b> last year.<br>(ended their relationship: nothing was literally broken) |\n| pick up | Can you <b>pick up</b> that pen from the floor?<br>(lift it) | I <b>picked up</b> some Spanish on holiday.<br>(learned it without studying) |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Регістр: розмовне чи офіційне\nДеякі phrasal verbs звучать нейтрально й підходять навіть для офіційних ситуацій, але багато з них — **розмовні**. Для багатьох phrasal verbs є синонім з одного слова, який звучить **офіційніше**.\n\n| Phrasal verb (менш офіційно) | Одне слово (офіційніше) |\n|---|---|\n| carry on | continue |\n| find out | discover |\n| put off | postpone |\n| turn down | reject |\n| come back | return |\n| soldier on | persevere |\n\nЦі два речення означають те саме, але звучать по-різному:\n- Despite all the problems, the team <b>persevered</b>. — офіційно, як у звіті.\n- Despite all the problems, the team <b>soldiered on</b>. — невимушено, як у розмові.",
+            "en": "## Register: informal or formal\nSome phrasal verbs sound neutral and work even in formal situations, but many of them are **informal**. Many phrasal verbs have a one-word equivalent that sounds **more formal**.\n\n| Phrasal verb (less formal) | One word (more formal) |\n|---|---|\n| carry on | continue |\n| find out | discover |\n| put off | postpone |\n| turn down | reject |\n| come back | return |\n| soldier on | persevere |\n\nThese two sentences mean the same thing, but they sound different:\n- Despite all the problems, the team <b>persevered</b>. — formal, like in a report.\n- Despite all the problems, the team <b>soldiered on</b>. — relaxed, like in a conversation."
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "«Do up your coat, it's windy.» Here «do up» means…",
+            "options": [
+              "застебнути",
+              "відремонтувати"
+            ],
+            "answer": 0,
+            "explanation": "Ідеться про одяг → **do up** = застебнути."
+          },
+          {
+            "type": "choice",
+            "question": "«They did up the kitchen last summer.» Here «do up» means…",
+            "options": [
+              "застебнути",
+              "відремонтувати"
+            ],
+            "answer": 1,
+            "explanation": "Кухню не застібають → **do up** = відремонтувати, оновити."
+          },
+          {
+            "type": "choice",
+            "question": "«Jake and Mia broke up last month.» The meaning is…",
+            "options": [
+              "literal (буквальне)",
+              "metaphorical (переносне)"
+            ],
+            "answer": 1,
+            "explanation": "Буквально нічого не зламалося: Джейк і Мія розійшлися. Це переносне значення."
+          },
+          {
+            "type": "choice",
+            "question": "«He broke up the bread and fed the ducks.» The meaning is…",
+            "options": [
+              "literal (буквальне)",
+              "metaphorical (переносне)"
+            ],
+            "answer": 0,
+            "explanation": "Хліб справді розламали на шматки — це буквальне значення **break up**."
+          },
+          {
+            "type": "choice",
+            "question": "Which word is a more formal equivalent of «find out»?",
+            "options": [
+              "discover",
+              "look",
+              "search"
+            ],
+            "answer": 0,
+            "explanation": "**Find out** = **discover**, але однослівний варіант звучить офіційніше."
+          },
+          {
+            "type": "choice",
+            "question": "Which phrasal verb is a less formal equivalent of «postpone»?",
+            "options": [
+              "put off",
+              "put on",
+              "put up"
+            ],
+            "answer": 0,
+            "explanation": "**Put off** — відкласти на пізніше. Те саме, що **postpone**, тільки невимушеніше."
+          },
+          {
+            "type": "heading",
+            "text": "Complete the sentences"
+          },
+          {
+            "type": "input",
+            "question": "continue = carry ___",
+            "answers": [
+              "on"
+            ],
+            "explanation": "**Carry on** = **continue** — продовжувати."
+          },
+          {
+            "type": "input",
+            "question": "return = come ___",
+            "answers": [
+              "back"
+            ],
+            "explanation": "**Come back** = **return** — повертатися."
+          },
+          {
+            "type": "input",
+            "question": "reject = turn ___",
+            "answers": [
+              "down"
+            ],
+            "explanation": "**Turn down** = **reject** — відхилити (пропозицію, запрошення)."
+          }
+        ]
+      },
+      {
+        "id": "nouns-adjectives",
+        "title": "Іменники й прикметники",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Phrasal nouns\nВід деяких phrasal verbs утворюються **іменники**. Найчастіше дієслово й частку просто **пишуть разом**.\n\n| Phrasal verb | Phrasal noun |\n|---|---|\n| The teacher <b>handed out</b> the tests. | Read the <b>handout</b> before class. |\n| The company wants to <b>cut back</b> on costs. | More <b>cutbacks</b> are coming. |\n| Too many students <b>drop out</b> of this course. | The course has a lot of <b>dropouts</b>. |\n| We want to <b>get away</b> for the weekend. | A weekend <b>getaway</b> sounds perfect. |\n\nІноді частка стає **перед** дієсловом:\n\n| Phrasal verb | Phrasal noun |\n|---|---|\n| It's <b>pouring down</b> outside. | We got caught in a <b>downpour</b>. |\n| The war <b>broke out</b> in 1939. | the <b>outbreak</b> of the war |",
+            "en": "## Phrasal nouns\nSome nouns are formed from phrasal verbs. Most often the verb and the particle are simply **written together**.\n\n| Phrasal verb | Phrasal noun |\n|---|---|\n| The teacher <b>handed out</b> the tests. | Read the <b>handout</b> before class. |\n| The company wants to <b>cut back</b> on costs. | More <b>cutbacks</b> are coming. |\n| Too many students <b>drop out</b> of this course. | The course has a lot of <b>dropouts</b>. |\n| We want to <b>get away</b> for the weekend. | A weekend <b>getaway</b> sounds perfect. |\n\nSometimes the particle goes **in front of** the verb:\n\n| Phrasal verb | Phrasal noun |\n|---|---|\n| It's <b>pouring down</b> outside. | We got caught in a <b>downpour</b>. |\n| The war <b>broke out</b> in 1939. | the <b>outbreak</b> of the war |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Phrasal adjectives\nТак само утворюються **прикметники**: дієслово й частку пишуть разом або **через дефіс**, часто з -ed.\n\n| Phrasal verb | Phrasal adjective |\n|---|---|\n| Please <b>tone down</b> the colours. | I prefer a <b>toned-down</b> design. |\n| He <b>watered down</b> his criticism. | It was a <b>watered-down</b> version of the truth. |\n| The shop <b>knocked down</b> its prices. | We bought it at a <b>knockdown</b> price. |\n\nІноді частка стає **перед** дієсловом:\n\n| Phrasal verb | Phrasal adjective |\n|---|---|\n| She always <b>speaks out</b> about animal rights. | She is very <b>outspoken</b>. |\n| <b>Stretch</b> your arms <b>out</b>. | He stood with his arms <b>outstretched</b>. |",
+            "en": "## Phrasal adjectives\nAdjectives are formed in the same way: the verb and the particle are written together or **with a hyphen**, often with -ed.\n\n| Phrasal verb | Phrasal adjective |\n|---|---|\n| Please <b>tone down</b> the colours. | I prefer a <b>toned-down</b> design. |\n| He <b>watered down</b> his criticism. | It was a <b>watered-down</b> version of the truth. |\n| The shop <b>knocked down</b> its prices. | We bought it at a <b>knockdown</b> price. |\n\nSometimes the particle goes **in front of** the verb:\n\n| Phrasal verb | Phrasal adjective |\n|---|---|\n| She always <b>speaks out</b> about animal rights. | She is very <b>outspoken</b>. |\n| <b>Stretch</b> your arms <b>out</b>. | He stood with his arms <b>outstretched</b>. |"
+          }
+        ],
+        "practice": [
+          {
+            "type": "heading",
+            "text": "Find the word"
+          },
+          {
+            "type": "input",
+            "question": "The teacher handed out worksheets. → Everyone got a ___.",
+            "answers": [
+              "handout"
+            ],
+            "explanation": "Від **hand out** — іменник **handout**: дієслово й частка разом."
+          },
+          {
+            "type": "input",
+            "question": "War broke out in 1914. → the ___ of the war",
+            "answers": [
+              "outbreak"
+            ],
+            "explanation": "Від **break out** — іменник **outbreak**: тут частка стає перед дієсловом."
+          },
+          {
+            "type": "input",
+            "question": "She always speaks out about her opinions. → She is very ___.",
+            "answers": [
+              "outspoken"
+            ],
+            "explanation": "Від **speak out** — прикметник **outspoken**: частка спереду, дієслово у формі V3."
+          },
+          {
+            "type": "input",
+            "question": "Please tone down the colours. → I'd like a more ___ design.",
+            "answers": [
+              "toned-down",
+              "toned down"
+            ],
+            "explanation": "Від **tone down** — прикметник **toned-down**: через дефіс і з -ed."
+          },
+          {
+            "type": "input",
+            "question": "Many students drop out of this course. → There are many ___.",
+            "answers": [
+              "dropouts",
+              "drop-outs"
+            ],
+            "explanation": "Від **drop out** — іменник **dropout**, у множині **dropouts**."
+          },
+          {
+            "type": "heading",
+            "text": "Choose the correct answer"
+          },
+          {
+            "type": "choice",
+            "question": "We need a weekend ___ — somewhere quiet by the sea.",
+            "options": [
+              "getaway",
+              "get away",
+              "awayget"
+            ],
+            "answer": 0,
+            "explanation": "Після **a weekend** потрібен іменник: **getaway**, разом."
+          },
+          {
+            "type": "choice",
+            "question": "It rained heavily, and we got caught in a ___.",
+            "options": [
+              "pourdown",
+              "downpour",
+              "pour-down"
+            ],
+            "answer": 1,
+            "explanation": "Від **pour down** — іменник **downpour**: частка стоїть спереду."
+          }
+        ]
+      }
+    ],
+    "shared": {
+      "title": "Усі теми разом",
+      "theory": [
+        {
+          "type": "theory",
+          "markdown": "## Типові помилки\n#### 1. Закінчення на частці\n❌ He wake ups at 7.<br>✅ He <b>wakes up</b> at 7.<br>❌ She look aftered the baby.<br>✅ She <b>looked after</b> the baby.\n\n#### 2. Частка перед дієсловом\n❌ Please off turn the light.<br>✅ Please <b>turn off</b> the light.\n\n#### 3. Займенник після частки в separable\n❌ I found my keys and picked up them.<br>✅ I found my keys and <b>picked them up</b>.\n\n#### 4. Об'єкт усередині inseparable\n❌ Who looks your dog after?<br>✅ Who <b>looks after</b> your dog?\n\n#### 5. Пропущений прийменник\n❌ I can't keep up you.<br>✅ I can't <b>keep up with</b> you.\n\n#### 6. Переклад по словах\n❌ I ran into Kate = «Я вбіг у Кейт».<br>✅ <b>Run into</b> somebody — випадково зустріти когось.",
+          "en": "## Common mistakes\n#### 1. An ending on the particle\n❌ He wake ups at 7.<br>✅ He <b>wakes up</b> at 7.<br>❌ She look aftered the baby.<br>✅ She <b>looked after</b> the baby.\n\n#### 2. The particle before the verb\n❌ Please off turn the light.<br>✅ Please <b>turn off</b> the light.\n\n#### 3. A pronoun after the particle of a separable verb\n❌ I found my keys and picked up them.<br>✅ I found my keys and <b>picked them up</b>.\n\n#### 4. An object inside an inseparable verb\n❌ Who looks your dog after?<br>✅ Who <b>looks after</b> your dog?\n\n#### 5. A missing preposition\n❌ I can't keep up you.<br>✅ I can't <b>keep up with</b> you.\n\n#### 6. Translating word by word\n❌ I ran into Kate = \"I ran and hit Kate.\"<br>✅ <b>Run into</b> somebody — to meet somebody by chance."
+        }
+      ],
+      "practice": [
+        {
+          "type": "heading",
+          "text": "Correct the mistakes"
+        },
+        {
+          "type": "input",
+          "question": "She get ups at 7 every day.",
+          "answers": [
+            "She gets up at 7 every day"
+          ],
+          "explanation": "Закінчення -s отримує дієслово: **gets up**. Частка не змінюється."
+        },
+        {
+          "type": "input",
+          "question": "Please turn up it.",
+          "answers": [
+            "Please turn it up"
+          ],
+          "explanation": "**Turn up** — separable, займенник **it** стоїть посередині: **turn it up**."
+        },
+        {
+          "type": "input",
+          "question": "Who is looking your dog after?",
+          "answers": [
+            "Who is looking after your dog?",
+            "Who's looking after your dog?"
+          ],
+          "explanation": "**Look after** — inseparable: **looking after** разом, об'єкт після частки."
+        },
+        {
+          "type": "input",
+          "question": "Yesterday we go outed for pizza.",
+          "answers": [
+            "Yesterday we went out for pizza",
+            "We went out for pizza yesterday"
+          ],
+          "explanation": "Past Simple від **go** — **went**. До частки **out** закінчення не додаємо."
+        },
+        {
+          "type": "heading",
+          "text": "Choose the correct answer"
+        },
+        {
+          "type": "choice",
+          "question": "The verb in a phrasal verb…",
+          "options": [
+            "changes like any other verb",
+            "never changes"
+          ],
+          "answer": 0,
+          "explanation": "Дієслово змінюється як звичайно: **gets up**, **got up**, **getting up**."
+        },
+        {
+          "type": "choice",
+          "question": "The particle in a phrasal verb…",
+          "options": [
+            "takes -s, -ed and -ing",
+            "never changes"
+          ],
+          "answer": 1,
+          "explanation": "Частка завжди незмінна: up, out, off лишаються такими в будь-якому часі."
+        },
+        {
+          "type": "choice",
+          "question": "With a separable phrasal verb, a pronoun object goes…",
+          "options": [
+            "after the particle",
+            "between the verb and the particle"
+          ],
+          "answer": 1,
+          "explanation": "Займенник — тільки посередині: **turn it off**, **pick them up**."
+        },
+        {
+          "type": "choice",
+          "question": "«Handout», «getaway» and «dropout» are…",
+          "options": [
+            "phrasal nouns",
+            "phrasal adjectives",
+            "three-word phrasal verbs"
+          ],
+          "answer": 0,
+          "explanation": "Це іменники, утворені з phrasal verbs: hand out, get away, drop out → **phrasal nouns**."
+        },
+        {
+          "type": "choice",
+          "question": "Which sentence is more formal?",
+          "options": [
+            "We'll carry on after the break.",
+            "We'll continue after the break."
+          ],
+          "answer": 1,
+          "explanation": "**Continue** — однослівний синонім **carry on**, і він звучить офіційніше."
+        }
+      ]
+    }
+  },
+  "homework": [
+    {
+      "type": "heading",
+      "text": "Put the verb in the correct form"
+    },
+    {
+      "type": "input",
+      "question": "Last summer my parents ___ (do up) our old kitchen.",
+      "answers": [
+        "did up"
+      ],
+      "explanation": "**Last summer** → Past Simple: **did up**. Частка **up** не змінюється."
+    },
+    {
+      "type": "input",
+      "question": "Be quiet! Grandpa ___ (lie down) right now.",
+      "answers": [
+        "is lying down",
+        "'s lying down",
+        "Grandpa is lying down",
+        "Grandpa's lying down"
+      ],
+      "explanation": "**Right now** → Present Continuous: **is lying down**. -ing додаємо до дієслова."
+    },
+    {
+      "type": "input",
+      "question": "She ___ (not / get on with) her new boss.",
+      "answers": [
+        "doesn't get on with",
+        "does not get on with",
+        "She doesn't get on with",
+        "She does not get on with"
+      ],
+      "explanation": "Present Simple, she → **doesn't get on with**. Усі три частини phrasal verb лишаються разом."
+    },
+    {
+      "type": "heading",
+      "text": "Choose the correct sentence"
+    },
+    {
+      "type": "choice",
+      "question": "",
+      "options": [
+        "I wrote down it.",
+        "I wrote it down.",
+        "I wrote it downed."
+      ],
+      "answer": 1,
+      "explanation": "**Write down** — separable, займенник **it** посередині. Минулу форму має тільки дієслово: **wrote**."
+    },
+    {
+      "type": "choice",
+      "question": "",
+      "options": [
+        "Who looks the kids after when you work?",
+        "Who looks after the kids when you work?"
+      ],
+      "answer": 1,
+      "explanation": "**Look after** — inseparable: об'єкт **the kids** стоїть після частки."
+    },
+    {
+      "type": "heading",
+      "text": "Complete the sentences"
+    },
+    {
+      "type": "input",
+      "question": "We've run out ___ bread — can you buy some?",
+      "answers": [
+        "of"
+      ],
+      "explanation": "**Run out of** — phrasal verb із трьох слів, прийменник **of** приєднує об'єкт."
+    },
+    {
+      "type": "input",
+      "question": "I'm so glad you made up ___ your best friend.",
+      "answers": [
+        "with"
+      ],
+      "explanation": "**Make up with somebody** — помиритися з кимось. Без об'єкта було б просто **made up**."
+    },
+    {
+      "type": "input",
+      "question": "The music is too loud. Can you turn it ___?",
+      "answers": [
+        "down"
+      ],
+      "explanation": "**Turn down** — зробити тихіше. Займенник **it** стоїть між дієсловом і часткою."
+    },
+    {
+      "type": "heading",
+      "text": "Choose the correct answer"
+    },
+    {
+      "type": "choice",
+      "question": "«Our flight took off at midnight.» The phrasal verb here is…",
+      "options": [
+        "transitive",
+        "intransitive"
+      ],
+      "answer": 1,
+      "explanation": "Після **took off** немає об'єкта (**at midnight** — це час) → intransitive."
+    },
+    {
+      "type": "choice",
+      "question": "«Take off your hat, please.» Here «take off» means…",
+      "options": [
+        "злетіти",
+        "зняти"
+      ],
+      "answer": 1,
+      "explanation": "Ідеться про одяг → **take off** = зняти."
+    },
+    {
+      "type": "choice",
+      "question": "Which word is a more formal equivalent of «turn down an offer»?",
+      "options": [
+        "reject",
+        "refuse down",
+        "return"
+      ],
+      "answer": 0,
+      "explanation": "**Turn down** = **reject**, однослівний варіант звучить офіційніше."
+    },
+    {
+      "type": "choice",
+      "question": "There are ___ talks between the two companies.",
+      "options": [
+        "ongoing",
+        "going on",
+        "on-go"
+      ],
+      "answer": 0,
+      "explanation": "Перед іменником **talks** потрібен прикметник: від **go on** — **ongoing**."
+    },
+    {
+      "type": "heading",
+      "text": "Correct the mistakes"
+    },
+    {
+      "type": "input",
+      "question": "My little brother looks up me to.",
+      "answers": [
+        "My little brother looks up to me"
+      ],
+      "explanation": "**Look up to** — три слова, які не розділяються: об'єкт **me** стоїть у кінці."
+    },
+    {
+      "type": "input",
+      "question": "Can you pick up them, please?",
+      "answers": [
+        "Can you pick them up, please?",
+        "Can you pick them up please?"
+      ],
+      "explanation": "**Pick up** — separable, тож займенник **them** посередині: **pick them up**."
+    }
+  ]
+}

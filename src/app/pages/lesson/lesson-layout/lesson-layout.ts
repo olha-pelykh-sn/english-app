@@ -18,14 +18,20 @@ import {
   RouterOutlet,
 } from '@angular/router';
 import { filter, map } from 'rxjs';
-import { allGrammarPractice, countGradable, lessonTopics } from '../../../core/models/lesson.model';
+import {
+  allGrammarPractice,
+  countGradable,
+  hasEnglishTheory,
+  lessonTopics,
+} from '../../../core/models/lesson.model';
+import { LangSwitch } from '../../../shared/lang-switch/lang-switch';
 import { LESSON_PHRASES, lessonPhrases } from '../../../core/lesson/lesson-phrases';
 import { LessonStore } from '../lesson.store';
 import { HOMEWORK_TAB, LESSON_KIND_LABEL, LESSON_TABS } from '../lesson-tabs';
 
 @Component({
   selector: 'app-lesson-layout',
-  imports: [RouterLink, RouterLinkActive, RouterOutlet],
+  imports: [RouterLink, RouterLinkActive, RouterOutlet, LangSwitch],
   providers: [
     LessonStore,
     {
@@ -88,6 +94,16 @@ export class LessonLayout {
     ),
     { initialValue: this.router.url },
   );
+
+  /** УКР / ENG — у рядку вкладок, лише на вкладці теорії і якщо в уроці є англійська версія (поле en). */
+  protected readonly showLangSwitch = computed(() => {
+    this.url();
+    const lesson = this.store.lesson();
+    const topics = lesson && lessonTopics(lesson);
+    if (!topics || !hasEnglishTheory(topics)) return false;
+    const current = this.route.firstChild?.snapshot.url[0]?.path;
+    return current === 'grammar' || current === 'phrases';
+  });
 
   constructor() {
     // /lesson/:id, невідома вкладка або вкладка іншого типу уроку → перша вкладка цього уроку

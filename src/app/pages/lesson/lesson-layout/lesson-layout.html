@@ -25,6 +25,9 @@
         {{ tab.label }}
       </a>
     }
+    @if (showLangSwitch()) {
+      <app-lang-switch class="lang-switch" />
+    }
   </nav>
 
   <section class="tab-content">

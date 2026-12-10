@@ -6,5 +6,6 @@
   {"id": "vocabulary-02", "kind": "vocabulary", "number": 2, "title": "Birth, marriage and death"},
   {"id": "vocabulary-03", "kind": "vocabulary", "number": 3, "title": "Parts of the body"},
   {"id": "vocabulary-04", "kind": "vocabulary", "number": 4, "title": "Jobs"},
-  {"id": "phrasal-01", "kind": "phrasal", "number": 1, "title": "Phrases with Take"}
+  {"id": "phrasal-01", "kind": "phrasal", "number": 1, "title": "Phrases with Take"},
+  {"id": "phrasal-02", "kind": "phrasal", "number": 2, "title": "Introducing phrasal verbs"}
 ]

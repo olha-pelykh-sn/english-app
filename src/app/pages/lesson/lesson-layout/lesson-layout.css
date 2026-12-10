@@ -15,6 +15,11 @@
   border-image: linear-gradient(90deg, var(--primary) 0 70%, var(--shine) 70% 100%) 1;
 }
 
+/* Перемикач УКР / ENG — у кінці рядка вкладок, притиснутий праворуч. */
+.lang-switch {
+  margin-left: auto;
+}
+
 .tab {
   padding: 8px 16px;
   border-radius: 999px;
