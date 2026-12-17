@@ -1,0 +1,165 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "grammar-06",
+  "kind": "grammar",
+  "number": 6,
+  "title": "Future Continuous",
+  "grammar": {
+    "topics": [
+      {
+        "id": "future-continuous",
+        "title": "Future Continuous",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Future Continuous — коли вживаємо\n**1\\. Дія буде в процесі в певний момент у майбутньому**\nУ названий час дія вже почнеться і ще не закінчиться.\nThis time tomorrow I<b>'ll be flying</b> to Lisbon.\nDon't call between eight and nine. We<b>'ll be having</b> dinner.\nCome round at six — I<b>'ll be waiting</b> for you in the garden.\nWe <b>won't be working</b> at noon on Saturday.\n\n**2\\. Дія, яка відбудеться за планом або звичним ходом подій**\nМи просто повідомляємо, що так буде. Часто це новини й офіційні оголошення.\nThe mayor <b>will be making</b> a speech later today.\nLater in the show we<b>'ll be talking</b> to a famous chef.\nOur best player is injured, so he <b>won't be playing</b> on Sunday.\n\n**3\\. Майбутня дія, яка має наслідок або дає нагоду**\nI<b>'ll be training</b> after work, so I may be home late.\nI<b>'ll be passing</b> the chemist's later. Do you need anything?\nThe engineers <b>will be switching off</b> the electricity at ten, so please save your work.\nDon't bother asking him for a lift. You<b>'ll be wasting</b> your time.\n\n**4\\. Ввічливе запитання про чиїсь плани**\nМи не тиснемо й ні про що не просимо, а лише цікавимося, що людина й так планує.\n<b>Will</b> you <b>be using</b> the printer this afternoon?\nExcuse me, <b>will</b> we <b>be stopping</b> for lunch on the way?\n\n**5\\. Ввічливо повідомити, що чогось не буде (формально)**\nI'm afraid Ms Brown <b>won't be joining</b> us today.\nUnfortunately, we <b>won't be sending</b> the invoices until Monday.\n\n> 📌 Дієслова стану (**know, like, want, believe**) зазвичай не вживаються в Continuous: **I'll know** the result tomorrow. Докладніше — [Stative Verbs](/guide/stative-verbs).",
+            "en": "## Future Continuous — when to use it\n**1\\. An action in progress at a certain time in the future**\nAt that time the action will already have started and will not be over yet.\nThis time tomorrow I<b>'ll be flying</b> to Lisbon.\nDon't call between eight and nine. We<b>'ll be having</b> dinner.\nCome round at six — I<b>'ll be waiting</b> for you in the garden.\nWe <b>won't be working</b> at noon on Saturday.\n\n**2\\. Something that will happen as planned or in the normal course of events**\nWe simply say that this is how it will be. It is common in news and formal announcements.\nThe mayor <b>will be making</b> a speech later today.\nLater in the show we<b>'ll be talking</b> to a famous chef.\nOur best player is injured, so he <b>won't be playing</b> on Sunday.\n\n**3\\. A future action that has a result or creates a chance**\nI<b>'ll be training</b> after work, so I may be home late.\nI<b>'ll be passing</b> the chemist's later. Do you need anything?\nThe engineers <b>will be switching off</b> the electricity at ten, so please save your work.\nDon't bother asking him for a lift. You<b>'ll be wasting</b> your time.\n\n**4\\. A polite question about someone's plans**\nWe don't push or ask for anything; we only want to know what the person is planning anyway.\n<b>Will</b> you <b>be using</b> the printer this afternoon?\nExcuse me, <b>will</b> we <b>be stopping</b> for lunch on the way?\n\n**5\\. Politely saying that something won't happen (formal)**\nI'm afraid Ms Brown <b>won't be joining</b> us today.\nUnfortunately, we <b>won't be sending</b> the invoices until Monday.\n\n> 📌 State verbs (**know, like, want, believe**) are not usually used in the Continuous: **I'll know** the result tomorrow. More in [Stative Verbs](/guide/stative-verbs)."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\n**will + be + V-ing**\nФорма **однакова для всіх осіб**.\n\n| + | − | ? |\n|---|---|---|\n| Subject + will be + Ving<br>She <b>will be sleeping</b>. / She<b>'ll be sleeping</b>. | Subject + won't be + Ving<br>She <b>won't be sleeping</b>. | Will + subject + be + Ving?<br><b>Will</b> she <b>be sleeping</b>? |\n\n- **'ll** = will, **won't** = will not.\n- Коротка відповідь: <b>Will</b> you <b>be driving</b>? — Yes, I <b>will</b>. / No, I <b>won't</b>.\n- **Спеціальне питання**: Wh-word + will + subject + be + Ving?<br>What <b>will</b> you <b>be doing</b> at midnight?\n\n### Як додавати -ing\n- ✅ Зазвичай **+ing**: *work → working, read → reading*\n- ✂️ Німе **-e** прибираємо: *make → making, drive → driving*\n- 🔁 Коротке дієслово (голосна + приголосна) → приголосну **подвоюємо**: *sit → sitting, run → running*\n- 🔄 **-ie → -y**: *lie → lying, die → dying*\n- ✅ **-y** лишається: *study → studying, play → playing*",
+            "en": "## How to build sentences\n**will + be + V-ing**\nThe form is **the same for all persons**.\n\n| + | − | ? |\n|---|---|---|\n| Subject + will be + Ving<br>She <b>will be sleeping</b>. / She<b>'ll be sleeping</b>. | Subject + won't be + Ving<br>She <b>won't be sleeping</b>. | Will + subject + be + Ving?<br><b>Will</b> she <b>be sleeping</b>? |\n\n- **'ll** = will, **won't** = will not.\n- Short answers: <b>Will</b> you <b>be driving</b>? — Yes, I <b>will</b>. / No, I <b>won't</b>.\n- **Wh-questions**: Wh-word + will + subject + be + Ving?<br>What <b>will</b> you <b>be doing</b> at midnight?\n\n### How to add -ing\n- ✅ Usually **+ing**: *work → working, read → reading*\n- ✂️ Drop a silent **-e**: *make → making, drive → driving*\n- 🔁 Short verb (vowel + consonant) → **double** the consonant: *sit → sitting, run → running*\n- 🔄 **-ie → -y**: *lie → lying, die → dying*\n- ✅ **-y** stays: *study → studying, play → playing*"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n📍 **Конкретний момент**\n- <b>this time tomorrow / next week</b> — <b>This time next week</b> I<b>'ll be lying</b> on the beach.\n- <b>at 5 o'clock tomorrow</b> — <b>At 5 o'clock tomorrow</b> she<b>'ll be teaching</b>.\n- <b>when you arrive / when you get home</b> — The kids <b>will be sleeping</b> <b>when you get home</b>.\n\n📍 **Проміжок часу**\n- <b>all day / all evening</b> — I<b>'ll be studying</b> <b>all evening</b>.\n- <b>between 2 and 4</b> — We<b>'ll be painting</b> the hall <b>between 2 and 4</b>.\n\n📍 **Майбутнє загалом**\n- <b>later / soon</b> — I<b>'ll be seeing</b> him <b>later</b>.\n- <b>still</b> — Do you think you<b>'ll still be living</b> here in ten years?\n\n> 📌 Після **when, while** про майбутнє не ставимо will:\n❌ When you will arrive, we'll be waiting.\n✅ When you <b>arrive</b>, we<b>'ll be waiting</b>.",
+            "en": "## Time expressions\n📍 **A particular moment**\n- <b>this time tomorrow / next week</b> — <b>This time next week</b> I<b>'ll be lying</b> on the beach.\n- <b>at 5 o'clock tomorrow</b> — <b>At 5 o'clock tomorrow</b> she<b>'ll be teaching</b>.\n- <b>when you arrive / when you get home</b> — The kids <b>will be sleeping</b> <b>when you get home</b>.\n\n📍 **A period of time**\n- <b>all day / all evening</b> — I<b>'ll be studying</b> <b>all evening</b>.\n- <b>between 2 and 4</b> — We<b>'ll be painting</b> the hall <b>between 2 and 4</b>.\n\n📍 **The future in general**\n- <b>later / soon</b> — I<b>'ll be seeing</b> him <b>later</b>.\n- <b>still</b> — Do you think you<b>'ll still be living</b> here in ten years?\n\n> 📌 After **when, while** we don't use will for the future:\n❌ When you will arrive, we'll be waiting.\n✅ When you <b>arrive</b>, we<b>'ll be waiting</b>."
+          },
+          {
+            "type": "theory",
+            "markdown": "## will be doing чи will do?\n| will be doing — буду в процесі | will do — зроблю |\n|---|---|\n| At seven we<b>'ll be eating</b>. *(о сьомій вечеря вже триватиме)* | When Ann comes, we<b>'ll eat</b>. *(спершу прийде Енн, потім почнемо)* |\n| I<b>'ll be working</b> all morning. | Wait, I<b>'ll help</b> you. |\n\n### Три часи Continuous\n| Коли | Приклад |\n|---|---|\n| вчора о десятій | Max <b>was working</b>. |\n| зараз десята | Max <b>is working</b>. |\n| завтра о десятій | Max <b>will be working</b>. |",
+            "en": "## will be doing or will do?\n| will be doing — in the middle of it | will do — a single action |\n|---|---|\n| At seven we<b>'ll be eating</b>. *(dinner will already be going on)* | When Ann comes, we<b>'ll eat</b>. *(first Ann comes, then we start)* |\n| I<b>'ll be working</b> all morning. | Wait, I<b>'ll help</b> you. |\n\n### The three Continuous tenses\n| When | Example |\n|---|---|\n| yesterday at ten | Max <b>was working</b>. |\n| it's ten now | Max <b>is working</b>. |\n| tomorrow at ten | Max <b>will be working</b>. |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Наскільки ввічливо ми питаємо\n| Питання | Як звучить |\n|---|---|\n| <b>Are</b> you <b>coming</b> to the party? | пряме питання, до друга |\n| <b>Will</b> you <b>be coming</b> to the party? | м'якше й ввічливіше, наприклад до керівника |\n| <b>Will</b> you <b>come</b> to the party? | це вже запрошення або прохання |",
+            "en": "## How polite is the question?\n| Question | How it sounds |\n|---|---|\n| <b>Are</b> you <b>coming</b> to the party? | a direct question, to a friend |\n| <b>Will</b> you <b>be coming</b> to the party? | softer and more polite, for example to your boss |\n| <b>Will</b> you <b>come</b> to the party? | this is an invitation or a request |"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Типові помилки\n#### 1. Пропущене be\n❌ I will working at six.<br>✅ I <b>will be working</b> at six.\n\n#### 2. Пропущене -ing\n❌ She will be wait for us.<br>✅ She <b>will be waiting</b> for us.\n\n#### 3. going to замість Future Continuous\n❌ This time next month I'm going to live in my new flat.<br>✅ This time next month I<b>'ll be living</b> in my new flat.\n\n#### 4. will після when\n❌ I'll be cooking when you will come.<br>✅ I<b>'ll be cooking</b> when you <b>come</b>.\n\n#### 5. Дієслово стану в Continuous\n❌ By tonight I will be knowing the answer.<br>✅ By tonight I <b>will know</b> the answer.",
+            "en": "## Common mistakes\n#### 1. be is missing\n❌ I will working at six.<br>✅ I <b>will be working</b> at six.\n\n#### 2. -ing is missing\n❌ She will be wait for us.<br>✅ She <b>will be waiting</b> for us.\n\n#### 3. going to instead of Future Continuous\n❌ This time next month I'm going to live in my new flat.<br>✅ This time next month I<b>'ll be living</b> in my new flat.\n\n#### 4. will after when\n❌ I'll be cooking when you will come.<br>✅ I<b>'ll be cooking</b> when you <b>come</b>.\n\n#### 5. A state verb in the Continuous\n❌ By tonight I will be knowing the answer.<br>✅ By tonight I <b>will know</b> the answer."
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Add -ing" },
+          { "type": "input", "question": "write", "answers": ["writing"], "explanation": "Німе **-e** прибираємо: **writing**." },
+          { "type": "input", "question": "swim", "answers": ["swimming"], "explanation": "Коротке дієслово (голосна + приголосна) → подвоюємо: **swimming**." },
+          { "type": "input", "question": "lie", "answers": ["lying"], "explanation": "**-ie** змінюється на **-y**: **lying**." },
+          { "type": "input", "question": "carry", "answers": ["carrying"], "explanation": "**-y** лишається: **carrying**." },
+          { "type": "input", "question": "get", "answers": ["getting"], "explanation": "Подвоюємо кінцеву приголосну: **getting**." },
+
+          { "type": "heading", "text": "Put the verb in the correct form" },
+          { "type": "input", "question": "This time on Friday I ___ (sit) on a train to Krakow.", "answers": ["will be sitting", "'ll be sitting", "I will be sitting", "I'll be sitting"], "explanation": "Дія буде в процесі в певний момент → **will be sitting**." },
+          { "type": "input", "question": "Don't ring the bell after nine. The baby ___ (sleep).", "answers": ["will be sleeping", "'ll be sleeping", "The baby will be sleeping", "The baby'll be sleeping"], "explanation": "Після дев'ятої дитина вже спатиме → **will be sleeping**." },
+          { "type": "input", "question": "We ___ (not/use) the car tomorrow, so you can borrow it.", "answers": ["won't be using", "will not be using", "'ll not be using", "We won't be using", "We will not be using"], "explanation": "Заперечення: **won't be** + Ving. Ця дія дає нагоду іншій." },
+          { "type": "input", "question": "What ___ (you / do) at this time next Sunday?", "answers": ["will you be doing"], "explanation": "Питання: What **will** you **be doing**?" },
+          { "type": "input", "question": "When you get to the airport, a driver ___ (stand) by the exit.", "answers": ["will be standing", "'ll be standing", "a driver will be standing", "a driver'll be standing"], "explanation": "Водій уже стоятиме там, коли ви приїдете → **will be standing**." },
+          { "type": "input", "question": "I ___ (revise) all weekend. My exam is on Monday.", "answers": ["will be revising", "'ll be revising", "I will be revising", "I'll be revising"], "explanation": "**all weekend** — дія триватиме весь проміжок → **will be revising**." },
+
+          { "type": "heading", "text": "Complete the sentences" },
+          { "type": "input", "question": "Good morning and welcome aboard. Today we ___ (travel) through the mountains.", "answers": ["will be travelling", "will be traveling", "'ll be travelling", "'ll be traveling", "we will be travelling", "we'll be travelling", "we will be traveling", "we'll be traveling"], "explanation": "Офіційне оголошення про хід подорожі → **will be travelling** (в американському написанні *traveling*)." },
+          { "type": "input", "question": "The train ___ (arrive) in Vienna at half past four.", "answers": ["will be arriving", "'ll be arriving", "The train will be arriving", "The train'll be arriving"], "explanation": "Звичний, запланований хід подій → **will be arriving**." },
+          { "type": "input", "question": "A member of our team ___ (come) through the carriages with hot drinks.", "answers": ["will be coming", "'ll be coming"], "explanation": "Оголошуємо, що буде за планом → **will be coming**." },
+          { "type": "input", "question": "I'm sorry to say that we ___ (not/stop) at Brno today.", "answers": ["won't be stopping", "will not be stopping", "we won't be stopping", "we will not be stopping"], "explanation": "Ввічливо повідомляємо, що чогось не буде → **won't be stopping**." },
+
+          { "type": "heading", "text": "Choose the correct answer" },
+          { "type": "choice", "question": "Don't phone me at three. I ___ my driving lesson.", "options": ["have been having", "'ll be having", "had"], "answer": 1, "explanation": "О третій урок буде в процесі → **'ll be having**." },
+          { "type": "choice", "question": "Let's wait for Dad, and then we ___ the presents.", "options": ["'ll open", "'ll be opening", "are opening"], "answer": 0, "explanation": "Дія почнеться **після** того, як прийде тато → **will do**." },
+          { "type": "choice", "question": "I'll be going to the post office later, ___.", "options": ["so I can send your parcel", "if you will go", "because I went there"], "answer": 0, "explanation": "Запланована дія дає нагоду для іншої: можу заодно надіслати посилку." },
+          { "type": "choice", "question": "You can deliver the sofa any time on Thursday. I ___ from home.", "options": ["worked", "'ll be working", "am work"], "answer": 1, "explanation": "Увесь день я буду вдома за роботою → **'ll be working**." },
+          { "type": "choice", "question": "This time next year my brother ___ at university.", "options": ["is going to study", "will study", "will be studying"], "answer": 2, "explanation": "**This time next year** — процес у певний момент; **going to** у цьому значенні не вживаємо." },
+          { "type": "choice", "question": "I think I ___ the film. My friends say it's great.", "options": ["'ll be liking", "'ll like", "'ll be like"], "answer": 1, "explanation": "**like** — дієслово стану, в Continuous не вживається → **'ll like**." },
+
+          { "type": "heading", "text": "Make sentences" },
+          { "type": "input", "question": "at 8 pm / we / watch / the final", "answers": ["At 8 pm we will be watching the final.", "At 8 pm we'll be watching the final.", "We will be watching the final at 8 pm.", "We'll be watching the final at 8 pm."], "explanation": "Момент у майбутньому → **will be watching**." },
+          { "type": "input", "question": "I / not / wear / a suit / at the interview", "answers": ["I won't be wearing a suit at the interview.", "I will not be wearing a suit at the interview.", "At the interview I won't be wearing a suit.", "At the interview I will not be wearing a suit."], "explanation": "Заперечення: **won't be wearing**." },
+          { "type": "input", "question": "they / lie / by the pool / this time tomorrow", "answers": ["They will be lying by the pool this time tomorrow.", "They'll be lying by the pool this time tomorrow.", "This time tomorrow they will be lying by the pool.", "This time tomorrow they'll be lying by the pool."], "explanation": "**lie → lying**, а **this time tomorrow** вимагає Future Continuous." },
+
+          { "type": "heading", "text": "Make questions" },
+          { "type": "input", "question": "Are you going to stay for dinner? (more politely)", "answers": ["Will you be staying for dinner?"], "explanation": "Ввічливе питання про плани → **Will you be staying…?**" },
+          { "type": "input", "question": "Do we have a test next week? (more politely)", "answers": ["Will we be having a test next week?"], "explanation": "**Will we be having…?** звучить м'якше, ніж пряме питання." },
+          { "type": "input", "question": "Are you taking your laptop home? (more politely)", "answers": ["Will you be taking your laptop home?"], "explanation": "**Will** + you + **be taking**." },
+          { "type": "input", "question": "where / you / wait / for us?", "answers": ["Where will you be waiting for us?"], "explanation": "Wh-word + **will** + subject + **be** + Ving." },
+
+          { "type": "heading", "text": "Which rule is it?" },
+          { "type": "choice", "question": "«At midnight I'll be driving home.»", "options": ["Процес у певний момент", "Ввічливе питання", "Ввічлива відмова (формально)"], "answer": 0, "explanation": "Названо момент, коли дія триватиме: **at midnight**." },
+          { "type": "choice", "question": "«Will you be needing the meeting room after lunch?»", "options": ["Процес у певний момент", "Ввічливе питання про плани", "Дія з наслідком"], "answer": 1, "explanation": "Людина м'яко цікавиться чужими планами." },
+          { "type": "choice", "question": "«I'll be visiting Grandpa on Sunday. Shall I give him your love?»", "options": ["Дія, яка дає нагоду", "Процес у певний момент", "Ввічливе питання"], "answer": 0, "explanation": "Запланований візит дає нагоду передати вітання." },
+          { "type": "choice", "question": "«The Prime Minister will be answering questions this evening.»", "options": ["Ввічливе питання", "Дія з наслідком", "Запланований хід подій (новини)"], "answer": 2, "explanation": "Так повідомляють у новинах про те, що відбудеться за планом." },
+
+          { "type": "heading", "text": "Correct the mistakes" },
+          { "type": "input", "question": "At noon I will flying over the Alps. → At noon I ___ over the Alps.", "answers": ["will be flying", "'ll be flying"], "explanation": "Пропущене **be**: **will be flying**." },
+          { "type": "input", "question": "She will be work late tonight. → She ___ late tonight.", "answers": ["will be working", "'ll be working", "She will be working", "She'll be working"], "explanation": "Після **will be** потрібна форма на **-ing**." },
+          { "type": "input", "question": "We'll be waiting when the bus will arrive. → We'll be waiting when the bus ___.", "answers": ["arrives"], "explanation": "Після **when** ставимо Present Simple: **arrives**." },
+          { "type": "input", "question": "Will be you joining us? → ___ joining us?", "answers": ["Will you be"], "explanation": "Порядок слів: **will** + subject + **be** + Ving." },
+
+          { "type": "heading", "text": "Translate into English" },
+          { "type": "input", "question": "Завтра в цей час я складатиму іспит.", "answers": ["This time tomorrow I'll be taking an exam.", "This time tomorrow I will be taking an exam.", "I'll be taking an exam this time tomorrow.", "I will be taking an exam this time tomorrow.", "This time tomorrow I'll be taking the exam.", "This time tomorrow I will be taking the exam."], "explanation": "Процес у певний момент → **will be taking**." },
+          { "type": "input", "question": "О сьомій ми будемо смажити м'ясо на грилі, приходьте.", "answers": ["At seven we'll be having a barbecue, come and join us.", "At seven we will be having a barbecue, come and join us.", "We'll be having a barbecue at seven, come and join us.", "We will be having a barbecue at seven, come and join us."], "explanation": "О сьомій барбекю вже триватиме → **will be having a barbecue**." },
+          { "type": "input", "question": "Ви користуватиметеся цим комп'ютером сьогодні ввечері?", "answers": ["Will you be using this computer this evening?", "Will you be using this computer tonight?"], "explanation": "Ввічливе питання про плани → **Will you be using…?**" }
+        ]
+      }
+    ],
+    "shared": {
+      "title": "Continuous чи Basic Future",
+      "practice": [
+        { "type": "heading", "text": "Choose the correct answer" },
+        { "type": "choice", "question": "'We've run out of bread.' 'Has it? I ___ some.'", "options": ["'ll be getting", "'ll get", "get"], "answer": 1, "explanation": "Рішення в момент мовлення → **will**, а не Continuous." },
+        { "type": "choice", "question": "Please don't come at eight. We ___ the baby a bath then.", "options": ["'ll give", "give", "'ll be giving"], "answer": 2, "explanation": "О восьмій купання буде в процесі → **'ll be giving**." },
+        { "type": "choice", "question": "Look at those black clouds! It ___.", "options": ["'s going to pour", "'ll be pouring", "pours"], "answer": 0, "explanation": "Ознаки видно зараз → **going to**." },
+        { "type": "choice", "question": "The concert ___ at 7:30. It says so on the ticket.", "options": ["will be starting to", "starts", "is going start"], "answer": 1, "explanation": "Час із квитка, тобто розклад → **Present Simple**." },
+        { "type": "choice", "question": "'This suitcase is so heavy.' 'Don't worry, I ___ you.'", "options": ["'ll help", "'ll be helping", "am helping"], "answer": 0, "explanation": "Пропозиція допомоги → **will**." },
+        { "type": "choice", "question": "This time next Monday we ___ around Rome.", "options": ["will walk", "are going to walk", "will be walking"], "answer": 2, "explanation": "**This time next Monday** — процес у певний момент → **will be walking**." },
+        { "type": "choice", "question": "I've already decided: I ___ a photography course this spring.", "options": ["'ll take", "'m going to take", "take"], "answer": 1, "explanation": "Рішення прийняте раніше → **going to**." },
+        { "type": "choice", "question": "I can't meet you on Friday. I ___ Olena at the station, she's sent me the time.", "options": ["'m meeting", "'ll meet", "meet"], "answer": 0, "explanation": "Уже домовилися → **Present Continuous**." },
+        { "type": "choice", "question": "___ I open the window for you?", "options": ["Will be", "Shall", "Am"], "answer": 1, "explanation": "Пропозиція з **I** → **Shall I …?**" },
+        { "type": "choice", "question": "___ your bike this weekend? I'd love to borrow it.", "options": ["Shall you use", "Do you using", "Will you be using"], "answer": 2, "explanation": "Ввічливо дізнаємося про плани → **Will you be using…?**" },
+        { "type": "heading", "text": "Put the verb in the correct form" },
+        { "type": "input", "question": "Wait here. I ___ (bring) you a towel.", "answers": ["'ll bring", "will bring", "I'll bring", "I will bring"], "explanation": "Щойно вирішили → **will bring**." },
+        { "type": "input", "question": "Don't call between two and four. I ___ (take) an exam.", "answers": ["will be taking", "'ll be taking", "I will be taking", "I'll be taking"], "explanation": "Увесь цей проміжок іспит триватиме → **will be taking**." },
+        { "type": "input", "question": "Careful with that vase! You ___ (break) it.", "answers": ["are going to break", "'re going to break", "You are going to break", "You're going to break", "will break", "'ll break", "You'll break"], "explanation": "Бачимо, що це от-от станеться → **going to**; **will** теж можливе як попередження." },
+        { "type": "input", "question": "The first bus to the village ___ (leave) at 6:15.", "answers": ["leaves"], "explanation": "Розклад → **Present Simple**." },
+        { "type": "input", "question": "I promise I ___ (not/forget) your birthday.", "answers": ["won't forget", "will not forget"], "explanation": "Обіцянка → **won't** + дієслово." },
+        { "type": "input", "question": "In July my parents ___ (celebrate) their anniversary. They've booked a restaurant.", "answers": ["are celebrating", "'re celebrating", "are going to celebrate", "'re going to celebrate", "will be celebrating", "'ll be celebrating"], "explanation": "Ресторан заброньовано → **are celebrating**; можливі також **are going to celebrate** і **will be celebrating**." },
+        { "type": "input", "question": "At midnight most people in our street ___ (sleep).", "answers": ["will be sleeping", "'ll be sleeping", "will be asleep"], "explanation": "Опівночі сон уже триватиме → **will be sleeping**." },
+        { "type": "input", "question": "I think you ___ (love) this book.", "answers": ["will love", "'ll love", "you will love", "you'll love"], "explanation": "Думка про майбутнє, а **love** — дієслово стану → **will love**." },
+        { "type": "heading", "text": "Which rule is it?" },
+        { "type": "choice", "question": "«I'll carry those bags for you.»", "options": ["Пропозиція допомоги (will)", "Процес у певний момент (Future Continuous)", "Розклад (Present Simple)"], "answer": 0, "explanation": "Рішення допомогти прийняте щойно." },
+        { "type": "choice", "question": "«I'll be carrying boxes all morning.»", "options": ["Рішення в момент мовлення (will)", "Процес протягом проміжку (Future Continuous)", "Намір (going to)"], "answer": 1, "explanation": "**all morning** показує, що дія триватиме." },
+        { "type": "choice", "question": "«We're going to repaint the fence in May.»", "options": ["Ознаки зараз (going to)", "Розклад (Present Simple)", "Намір (going to)"], "answer": 2, "explanation": "Це вже прийняте рішення, а не прогноз." },
+        { "type": "heading", "text": "Correct the mistakes" },
+        { "type": "input", "question": "This time on Sunday I will fly home. → This time on Sunday I ___ home.", "answers": ["will be flying", "'ll be flying"], "explanation": "Процес у певний момент → **will be flying**." },
+        { "type": "input", "question": "'Someone's at the door.' 'I'll be opening it.' → 'I ___ it.'", "answers": ["'ll open", "will open"], "explanation": "Рішення в момент мовлення → просте **will open**." },
+        { "type": "input", "question": "The film will be starting to at nine, according to the programme. → The film ___ at nine.", "answers": ["starts"], "explanation": "Програма сеансів — це розклад → **starts**." },
+        { "type": "heading", "text": "Translate into English" },
+        { "type": "input", "question": "Я подзвоню тобі пізніше, обіцяю.", "answers": ["I'll call you later, I promise.", "I will call you later, I promise.", "I'll phone you later, I promise.", "I promise I'll call you later."], "explanation": "Обіцянка → **will**." },
+        { "type": "input", "question": "Завтра о десятій я працюватиму в саду.", "answers": ["At ten tomorrow I'll be working in the garden.", "At ten tomorrow I will be working in the garden.", "I'll be working in the garden at ten tomorrow.", "I will be working in the garden at ten tomorrow."], "explanation": "Процес у певний момент → **will be working**." },
+        { "type": "input", "question": "Ми збираємося переїхати наступного року.", "answers": ["We're going to move next year.", "We are going to move next year.", "Next year we're going to move.", "We're going to move house next year."], "explanation": "Намір → **going to**." }
+      ]
+    }
+  },
+  "homework": [
+    { "type": "heading", "text": "Choose the correct answer" },
+    { "type": "choice", "question": "At this time on Saturday we ___ our new flat.", "options": ["will be painting", "will painting", "are paint"], "answer": 0, "explanation": "Процес у певний момент → **will be painting**." },
+    { "type": "choice", "question": "Text me when you land. I ___ for the message.", "options": ["'ll wait be", "'ll be waiting", "will waiting"], "answer": 1, "explanation": "Форма: **will be** + Ving → **'ll be waiting**." },
+    { "type": "choice", "question": "'The phone's ringing.' 'OK, I ___ it.'", "options": ["'ll be answering", "am answering", "'ll answer"], "answer": 2, "explanation": "Рішення в момент мовлення → звичайне **will**, а не Continuous." },
+    { "type": "choice", "question": "I'm afraid the director ___ the meeting today.", "options": ["won't be attending", "not attends", "won't attending"], "answer": 0, "explanation": "Формально й ввічливо повідомляємо → **won't be attending**." },
+    { "type": "choice", "question": "___ your car this evening? I need a lift to the station.", "options": ["Will you using", "Will you be using", "Will be you using"], "answer": 1, "explanation": "Ввічливе питання: **will** + you + **be using**." },
+
+    { "type": "heading", "text": "Put the verb in the correct form" },
+    { "type": "input", "question": "In an hour Sofia ___ (run) in the city marathon.", "answers": ["will be running", "'ll be running", "Sofia will be running", "Sofia'll be running"], "explanation": "За годину біг триватиме → **will be running** (подвоюємо n)." },
+    { "type": "input", "question": "I ___ (drive) past your house later, so I can drop off the books.", "answers": ["will be driving", "'ll be driving", "I will be driving", "I'll be driving"], "explanation": "Запланована дія дає нагоду → **will be driving**." },
+    { "type": "input", "question": "My phone ___ (not/work) on the island, so send me an email.", "answers": ["won't be working", "will not be working", "My phone won't be working", "My phone will not be working"], "explanation": "Заперечення: **won't be working**." },
+    { "type": "input", "question": "How long ___ (you / stay) with us?", "answers": ["will you be staying"], "explanation": "Ввічливе питання про плани: **will you be staying**." },
+    { "type": "input", "question": "When we come out of the cinema, it ___ (snow), the forecast says.", "answers": ["will be snowing", "'ll be snowing", "it will be snowing", "it'll be snowing"], "explanation": "Сніг уже йтиме, коли ми вийдемо → **will be snowing**." },
+
+    { "type": "heading", "text": "Make questions" },
+    { "type": "input", "question": "you / use / the iron / tonight?", "answers": ["Will you be using the iron tonight?"], "explanation": "**Will** + you + **be using**." },
+    { "type": "input", "question": "who / look after / the dog / while you're away?", "answers": ["Who will be looking after the dog while you're away?", "Who'll be looking after the dog while you're away?", "Who will be looking after the dog while you are away?"], "explanation": "**who** — підмет, тому одразу **who will be looking after**." },
+
+    { "type": "heading", "text": "Translate into English" },
+    { "type": "input", "question": "Не телефонуй мені о шостій, я буду за кермом.", "answers": ["Don't call me at six, I'll be driving.", "Don't call me at six, I will be driving.", "Don't phone me at six, I'll be driving.", "Don't ring me at six, I'll be driving."], "explanation": "О шостій дія триватиме → **I'll be driving**." },
+    { "type": "input", "question": "Цього часу наступного тижня ми відпочиватимемо біля моря.", "answers": ["This time next week we'll be relaxing by the sea.", "This time next week we will be relaxing by the sea.", "This time next week we'll be resting by the sea.", "We'll be relaxing by the sea this time next week."], "explanation": "**This time next week** → **will be relaxing**." }
+  ]
+}

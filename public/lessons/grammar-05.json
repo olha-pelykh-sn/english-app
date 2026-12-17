@@ -1,0 +1,247 @@
+{
+  "$schema": "./lesson.schema.json",
+  "id": "grammar-05",
+  "kind": "grammar",
+  "number": 5,
+  "title": "Future: will, going to, Present tenses",
+  "grammar": {
+    "topics": [
+      {
+        "id": "will",
+        "title": "will / shall",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## will — коли вживаємо\n**1\\. Рішення в момент мовлення**\nМи вирішуємо щось саме зараз, коли говоримо. Плану заздалегідь не було.\nThe phone's ringing. I<b>'ll get</b> it.\n'The soup or the salad?' 'I<b>'ll have</b> the soup, please.'\nI'm exhausted. I think I<b>'ll stay</b> at home tonight.\n\n**2\\. Пропозиція допомоги, обіцянка, згода, попередження**\nSit down, I<b>'ll make</b> you a cup of tea. *(пропозиція)*\nI<b>'ll text</b> you as I promised. I <b>won't forget</b>. *(обіцянка)*\n'Could you water my plants?' 'Sure, I<b>'ll do</b> it.' *(згода)*\nCareful on the ice — you<b>'ll fall</b>! *(попередження)*\n\n**3\\. Прогноз: наша думка або знання про майбутнє**\nI think our team <b>will win</b>.\nDon't worry, your parents <b>will understand</b>.\nIn fifty years most cars <b>will drive</b> themselves.\n\n**4\\. Факти про майбутнє**\nMy brother <b>will be</b> thirty in March.\nThe next leap year <b>will have</b> 366 days.\n\n**5\\. Відмова і прохання**\nThis window <b>won't open</b>. *(вікно «не хоче» відчинятися)*\nI've asked him twice, but he <b>won't apologise</b>. *(відмовляється)*\n<b>Will</b> you <b>help</b> me with these boxes, please? *(прохання)*\n\n> 📌 Коли все вже **вирішено або домовлено** заздалегідь, will не вживаємо — для цього є **going to** і **Present Continuous**.",
+            "en": "## will — when to use it\n**1\\. A decision made at the moment of speaking**\nWe decide to do something right now, as we speak. There was no plan before.\nThe phone's ringing. I<b>'ll get</b> it.\n'The soup or the salad?' 'I<b>'ll have</b> the soup, please.'\nI'm exhausted. I think I<b>'ll stay</b> at home tonight.\n\n**2\\. Offers, promises, agreeing and warnings**\nSit down, I<b>'ll make</b> you a cup of tea. *(offer)*\nI<b>'ll text</b> you as I promised. I <b>won't forget</b>. *(promise)*\n'Could you water my plants?' 'Sure, I<b>'ll do</b> it.' *(agreeing)*\nCareful on the ice — you<b>'ll fall</b>! *(warning)*\n\n**3\\. Predictions: what we think or know about the future**\nI think our team <b>will win</b>.\nDon't worry, your parents <b>will understand</b>.\nIn fifty years most cars <b>will drive</b> themselves.\n\n**4\\. Facts about the future**\nMy brother <b>will be</b> thirty in March.\nThe next leap year <b>will have</b> 366 days.\n\n**5\\. Refusals and requests**\nThis window <b>won't open</b>. *(it \"refuses\" to open)*\nI've asked him twice, but he <b>won't apologise</b>. *(he refuses)*\n<b>Will</b> you <b>help</b> me with these boxes, please? *(request)*\n\n> 📌 If something has already been **decided or arranged**, we don't use will — we use **going to** or **Present Continuous**."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\nФорма **однакова для всіх осіб**: **will** + дієслово в початковій формі (без to).\n\n| + | − | ? |\n|---|---|---|\n| Subject + will + V<br>She <b>will call</b>. / She<b>'ll call</b>. | Subject + won't + V<br>She <b>won't call</b>. | Will + subject + V?<br><b>Will</b> she <b>call</b>? |\n\n- **'ll** = will, **won't** = will not.\n- Коротка відповідь: <b>Will</b> you be there? — Yes, I <b>will</b>. / No, I <b>won't</b>. *(у стверджувальній відповіді 'll не скорочуємо: ~~Yes, I'll.~~)*\n- **Спеціальне питання**: Wh-word + will + subject + V?<br>Where <b>will</b> you <b>live</b>?\n- Після will немає ні **to**, ні **-s**: He <b>will come</b>, а не ~~he will to come~~ чи ~~he will comes~~.",
+            "en": "## How to build sentences\nThe form is **the same for all persons**: **will** + the base verb (without to).\n\n| + | − | ? |\n|---|---|---|\n| Subject + will + V<br>She <b>will call</b>. / She<b>'ll call</b>. | Subject + won't + V<br>She <b>won't call</b>. | Will + subject + V?<br><b>Will</b> she <b>call</b>? |\n\n- **'ll** = will, **won't** = will not.\n- Short answers: <b>Will</b> you be there? — Yes, I <b>will</b>. / No, I <b>won't</b>. *(no 'll in a short positive answer: ~~Yes, I'll.~~)*\n- **Wh-questions**: Wh-word + will + subject + V?<br>Where <b>will</b> you <b>live</b>?\n- No **to** and no **-s** after will: He <b>will come</b>, not ~~he will to come~~ or ~~he will comes~~."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери will\n📍 **Думка і припущення**\n- <b>I think / I don't think</b> — I <b>don't think</b> it<b>'ll take</b> long.\n- <b>I'm sure</b> — <b>I'm sure</b> you<b>'ll love</b> this city.\n- <b>I expect / I wonder</b> — I <b>wonder</b> who <b>will get</b> the job.\n\n📍 **Наскільки ми впевнені**\n- <b>probably</b> — I<b>'ll probably be</b> late.\n- <b>definitely / certainly</b> — We<b>'ll definitely come</b> to your concert.\n- <b>perhaps / maybe</b> — Maybe she<b>'ll change</b> her mind.\n\n📍 **Час**\n- <b>tomorrow, next week, in 2040, soon, one day</b> — One day I<b>'ll visit</b> Japan.\n\n> 📌 Місце прислівника: **probably / definitely** стоять **після will**, але **перед won't**:\nHe <b>will probably agree</b>.\nHe <b>probably won't agree</b>.\n\n> 📌 У запереченні з think заперечуємо **think**: I **don't think** she'll come *(а не I think she won't come)*.",
+            "en": "## Time expressions and clues\n📍 **Opinions and guesses**\n- <b>I think / I don't think</b> — I <b>don't think</b> it<b>'ll take</b> long.\n- <b>I'm sure</b> — <b>I'm sure</b> you<b>'ll love</b> this city.\n- <b>I expect / I wonder</b> — I <b>wonder</b> who <b>will get</b> the job.\n\n📍 **How sure we are**\n- <b>probably</b> — I<b>'ll probably be</b> late.\n- <b>definitely / certainly</b> — We<b>'ll definitely come</b> to your concert.\n- <b>perhaps / maybe</b> — Maybe she<b>'ll change</b> her mind.\n\n📍 **Time**\n- <b>tomorrow, next week, in 2040, soon, one day</b> — One day I<b>'ll visit</b> Japan.\n\n> 📌 Word order: **probably / definitely** come **after will** but **before won't**:\nHe <b>will probably agree</b>.\nHe <b>probably won't agree</b>.\n\n> 📌 In a negative with think we make **think** negative: I **don't think** she'll come *(not I think she won't come)*."
+          },
+          {
+            "type": "theory",
+            "markdown": "## shall\n**shall** вживаємо переважно в питаннях з **I** та **we**: пропонуємо допомогу або просимо поради.\n\n| Питання | Що означає |\n|---|---|\n| <b>Shall I</b> carry your bag? | Хочеш, я понесу? |\n| <b>Shall we</b> order a pizza? | Може, замовимо піцу? |\n| What <b>shall I</b> wear? | Що порадиш одягнути? |\n\nПорівняй:\n- <b>Shall I</b> close the door? *(мені зачинити?)*\n- <b>Will you</b> close the door? *(зачини, будь ласка)*\n\n> 📌 У стверджувальних реченнях **I shall / we shall** = I will / we will, але звучить формально. Заперечення — **shall not** або **shan't**. З he / she / it / you / they зазвичай кажемо **will**.",
+            "en": "## shall\nWe use **shall** mostly in questions with **I** and **we**: to offer help or to ask for advice.\n\n| Question | What it means |\n|---|---|\n| <b>Shall I</b> carry your bag? | Do you want me to carry it? |\n| <b>Shall we</b> order a pizza? | How about ordering a pizza? |\n| What <b>shall I</b> wear? | What do you suggest I wear? |\n\nCompare:\n- <b>Shall I</b> close the door? *(do you want me to close it?)*\n- <b>Will you</b> close the door? *(please close it)*\n\n> 📌 In positive sentences **I shall / we shall** = I will / we will, but it sounds formal. The negative is **shall not** or **shan't**. With he / she / it / you / they we normally say **will**."
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Complete the sentences" },
+          { "type": "input", "question": "It's freezing in here. I ___ (close) the window.", "answers": ["'ll close", "will close", "I'll close", "I will close"], "explanation": "Рішення прийнято в момент мовлення → **will**: **I'll close**." },
+          { "type": "input", "question": "Don't tell me the ending! I promise I ___ (not/tell) you.", "answers": ["won't tell", "will not tell"], "explanation": "Обіцянка → **won't** + дієслово: **won't tell**." },
+          { "type": "input", "question": "I'm sure Grandma ___ (like) her present.", "answers": ["will like", "'ll like", "Grandma will like", "Grandma'll like"], "explanation": "Припущення після **I'm sure** → **will like** (без -s)." },
+          { "type": "input", "question": "That box looks heavy. I ___ (carry) it for you.", "answers": ["'ll carry", "will carry", "I'll carry", "I will carry"], "explanation": "Пропозиція допомоги → **will**: **I'll carry**." },
+          { "type": "input", "question": "I've tried everything, but the laptop ___ (not/turn) on.", "answers": ["won't turn", "will not turn"], "explanation": "Пристрій «відмовляється» працювати → **won't turn** on." },
+          { "type": "input", "question": "Who do you think ___ (get) the prize?", "answers": ["will get"], "explanation": "Питаємо про думку щодо майбутнього: **do you think** + **will get**." },
+          { "type": "heading", "text": "Choose the correct answer" },
+          { "type": "choice", "question": "It's so stuffy. ___ I open the window?", "options": ["Will", "Shall", "Do"], "answer": 1, "explanation": "Пропонуємо щось зробити з **I** → **Shall I …?**" },
+          { "type": "choice", "question": "___ you pass me the salt, please?", "options": ["Shall", "Will", "Do"], "answer": 1, "explanation": "Прохання → **Will you …?** *Shall you* так не вживають." },
+          { "type": "choice", "question": "He ___ to the wedding. He hates big parties.", "options": ["probably won't come", "won't probably come", "doesn't probably come"], "answer": 0, "explanation": "**probably** стоїть перед **won't**: **probably won't come**." },
+          { "type": "choice", "question": "I ___ the exam will be difficult.", "options": ["don't think", "not think", "won't to think"], "answer": 0, "explanation": "У запереченні прогнозу заперечуємо **think**: I **don't think**." },
+          { "type": "choice", "question": "My daughter ___ seven next Friday.", "options": ["is being", "will be", "shall to be"], "answer": 1, "explanation": "Факт про майбутнє, який не залежить від планів → **will be**." },
+          { "type": "heading", "text": "Make questions" },
+          { "type": "input", "question": "when / you / be / back?", "answers": ["When will you be back?"], "explanation": "Wh-word + **will** + subject + V: When **will** you **be** back?" },
+          { "type": "input", "question": "you / think / it / snow / tonight?", "answers": ["Do you think it will snow tonight?", "Do you think it'll snow tonight?"], "explanation": "**Do you think** + звичайний порядок слів: it **will snow**." },
+          { "type": "input", "question": "what / we / cook / for dinner? (ask for a suggestion)", "answers": ["What shall we cook for dinner?"], "explanation": "Просимо пропозицію з **we** → What **shall we** cook?" },
+          { "type": "heading", "text": "Which rule is it?" },
+          { "type": "choice", "question": "«We've run out of milk. I'll go and buy some.»", "options": ["Рішення в момент мовлення", "Прогноз", "Відмова"], "answer": 0, "explanation": "Щойно дізналися про молоко і **одразу** вирішили." },
+          { "type": "choice", "question": "«People will work fewer hours in the future.»", "options": ["Пропозиція допомоги", "Прогноз", "Прохання"], "answer": 1, "explanation": "Це думка про майбутнє → **прогноз**." },
+          { "type": "choice", "question": "«The dog won't get into the car.»", "options": ["Обіцянка", "Факт про майбутнє", "Відмова"], "answer": 2, "explanation": "**won't** тут означає «не хоче, відмовляється»." }
+        ]
+      },
+      {
+        "id": "going-to",
+        "title": "going to",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## be going to — коли вживаємо\n**1\\. Намір: ми вже вирішили це зробити**\nРішення прийняте **до** розмови, але все ще може бути не організоване.\nI<b>'m going to learn</b> to drive this year.\nOur neighbours <b>are going to paint</b> their house.\nI<b>'m not going to argue</b> with you.\n\n**2\\. Прогноз за тим, що бачимо зараз**\nЄ ознаки в теперішньому, що щось от-от станеться.\nThat glass is right on the edge. It<b>'s going to fall</b>!\nIt's 8:55 and we're still at home. We<b>'re going to be</b> late.\nShe's very pale. I think she<b>'s going to faint</b>.\n\n**3\\. was / were going to — збирався, але не зробив**\nI <b>was going to call</b> you, but my battery died.\nWe <b>were going to eat</b> out, but we were too tired.\n\n> 📌 **I'm just going to…** — «я якраз збираюся, зараз швиденько»: I<b>'m just going to</b> take a shower.",
+            "en": "## be going to — when to use it\n**1\\. Intention: we have already decided to do it**\nThe decision was made **before** speaking, though it may not be arranged yet.\nI<b>'m going to learn</b> to drive this year.\nOur neighbours <b>are going to paint</b> their house.\nI<b>'m not going to argue</b> with you.\n\n**2\\. A prediction based on what we can see now**\nSomething in the present shows that it is about to happen.\nThat glass is right on the edge. It<b>'s going to fall</b>!\nIt's 8:55 and we're still at home. We<b>'re going to be</b> late.\nShe's very pale. I think she<b>'s going to faint</b>.\n\n**3\\. was / were going to — meant to do it, but didn't**\nI <b>was going to call</b> you, but my battery died.\nWe <b>were going to eat</b> out, but we were too tired.\n\n> 📌 **I'm just going to…** means \"I'm about to\": I<b>'m just going to</b> take a shower."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\n**am / is / are + going to + V**\n\n|  | + | − | ? |\n|---|---|---|---|\n| **I** | am going to<br>I<b>'m going to stay</b>. | am not going to<br>I<b>'m not going to stay</b>. | Am I going to…?<br><b>Am</b> I <b>going to stay</b>? |\n| **He / She / It** | is going to<br>He<b>'s going to stay</b>. | isn't going to<br>He <b>isn't going to stay</b>. | Is he going to…?<br><b>Is</b> he <b>going to stay</b>? |\n| **You / We / They** | are going to<br>They<b>'re going to stay</b>. | aren't going to<br>They <b>aren't going to stay</b>. | Are they going to…?<br><b>Are</b> they <b>going to stay</b>? |\n\n- **Спеціальне питання**: Wh-word + am/is/are + subject + going to + V?<br>What <b>are</b> you <b>going to study</b>?\n- Коротка відповідь: <b>Is</b> she <b>going to apply</b>? — Yes, she <b>is</b>. / No, she <b>isn't</b>.\n- У розмові та піснях going to часто звучить як **gonna**, але на письмі пишемо **going to**.",
+            "en": "## How to build sentences\n**am / is / are + going to + V**\n\n|  | + | − | ? |\n|---|---|---|---|\n| **I** | am going to<br>I<b>'m going to stay</b>. | am not going to<br>I<b>'m not going to stay</b>. | Am I going to…?<br><b>Am</b> I <b>going to stay</b>? |\n| **He / She / It** | is going to<br>He<b>'s going to stay</b>. | isn't going to<br>He <b>isn't going to stay</b>. | Is he going to…?<br><b>Is</b> he <b>going to stay</b>? |\n| **You / We / They** | are going to<br>They<b>'re going to stay</b>. | aren't going to<br>They <b>aren't going to stay</b>. | Are they going to…?<br><b>Are</b> they <b>going to stay</b>? |\n\n- **Wh-questions**: Wh-word + am/is/are + subject + going to + V?<br>What <b>are</b> you <b>going to study</b>?\n- Short answers: <b>Is</b> she <b>going to apply</b>? — Yes, she <b>is</b>. / No, she <b>isn't</b>.\n- In speech and songs going to often sounds like **gonna**, but in writing we use **going to**."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери going to\n📍 **Планы й наміри**\n- <b>this weekend / next month / this summer</b> — This summer I<b>'m going to read</b> more.\n- <b>from now on</b> — From now on I<b>'m going to save</b> money.\n- <b>I've decided…</b> — <b>I've decided</b>: I<b>'m going to cut</b> my hair.\n\n📍 **Ознаки в теперішньому**\n- <b>Look! / Watch out!</b> — <b>Watch out!</b> You<b>'re going to drop</b> the cake.",
+            "en": "## Time expressions and clues\n📍 **Plans and intentions**\n- <b>this weekend / next month / this summer</b> — This summer I<b>'m going to read</b> more.\n- <b>from now on</b> — From now on I<b>'m going to save</b> money.\n- <b>I've decided…</b> — <b>I've decided</b>: I<b>'m going to cut</b> my hair.\n\n📍 **Signs in the present**\n- <b>Look! / Watch out!</b> — <b>Watch out!</b> You<b>'re going to drop</b> the cake."
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Put the verb in the correct form" },
+          { "type": "input", "question": "I've bought some paint. I ___ (decorate) my bedroom.", "answers": ["am going to decorate", "'m going to decorate", "I am going to decorate", "I'm going to decorate"], "explanation": "Фарбу вже куплено — рішення прийняте раніше → **am going to decorate**." },
+          { "type": "input", "question": "Kate ___ (not/sell) her bike. She's changed her mind.", "answers": ["isn't going to sell", "is not going to sell", "'s not going to sell", "Kate isn't going to sell", "Kate is not going to sell"], "explanation": "Заперечення: **isn't going to** + V." },
+          { "type": "input", "question": "Look at that man on the ladder! He ___ (fall).", "answers": ["is going to fall", "'s going to fall", "He is going to fall", "He's going to fall"], "explanation": "Бачимо це **зараз** → прогноз з **going to**." },
+          { "type": "input", "question": "We ___ (invite) only our close friends. We've already talked about it.", "answers": ["are going to invite", "'re going to invite", "We are going to invite", "We're going to invite"], "explanation": "Уже обговорили й вирішили → **are going to invite**." },
+          { "type": "input", "question": "I have a test tomorrow and I haven't studied. I ___ (fail).", "answers": ["am going to fail", "'m going to fail", "I am going to fail", "I'm going to fail"], "explanation": "Є очевидна причина вже зараз → **am going to fail**." },
+          { "type": "heading", "text": "Make questions" },
+          { "type": "input", "question": "what / you / wear / to the party?", "answers": ["What are you going to wear to the party?"], "explanation": "Wh-word + **are** + you + **going to** + V." },
+          { "type": "input", "question": "where / they / spend / New Year?", "answers": ["Where are they going to spend New Year?"], "explanation": "**they** → **are**: Where **are** they **going to spend**…?" },
+          { "type": "input", "question": "your sister / look for / a new job?", "answers": ["Is your sister going to look for a new job?"], "explanation": "**your sister** = she → **Is** … **going to look**?" },
+          { "type": "heading", "text": "Complete the sentences (was / were going to)" },
+          { "type": "input", "question": "I ___ (make) a cake, but there were no eggs.", "answers": ["was going to make", "I was going to make"], "explanation": "Збиралася, але не зробила → **was going to make**." },
+          { "type": "input", "question": "They ___ (move) to Spain, but then they stayed.", "answers": ["were going to move", "They were going to move"], "explanation": "**they** → **were going to move**: намір не здійснився." },
+          { "type": "heading", "text": "Which rule is it?" },
+          { "type": "choice", "question": "«I'm going to join a gym in January.»", "options": ["Намір", "Прогноз за ознаками зараз", "Нездійснений намір"], "answer": 0, "explanation": "Людина вже вирішила це зробити → **намір**." },
+          { "type": "choice", "question": "«The sky is completely grey. It's going to pour.»", "options": ["Намір", "Прогноз за ознаками зараз", "Нездійснений намір"], "answer": 1, "explanation": "Бачимо сіре небо → прогноз на основі того, що є **зараз**." },
+          { "type": "heading", "text": "Correct the mistakes" },
+          { "type": "input", "question": "She going to study law. → She ___ study law.", "answers": ["is going to", "'s going to", "She is going to", "She's going to"], "explanation": "Пропущено **is**: she **is going to**." },
+          { "type": "input", "question": "I'm going to visiting my aunt. → I'm going ___ my aunt.", "answers": ["to visit"], "explanation": "Після **going to** — початкова форма: **to visit**." },
+          { "type": "input", "question": "Do you going to take the job? → ___ going to take the job?", "answers": ["Are you"], "explanation": "Питання будуємо з **to be**, а не з do: **Are you** going to…?" }
+        ]
+      },
+      {
+        "id": "present-continuous",
+        "title": "Present Continuous",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Present Continuous про майбутнє — коли вживаємо\n**1\\. Домовленість: усе вже організовано**\nМи з кимось домовилися, щось забронювали чи купили квитки.\nI<b>'m having</b> dinner with Maria on Friday. *(ми домовилися)*\nWe<b>'re flying</b> to Rome next week. *(квитки куплені)*\nWhat <b>are</b> you <b>doing</b> on Sunday?\n\n**2\\. Пояснюємо, чому щось не зможемо**\n'Can you come swimming tomorrow?' 'Sorry, I can't. I<b>'m seeing</b> the dentist.'\nDad <b>isn't coming</b> with us. He<b>'s working</b>.\n\n**3\\. Дія, яку от-от почнемо (особливо go, come, leave)**\nIt's late. I<b>'m going</b> to bed.\n'Lunch is ready!' 'I<b>'m coming</b>!'\n\n> 📌 Зазвичай зрозуміло, що йдеться про майбутнє: у реченні є час (tonight, on Monday) або про нього вже говорили.",
+            "en": "## Present Continuous for the future — when to use it\n**1\\. Arrangements: everything is already organised**\nWe have agreed with someone, made a booking or bought tickets.\nI<b>'m having</b> dinner with Maria on Friday. *(we've arranged it)*\nWe<b>'re flying</b> to Rome next week. *(we have the tickets)*\nWhat <b>are</b> you <b>doing</b> on Sunday?\n\n**2\\. Explaining why we can't do something**\n'Can you come swimming tomorrow?' 'Sorry, I can't. I<b>'m seeing</b> the dentist.'\nDad <b>isn't coming</b> with us. He<b>'s working</b>.\n\n**3\\. An action we are about to start (especially go, come, leave)**\nIt's late. I<b>'m going</b> to bed.\n'Lunch is ready!' 'I<b>'m coming</b>!'\n\n> 📌 It's usually clear that we mean the future: there is a time (tonight, on Monday) or it has already been mentioned."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\n**am / is / are + V-ing**\n\n|  | + | − | ? |\n|---|---|---|---|\n| **I** | am + Ving<br>I<b>'m leaving</b> soon. | am not + Ving<br>I<b>'m not leaving</b>. | Am I + Ving?<br><b>Am</b> I <b>leaving</b>? |\n| **He / She / It** | is + Ving<br>She<b>'s leaving</b> soon. | isn't + Ving<br>She <b>isn't leaving</b>. | Is she + Ving?<br><b>Is</b> she <b>leaving</b>? |\n| **You / We / They** | are + Ving<br>We<b>'re leaving</b> soon. | aren't + Ving<br>We <b>aren't leaving</b>. | Are you + Ving?<br><b>Are</b> you <b>leaving</b>? |\n\n- ✂️ Німе **-e** прибираємо: *have → having, take → taking*\n- 🔁 Коротке дієслово (голосна + приголосна) → приголосну **подвоюємо**: *get → getting, swim → swimming*",
+            "en": "## How to build sentences\n**am / is / are + V-ing**\n\n|  | + | − | ? |\n|---|---|---|---|\n| **I** | am + Ving<br>I<b>'m leaving</b> soon. | am not + Ving<br>I<b>'m not leaving</b>. | Am I + Ving?<br><b>Am</b> I <b>leaving</b>? |\n| **He / She / It** | is + Ving<br>She<b>'s leaving</b> soon. | isn't + Ving<br>She <b>isn't leaving</b>. | Is she + Ving?<br><b>Is</b> she <b>leaving</b>? |\n| **You / We / They** | are + Ving<br>We<b>'re leaving</b> soon. | aren't + Ving<br>We <b>aren't leaving</b>. | Are you + Ving?<br><b>Are</b> you <b>leaving</b>? |\n\n- ✂️ Drop a silent **-e**: *have → having, take → taking*\n- 🔁 Short verb (vowel + consonant) → **double** the consonant: *get → getting, swim → swimming*"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n📍 **Найближчі плани**\n- <b>tonight / this evening</b> — We<b>'re eating</b> out tonight.\n- <b>tomorrow (morning)</b> — I<b>'m starting</b> a course tomorrow.\n- <b>on Saturday / at 6 o'clock</b> — She<b>'s meeting</b> the manager at 6 o'clock.\n- <b>next week / this weekend</b> — My cousins <b>are staying</b> with us this weekend.",
+            "en": "## Time expressions\n📍 **Near-future plans**\n- <b>tonight / this evening</b> — We<b>'re eating</b> out tonight.\n- <b>tomorrow (morning)</b> — I<b>'m starting</b> a course tomorrow.\n- <b>on Saturday / at 6 o'clock</b> — She<b>'s meeting</b> the manager at 6 o'clock.\n- <b>next week / this weekend</b> — My cousins <b>are staying</b> with us this weekend."
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Put the verb in the correct form" },
+          { "type": "input", "question": "I ___ (see) the doctor at ten tomorrow. I've made an appointment.", "answers": ["am seeing", "'m seeing", "I am seeing", "I'm seeing"], "explanation": "Запис уже зроблено → домовленість: **am seeing**." },
+          { "type": "input", "question": "We ___ (move) house on Saturday. The van is booked.", "answers": ["are moving", "'re moving", "We are moving", "We're moving"], "explanation": "Машину заброньовано → **are moving**." },
+          { "type": "input", "question": "Tom ___ (not/come) on Friday. He has a night shift.", "answers": ["isn't coming", "is not coming", "'s not coming", "Tom isn't coming", "Tom is not coming"], "explanation": "Пояснюємо, чому не зможе → **isn't coming**." },
+          { "type": "input", "question": "What time ___ (you / meet) your friends tonight?", "answers": ["are you meeting"], "explanation": "Питаємо про домовленість → **are you meeting**." },
+          { "type": "input", "question": "Bye, everyone! I ___ (leave) now.", "answers": ["am leaving", "'m leaving", "I am leaving", "I'm leaving"], "explanation": "Дія, яку от-от почнемо → **am leaving**." },
+          { "type": "heading", "text": "Make sentences" },
+          { "type": "input", "question": "we / have / a barbecue / on Sunday", "answers": ["We are having a barbecue on Sunday.", "We're having a barbecue on Sunday.", "On Sunday we are having a barbecue.", "On Sunday we're having a barbecue."], "explanation": "**have** → **having** (e прибираємо): **We're having**…" },
+          { "type": "input", "question": "my parents / not / go / away this summer", "answers": ["My parents aren't going away this summer.", "My parents are not going away this summer.", "This summer my parents aren't going away.", "This summer my parents are not going away."], "explanation": "**parents** = they → **aren't going**." },
+          { "type": "input", "question": "who / you / go / to the concert / with?", "answers": ["Who are you going to the concert with?"], "explanation": "Прийменник **with** лишається в кінці: Who **are** you **going** … **with**?" },
+          { "type": "heading", "text": "Which rule is it?" },
+          { "type": "choice", "question": "«I can't meet on Monday. I'm taking my driving test.»", "options": ["Пояснюємо, чому не зможемо", "Дія, яку от-от почнемо"], "answer": 0, "explanation": "Друге речення пояснює, **чому** зустріч неможлива." },
+          { "type": "choice", "question": "«Wait for me, I'm coming with you!»", "options": ["Пояснюємо, чому не зможемо", "Дія, яку от-от почнемо"], "answer": 1, "explanation": "Дія починається **прямо зараз**." },
+          { "type": "heading", "text": "Correct the mistakes" },
+          { "type": "input", "question": "What will you do tonight? Have you got plans? → What ___ tonight?", "answers": ["are you doing"], "explanation": "Питаємо про плани й домовленості → Present Continuous: What **are you doing**?" },
+          { "type": "input", "question": "My sister will get married in June; the date is set. → My sister ___ married in June.", "answers": ["is getting", "'s getting"], "explanation": "Дата вже призначена → **is getting** married." }
+        ]
+      },
+      {
+        "id": "present-simple",
+        "title": "Present Simple",
+        "theory": [
+          {
+            "type": "theory",
+            "markdown": "## Present Simple про майбутнє — коли вживаємо\n**1\\. Розклади й програми**\nТранспорт, кіно, уроки, робочі години магазинів — те, що відбувається **за графіком**.\nOur plane <b>lands</b> at 6:40 tomorrow morning.\nThe exhibition <b>opens</b> on 3 May.\nWhat time <b>does</b> the match <b>start</b>?\n\n**2\\. Плани людей, зафіксовані як розклад**\nI <b>finish</b> work at three on Friday.\nThe students <b>have</b> their last exam next Monday.\n\n> 📌 Для звичайних особистих домовленостей природніше **Present Continuous**:\n❌ What do you do tonight?\n✅ What <b>are</b> you <b>doing</b> tonight?",
+            "en": "## Present Simple for the future — when to use it\n**1\\. Timetables and programmes**\nTransport, cinema, lessons, shop opening hours — things that happen **on a schedule**.\nOur plane <b>lands</b> at 6:40 tomorrow morning.\nThe exhibition <b>opens</b> on 3 May.\nWhat time <b>does</b> the match <b>start</b>?\n\n**2\\. People's plans that are fixed like a timetable**\nI <b>finish</b> work at three on Friday.\nThe students <b>have</b> their last exam next Monday.\n\n> 📌 For ordinary personal arrangements **Present Continuous** sounds more natural:\n❌ What do you do tonight?\n✅ What <b>are</b> you <b>doing</b> tonight?"
+          },
+          {
+            "type": "theory",
+            "markdown": "## Як будувати речення\n|  | + | − | ? |\n|---|---|---|---|\n| **I / You / We / They** | V<br>We <b>leave</b> at 9. | don't + V<br>We <b>don't leave</b> until 9. | Do + subject + V?<br><b>Do</b> we <b>leave</b> at 9? |\n| **He / She / It** | V + -s / -es<br>It <b>leaves</b> at 9. | doesn't + V<br>It <b>doesn't leave</b> until 9. | Does + subject + V?<br><b>Does</b> it <b>leave</b> at 9? |\n\n- ✅ Зазвичай **+s**: *start → starts, open → opens*\n- ✂️ Після **-s, -sh, -ch, -x, -o** → **+es**: *finish → finishes, close → closes, go → goes*\n- **to be**: The meeting <b>is</b> at ten tomorrow.",
+            "en": "## How to build sentences\n|  | + | − | ? |\n|---|---|---|---|\n| **I / You / We / They** | V<br>We <b>leave</b> at 9. | don't + V<br>We <b>don't leave</b> until 9. | Do + subject + V?<br><b>Do</b> we <b>leave</b> at 9? |\n| **He / She / It** | V + -s / -es<br>It <b>leaves</b> at 9. | doesn't + V<br>It <b>doesn't leave</b> until 9. | Does + subject + V?<br><b>Does</b> it <b>leave</b> at 9? |\n\n- ✅ Usually **+s**: *start → starts, open → opens*\n- ✂️ After **-s, -sh, -ch, -x, -o** → **+es**: *finish → finishes, close → closes, go → goes*\n- **to be**: The meeting <b>is</b> at ten tomorrow."
+          },
+          {
+            "type": "theory",
+            "markdown": "## Маркери часу\n📍 **Точний час із графіка**\n- <b>at 7:15</b> — The first bus <b>leaves</b> at 7:15.\n- <b>on Tuesdays / on 1 September</b> — School <b>starts</b> on 1 September.\n- <b>tomorrow / next week</b> — The new season <b>begins</b> next week.",
+            "en": "## Time expressions\n📍 **An exact time from a timetable**\n- <b>at 7:15</b> — The first bus <b>leaves</b> at 7:15.\n- <b>on Tuesdays / on 1 September</b> — School <b>starts</b> on 1 September.\n- <b>tomorrow / next week</b> — The new season <b>begins</b> next week."
+          }
+        ],
+        "practice": [
+          { "type": "heading", "text": "Put the verb in the correct form" },
+          { "type": "input", "question": "Hurry up! The film ___ (start) in ten minutes.", "answers": ["starts"], "explanation": "Сеанс за розкладом; **the film** = it → **starts**." },
+          { "type": "input", "question": "The library ___ (close) at five tomorrow.", "answers": ["closes"], "explanation": "Години роботи — це графік: **closes**." },
+          { "type": "input", "question": "What time ___ (the ferry / arrive)?", "answers": ["does the ferry arrive"], "explanation": "Питання про розклад: **does** + the ferry + **arrive**?" },
+          { "type": "input", "question": "We ___ (not/have) any lessons next Monday. It's a holiday.", "answers": ["don't have", "do not have", "We don't have", "We do not have"], "explanation": "Шкільний графік: **don't have**." },
+          { "type": "input", "question": "The winter term ___ (finish) on Friday.", "answers": ["finishes"], "explanation": "Після **-sh** додаємо **-es**: **finishes**." },
+          { "type": "heading", "text": "Choose the correct answer" },
+          { "type": "choice", "question": "The last train ___ at 23:50.", "options": ["leaves", "is going to leaving", "leave"], "answer": 0, "explanation": "Розклад поїздів → **Present Simple** з **-s**." },
+          { "type": "choice", "question": "I ___ Nina for coffee after class. We arranged it yesterday.", "options": ["meet", "am meeting", "meets"], "answer": 1, "explanation": "Це особиста домовленість, а не розклад → **am meeting**." },
+          { "type": "choice", "question": "When ___ the shop open tomorrow?", "options": ["is", "will to", "does"], "answer": 2, "explanation": "Питання в Present Simple з **the shop** (it) → **does**." }
+        ]
+      }
+    ],
+    "shared": {
+      "title": "Яку форму обрати",
+      "theory": [
+        {
+          "type": "theory",
+          "markdown": "## Коротко про майбутнє\n| Ситуація | Форма | Приклад |\n|---|---|---|\n| вирішили щойно | will | OK, I<b>'ll call</b> her. |\n| вирішили раніше | going to | I<b>'m going to call</b> her. |\n| домовилися, організували | Present Continuous | I<b>'m meeting</b> her at five. |\n| розклад, графік | Present Simple | The lesson <b>starts</b> at five. |\n| думка, припущення | will | I think she<b>'ll agree</b>. |\n| бачимо ознаки зараз | going to | Look, she<b>'s going to cry</b>. |\n| пропозиція, порада | shall | <b>Shall</b> I help you? |\n| обіцянка, відмова | will / won't | I <b>won't tell</b> anyone. |"
+,
+          "en": "## The future in short\n| Situation | Form | Example |\n|---|---|---|\n| decided just now | will | OK, I<b>'ll call</b> her. |\n| decided before | going to | I<b>'m going to call</b> her. |\n| arranged and organised | Present Continuous | I<b>'m meeting</b> her at five. |\n| timetable, schedule | Present Simple | The lesson <b>starts</b> at five. |\n| opinion, guess | will | I think she<b>'ll agree</b>. |\n| signs we can see now | going to | Look, she<b>'s going to cry</b>. |\n| offer, advice | shall | <b>Shall</b> I help you? |\n| promise, refusal | will / won't | I <b>won't tell</b> anyone. |"
+        },
+        {
+          "type": "theory",
+          "markdown": "## will чи going to?\n|  | will | going to |\n|---|---|---|\n| **Рішення** | у момент мовлення | прийняте раніше |\n| **Прогноз** | 🔸 моя думка<br>🔸 те, що я знаю | 🔹 ознаки, які видно зараз |\n\nОдна ситуація, різні відповіді:\n'We've got no bread.' 'Really? I<b>'ll get</b> some.' *(щойно дізналася)*\n'We've got no bread.' 'I know. I<b>'m going to get</b> some.' *(уже вирішила)*\n\nDan <b>will forget</b> the tickets. He always does. *(знаю Дена)*\nDan has left the tickets on the table. He<b>'s going to forget</b> them. *(бачу зараз)*\n\n> 📌 У прогнозах-думках часто можливі обидві форми: I think prices **will rise**. / I think prices **are going to rise**.",
+          "en": "## will or going to?\n|  | will | going to |\n|---|---|---|\n| **Decision** | at the moment of speaking | made before |\n| **Prediction** | 🔸 my opinion<br>🔸 what I know | 🔹 signs I can see now |\n\nOne situation, different answers:\n'We've got no bread.' 'Really? I<b>'ll get</b> some.' *(I've just found out)*\n'We've got no bread.' 'I know. I<b>'m going to get</b> some.' *(I've already decided)*\n\nDan <b>will forget</b> the tickets. He always does. *(I know Dan)*\nDan has left the tickets on the table. He<b>'s going to forget</b> them. *(I can see it now)*\n\n> 📌 For opinions about the future both forms are often possible: I think prices **will rise**. / I think prices **are going to rise**."
+        },
+        {
+          "type": "theory",
+          "markdown": "## going to чи Present Continuous?\n| going to — намір | Present Continuous — домовленість |\n|---|---|\n| I<b>'m going to see</b> Paris one day. | I<b>'m seeing</b> Olha at six. |\n| We<b>'re going to have</b> a party, but we haven't chosen a date. | We<b>'re having</b> a party on the 20th. The invitations are out. |\n\n> 📌 Часто різниця невелика і підходять обидві форми.",
+          "en": "## going to or Present Continuous?\n| going to — intention | Present Continuous — arrangement |\n|---|---|\n| I<b>'m going to see</b> Paris one day. | I<b>'m seeing</b> Olha at six. |\n| We<b>'re going to have</b> a party, but we haven't chosen a date. | We<b>'re having</b> a party on the 20th. The invitations are out. |\n\n> 📌 The difference is often small and both forms work."
+        },
+        {
+          "type": "theory",
+          "markdown": "## Типові помилки\n#### 1. Present Simple замість will\n❌ Wait, I help you.<br>✅ Wait, I<b>'ll help</b> you.\n\n#### 2. to після will\n❌ I will to text you.<br>✅ I <b>will text</b> you.\n\n#### 3. will про домовленість\n❌ I can't come. I will have lunch with my boss, we've booked a table.<br>✅ I can't come. I<b>'m having</b> lunch with my boss.\n\n#### 4. Пропущене am / is / are\n❌ They going to move.<br>✅ They <b>are going to</b> move.\n\n#### 5. will, коли ознаки видно зараз\n❌ Look out! You will hit that tree!<br>✅ Look out! You<b>'re going to hit</b> that tree!\n\n#### 6. Will I …? замість Shall I …?\n❌ Will I make some coffee?<br>✅ <b>Shall</b> I make some coffee?\n\n#### 7. Present після I hope\nПісля **I hope** про майбутнє зазвичай кажемо Present Simple:<br>I hope you <b>pass</b> the test.",
+          "en": "## Common mistakes\n#### 1. Present Simple instead of will\n❌ Wait, I help you.<br>✅ Wait, I<b>'ll help</b> you.\n\n#### 2. to after will\n❌ I will to text you.<br>✅ I <b>will text</b> you.\n\n#### 3. will for an arrangement\n❌ I can't come. I will have lunch with my boss, we've booked a table.<br>✅ I can't come. I<b>'m having</b> lunch with my boss.\n\n#### 4. am / is / are is missing\n❌ They going to move.<br>✅ They <b>are going to</b> move.\n\n#### 5. will when we can see the signs\n❌ Look out! You will hit that tree!<br>✅ Look out! You<b>'re going to hit</b> that tree!\n\n#### 6. Will I …? instead of Shall I …?\n❌ Will I make some coffee?<br>✅ <b>Shall</b> I make some coffee?\n\n#### 7. Present after I hope\nAfter **I hope** we usually use Present Simple for the future:<br>I hope you <b>pass</b> the test."
+        }
+      ],
+      "practice": [
+        { "type": "heading", "text": "Choose the correct answer" },
+        { "type": "choice", "question": "'I can't open this jar.' 'Give it to me. I ___ it.'", "options": ["'ll open", "'m opening", "open"], "answer": 0, "explanation": "Рішення допомогти прийняте щойно → **'ll open**." },
+        { "type": "choice", "question": "'Why have you got your running shoes on?' 'I ___ for a run.'", "options": ["'ll go", "'m going to go", "go"], "answer": 1, "explanation": "Рішення прийняте раніше — взуття вже на ногах → **going to**." },
+        { "type": "choice", "question": "I've got the tickets! We ___ Hamlet on Thursday.", "options": ["will see", "see", "are seeing"], "answer": 2, "explanation": "Квитки куплені → домовленість: **are seeing**." },
+        { "type": "choice", "question": "According to the timetable, the bus ___ at 8:05.", "options": ["leaves", "will to leave", "is leave"], "answer": 0, "explanation": "Розклад → **Present Simple**." },
+        { "type": "choice", "question": "Don't worry about Sam. He ___ home safely, I'm sure.", "options": ["gets", "will get", "is getting"], "answer": 1, "explanation": "Припущення з **I'm sure** → **will get**." },
+        { "type": "choice", "question": "Look at the smoke! Something ___ fire.", "options": ["will catch", "is going to catch", "catches"], "answer": 1, "explanation": "Ознаки видно **зараз** → **is going to catch**." },
+        { "type": "choice", "question": "I think house prices ___ next year.", "options": ["will fall", "are going to fall", "Обидва варіанти правильні"], "answer": 2, "explanation": "Прогноз-думка: можливі і **will**, і **going to**." },
+        { "type": "choice", "question": "I hope it ___ on our wedding day.", "options": ["doesn't rain", "isn't raining", "not rain"], "answer": 0, "explanation": "Після **I hope** зазвичай Present Simple: **doesn't rain**." },
+        { "type": "heading", "text": "Put the verb in the correct form" },
+        { "type": "input", "question": "'Did you email the school?' 'Oh, I forgot! I ___ (do) it now.'", "answers": ["'ll do", "will do", "I'll do", "I will do"], "explanation": "Щойно згадали й вирішили → **will do**." },
+        { "type": "input", "question": "'Did you email the school?' 'Not yet. I ___ (do) it after lunch, I've already planned it.'", "answers": ["am going to do", "'m going to do", "I am going to do", "I'm going to do", "am doing", "'m doing", "I'm doing"], "explanation": "Рішення вже прийняте → **am going to do** (можна й **am doing**)." },
+        { "type": "input", "question": "I can't babysit tonight. I ___ (play) in a concert.", "answers": ["am playing", "'m playing", "I am playing", "I'm playing"], "explanation": "Концерт уже організований → **am playing**." },
+        { "type": "input", "question": "You've eaten five doughnuts! You ___ (be) sick.", "answers": ["are going to be", "'re going to be", "You are going to be", "You're going to be", "will be", "'ll be", "You'll be"], "explanation": "Причина вже є → природно **are going to be**; **will be** теж можливе як попередження." },
+        { "type": "heading", "text": "Correct the mistakes" },
+        { "type": "input", "question": "I'll to meet you outside. → I ___ you outside.", "answers": ["'ll meet", "will meet", "I'll meet", "I will meet"], "explanation": "Після **will / 'll** не ставимо **to**." },
+        { "type": "input", "question": "Will I turn on the heating? (offer) → ___ turn on the heating?", "answers": ["Shall I"], "explanation": "Пропозиція з **I** → **Shall I**." },
+        { "type": "input", "question": "I won't definitely be there. → I ___ be there.", "answers": ["definitely won't", "definitely will not"], "explanation": "**definitely** стоїть **перед won't**: I **definitely won't** be there." },
+        { "type": "heading", "text": "Translate into English" },
+        { "type": "input", "question": "Я допоможу тобі з домашнім завданням.", "answers": ["I'll help you with your homework.", "I will help you with your homework."], "explanation": "Пропозиція допомоги → **will**." },
+        { "type": "input", "question": "Ми збираємося купити собаку.", "answers": ["We're going to buy a dog.", "We are going to buy a dog.", "We're going to get a dog.", "We are going to get a dog."], "explanation": "Намір → **going to**." },
+        { "type": "input", "question": "Що ти робиш у суботу ввечері?", "answers": ["What are you doing on Saturday evening?", "What are you doing on Saturday night?"], "explanation": "Питаємо про домовленості → **What are you doing**…?" },
+        { "type": "input", "question": "Наш потяг відправляється о шостій.", "answers": ["Our train leaves at six.", "Our train leaves at 6.", "Our train leaves at six o'clock.", "Our train leaves at 6 o'clock.", "Our train departs at six."], "explanation": "Розклад → **Present Simple**: **leaves**." },
+        { "type": "input", "question": "Не думаю, що вона подзвонить.", "answers": ["I don't think she'll call.", "I don't think she will call.", "I don't think she'll phone.", "I don't think she will phone.", "I don't think she'll ring.", "I don't think she will ring."], "explanation": "Заперечуємо **think**: I **don't think** **she'll** call." }
+      ]
+    }
+  },
+  "homework": [
+    { "type": "heading", "text": "Choose the correct answer" },
+    { "type": "choice", "question": "'The doorbell!' 'Stay there, I ___.'", "options": ["answer", "'ll answer", "'m going to answer"], "answer": 1, "explanation": "Рішення в момент мовлення → **'ll answer**." },
+    { "type": "choice", "question": "My parents ___ a new kitchen. They've already saved the money.", "options": ["will buy", "buy", "are going to buy"], "answer": 2, "explanation": "Рішення прийняте раніше → **are going to buy**." },
+    { "type": "choice", "question": "The museum ___ at 10 a.m. on Sundays, including this one.", "options": ["opens", "will opening", "is going open"], "answer": 0, "explanation": "Графік роботи → **Present Simple**." },
+    { "type": "choice", "question": "___ we take a break? I'm tired.", "options": ["Do", "Shall", "Are"], "answer": 1, "explanation": "Пропозиція з **we** → **Shall we**." },
+    { "type": "choice", "question": "Watch the step! You ___.", "options": ["'re going to trip", "trip", "are tripping"], "answer": 0, "explanation": "Бачимо, що це от-от станеться → **going to**." },
+    { "type": "heading", "text": "Put the verb in the correct form" },
+    { "type": "input", "question": "I ___ (have) my hair cut at four. I booked it on Monday.", "answers": ["am having", "'m having", "I am having", "I'm having"], "explanation": "Запис зроблено → **am having**." },
+    { "type": "input", "question": "I expect Lina ___ (pass) her driving test.", "answers": ["will pass", "'ll pass", "Lina will pass", "Lina'll pass"], "explanation": "Припущення після **I expect** → **will pass**." },
+    { "type": "input", "question": "We ___ (drive) to the coast, but the car broke down.", "answers": ["were going to drive", "We were going to drive"], "explanation": "Нездійснений намір → **were going to drive**." },
+    { "type": "input", "question": "I'm so sorry. It ___ (not/happen) again.", "answers": ["won't happen", "will not happen"], "explanation": "Обіцянка → **won't happen**." },
+    { "type": "input", "question": "What time ___ (your class / begin) tomorrow?", "answers": ["does your class begin"], "explanation": "Розклад занять → **does your class begin**." },
+    { "type": "heading", "text": "Make questions" },
+    { "type": "input", "question": "how long / you / stay? (going to)", "answers": ["How long are you going to stay?"], "explanation": "How long + **are** you **going to** stay?" },
+    { "type": "input", "question": "you / think / they / get married?", "answers": ["Do you think they will get married?", "Do you think they'll get married?", "Do you think they are going to get married?", "Do you think they're going to get married?"], "explanation": "**Do you think** + прогноз з **will** або **going to**." },
+    { "type": "heading", "text": "Translate into English" },
+    { "type": "input", "question": "Я нікому не скажу.", "answers": ["I won't tell anyone.", "I will not tell anyone.", "I won't tell anybody.", "I will not tell anybody."], "explanation": "Обіцянка → **won't** + дієслово." },
+    { "type": "input", "question": "Обережно! Ти зараз розіллєш каву!", "answers": ["Careful! You're going to spill the coffee!", "Watch out! You're going to spill the coffee!", "Be careful! You're going to spill the coffee!", "Careful! You're going to spill your coffee!", "Be careful! You're going to spill your coffee!"], "explanation": "Бачимо, що це от-от станеться → **going to**." }
+  ]
+}
